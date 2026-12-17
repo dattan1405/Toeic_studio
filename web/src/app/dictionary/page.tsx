@@ -1,12 +1,13 @@
 "use client";
 
-import React, { Suspense, useDeferredValue, useEffect, useMemo, useState } from "react";
+import React, { Suspense, useDeferredValue, useEffect, useMemo, useRef, useState } from "react";
 import { useSearchParams } from "next/navigation";
 import Link from "next/link";
 import { Search, AlertCircle, Layers } from "lucide-react";
 import { getAllStories, POS_LABELS, searchVocabs } from "@/lib/dataset";
 import { useStudy } from "@/context/StudyContext";
 import { VocabDetailCard } from "@/components/VocabDetailCard";
+import { SelectDropdown } from "@/components/SelectDropdown";
 import type { VocabItem } from "@/types/vocab";
 
 const INITIAL_VISIBLE_COUNT = 40;
@@ -25,6 +26,37 @@ function DictionaryInner() {
   const [statusFilter, setStatusFilter] = useState<string>(initialStatus);
   const [selected, setSelected] = useState<VocabItem | null>(null);
   const [visibleCount, setVisibleCount] = useState<number>(INITIAL_VISIBLE_COUNT);
+  const detailRef = useRef<HTMLDivElement>(null);
+
+  const storyOptions = useMemo(
+    () => [
+      { value: "all", label: "Tất cả 20 câu chuyện" },
+      ...stories.map((s) => ({
+        value: String(s.story_number),
+        label: `Truyện ${s.story_number}: ${s.title}`,
+      })),
+    ],
+    [stories]
+  );
+
+  const posOptions = useMemo(
+    () => [
+      { value: "all", label: "Từ loại" },
+      ...Object.entries(POS_LABELS).map(([k, v]) => ({ value: k, label: v.label })),
+    ],
+    []
+  );
+
+  const statusOptions = useMemo(
+    () => [
+      { value: "all", label: "Trạng thái" },
+      { value: "mistakes", label: "Hay sai" },
+      { value: "new", label: "Chưa học" },
+      { value: "learning", label: "Đang ôn" },
+      { value: "mastered", label: "Đã thuộc" },
+    ],
+    []
+  );
 
   const results = useMemo(() => {
     const base = searchVocabs(deferredQuery, {
@@ -61,14 +93,21 @@ function DictionaryInner() {
 
   const activeVocab = selected ?? results[0] ?? null;
 
+  function handleSelectVocab(v: VocabItem) {
+    setSelected(v);
+    if (typeof window !== "undefined" && window.innerWidth < 1024) {
+      detailRef.current?.scrollIntoView({ behavior: "smooth", block: "start" });
+    }
+  }
+
   return (
-    <div className="space-y-8">
-      <header className="flex flex-wrap items-end justify-between gap-4 border-b border-zinc-200/80 pb-6">
-        <div>
+    <div className="space-y-6 sm:space-y-8">
+      <header className="flex flex-wrap items-end justify-between gap-4 border-b border-zinc-200/80 pb-5 sm:pb-6">
+        <div className="min-w-0">
           <h1 className="font-display text-2xl font-bold text-zinc-900 sm:text-3xl">
             Từ Điển & Sổ Từ Hay Sai
           </h1>
-          <p className="mt-2 text-[15px] text-zinc-500">
+          <p className="mt-2 text-sm text-zinc-500 sm:text-[15px]">
             Tra cứu theo từ vựng, nghĩa tiếng Việt, hoặc gõ từ đồng nghĩa để tìm cặp Paraphrase.
           </p>
         </div>
@@ -76,7 +115,7 @@ function DictionaryInner() {
         {statusFilter === "mistakes" && results.length > 0 && (
           <Link
             href="/flashcards?filter=mistakes"
-            className="inline-flex items-center gap-2 rounded-xl bg-rose-600 px-4 py-2.5 text-[13px] font-semibold text-white transition hover:bg-rose-700"
+            className="inline-flex w-full items-center justify-center gap-2 rounded-xl bg-rose-600 px-4 py-2.5 text-[13px] font-semibold text-white transition hover:bg-rose-700 sm:w-auto"
           >
             <Layers className="h-4 w-4" /> Ôn Flashcard {results.length} từ hay sai
           </Link>
@@ -84,68 +123,53 @@ function DictionaryInner() {
       </header>
 
       {/* Search & Filters */}
-      <div className="grid gap-3 rounded-2xl border border-zinc-200/80 bg-white p-4 shadow-subtle sm:grid-cols-4">
-        <div className="relative sm:col-span-2">
-          <Search className="pointer-events-none absolute left-3.5 top-3 h-4 w-4 text-zinc-400" />
+      <div className="grid grid-cols-1 gap-3 rounded-2xl border border-zinc-200/80 bg-white p-3.5 shadow-subtle sm:grid-cols-12 sm:p-4">
+        <div className="relative min-w-0 sm:col-span-12 xl:col-span-5">
+          <Search className="pointer-events-none absolute left-3.5 top-1/2 h-4 w-4 -translate-y-1/2 text-zinc-400" />
           <input
             type="text"
             value={query}
             onChange={(e) => setQuery(e.target.value)}
             placeholder="Tìm từ, nghĩa hoặc từ đồng nghĩa (vd: mandatory, required)..."
-            className="w-full rounded-xl border border-zinc-200 bg-zinc-50 py-2.5 pl-10 pr-3.5 text-sm text-zinc-900 placeholder:text-zinc-400 focus:border-blue-600 focus:bg-white focus:outline-none"
+            className="w-full rounded-xl border border-zinc-200 bg-zinc-50 py-2.5 pl-10 pr-3.5 text-sm text-zinc-900 placeholder:text-zinc-400 transition focus:border-blue-500 focus:bg-white focus:outline-none focus:ring-2 focus:ring-blue-500/15"
           />
         </div>
 
-        <select
+        <SelectDropdown
           value={storyFilter}
-          onChange={(e) => setStoryFilter(e.target.value)}
-          className="rounded-xl border border-zinc-200 bg-zinc-50 px-3.5 py-2.5 text-[13px] font-medium text-zinc-800 focus:border-blue-600 focus:outline-none"
-        >
-          <option value="all">Tất cả 20 câu chuyện</option>
-          {stories.map((s) => (
-            <option key={s.story_number} value={String(s.story_number)}>
-              Truyện {s.story_number}: {s.title}
-            </option>
-          ))}
-        </select>
+          onChange={setStoryFilter}
+          options={storyOptions}
+          ariaLabel="Lọc theo câu chuyện"
+          className="sm:col-span-6 xl:col-span-3"
+        />
 
-        <div className="flex gap-2.5">
-          <select
+        <div className="grid min-w-0 grid-cols-2 gap-2.5 sm:col-span-6 xl:col-span-4">
+          <SelectDropdown
             value={posFilter}
-            onChange={(e) => setPosFilter(e.target.value)}
-            className="w-1/2 rounded-xl border border-zinc-200 bg-zinc-50 px-3 py-2.5 text-[13px] font-medium text-zinc-800 focus:border-blue-600 focus:outline-none"
-          >
-            <option value="all">Từ loại</option>
-            {Object.entries(POS_LABELS).map(([k, v]) => (
-              <option key={k} value={k}>
-                {v.label}
-              </option>
-            ))}
-          </select>
+            onChange={setPosFilter}
+            options={posOptions}
+            ariaLabel="Lọc theo từ loại"
+          />
 
-          <select
+          <SelectDropdown
             value={statusFilter}
-            onChange={(e) => setStatusFilter(e.target.value)}
-            className="w-1/2 rounded-xl border border-zinc-200 bg-zinc-50 px-3 py-2.5 text-[13px] font-medium text-zinc-800 focus:border-blue-600 focus:outline-none"
-          >
-            <option value="all">Trạng thái</option>
-            <option value="mistakes">Hay sai</option>
-            <option value="new">Chưa học</option>
-            <option value="learning">Đang ôn</option>
-            <option value="mastered">Đã thuộc</option>
-          </select>
+            onChange={setStatusFilter}
+            options={statusOptions}
+            ariaLabel="Lọc theo trạng thái"
+            menuAlign="right"
+          />
         </div>
       </div>
 
       {/* Calm Split View */}
-      <div className="grid items-start gap-8 lg:grid-cols-12">
-        <div className="space-y-3 lg:col-span-5">
+      <div className="grid items-start gap-6 lg:grid-cols-12 lg:gap-8">
+        <div className="min-w-0 space-y-3 lg:col-span-5">
           <div className="text-xs font-medium text-zinc-400">
             Hiển thị {results.length} từ vựng
           </div>
           <div
             onScroll={handleListScroll}
-            className="max-h-[660px] space-y-2 overflow-y-auto pr-1.5"
+            className="max-h-[360px] space-y-2 overflow-y-auto pr-1 lg:max-h-[660px] lg:pr-1.5"
           >
             {results.length === 0 ? (
               <div className="rounded-2xl border border-zinc-200/80 bg-white p-10 text-center text-sm text-zinc-500">
@@ -160,7 +184,7 @@ function DictionaryInner() {
                     <button
                       key={v.id}
                       type="button"
-                      onClick={() => setSelected(v)}
+                      onClick={() => handleSelectVocab(v)}
                       className={`w-full rounded-xl border px-4 py-3.5 text-left transition ${
                         isSelected
                           ? "border-blue-500 bg-blue-50/40 shadow-subtle"
@@ -168,10 +192,10 @@ function DictionaryInner() {
                       }`}
                     >
                       <div className="flex items-center justify-between gap-2">
-                        <span className="font-display text-[15px] font-bold text-zinc-900">
+                        <span className="truncate font-display text-[15px] font-bold text-zinc-900">
                           {v.word}
                         </span>
-                        <div className="flex items-center gap-2">
+                        <div className="flex shrink-0 items-center gap-2">
                           {p && p.wrong_count > 0 && (
                             <span className="inline-flex items-center gap-1 rounded-full bg-rose-50 px-2 py-0.5 text-[11px] font-semibold text-rose-600">
                               <AlertCircle className="h-3 w-3" /> {p.wrong_count}
@@ -204,8 +228,8 @@ function DictionaryInner() {
           </div>
         </div>
 
-        <div className="lg:col-span-7">
-          <div className="sticky top-6 rounded-2xl border border-zinc-200/80 bg-white p-6 shadow-card sm:p-8">
+        <div ref={detailRef} className="min-w-0 scroll-mt-20 lg:col-span-7">
+          <div className="rounded-2xl border border-zinc-200/80 bg-white p-5 shadow-card sm:p-8 lg:sticky lg:top-6">
             {activeVocab ? (
               <VocabDetailCard vocab={activeVocab} />
             ) : (

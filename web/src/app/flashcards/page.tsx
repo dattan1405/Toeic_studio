@@ -8,6 +8,7 @@ import { playVocabAudio } from "@/lib/audio";
 import { previewIntervals } from "@/lib/srs";
 import { useStudy } from "@/context/StudyContext";
 import { VocabDetailCard } from "@/components/VocabDetailCard";
+import { SelectDropdown } from "@/components/SelectDropdown";
 import type { SrsRating, VocabItem } from "@/types/vocab";
 
 function FlashcardsInner() {
@@ -69,9 +70,36 @@ function FlashcardsInner() {
     [currentCard, deck.length, reviewWord]
   );
 
+  const deckOptions = useMemo(
+    () => [
+      { value: "all", label: `Tất cả từ (${allVocabs.length})` },
+      { value: "due", label: `Đến hạn ôn (${dueVocabIds.length})` },
+      { value: "new", label: "Từ chưa học" },
+      { value: "mistakes", label: `Sổ từ hay sai (${mistakeVocabIds.length})` },
+    ],
+    [allVocabs.length, dueVocabIds.length, mistakeVocabIds.length]
+  );
+
+  const storyOptions = useMemo(
+    () => [
+      { value: "all", label: "Tất cả 20 câu chuyện" },
+      ...stories.map((s) => ({
+        value: String(s.story_number),
+        label: `Truyện ${s.story_number}: ${s.title}`,
+      })),
+    ],
+    [stories]
+  );
+
   useEffect(() => {
     function onKey(e: KeyboardEvent) {
-      if (e.target instanceof HTMLInputElement || e.target instanceof HTMLSelectElement) return;
+      if (
+        e.target instanceof HTMLInputElement ||
+        e.target instanceof HTMLSelectElement ||
+        (e.target instanceof HTMLElement && e.target.closest("[data-dropdown-root]"))
+      ) {
+        return;
+      }
       if (e.code === "Space") {
         e.preventDefault();
         setFlipped((f) => !f);
@@ -93,82 +121,76 @@ function FlashcardsInner() {
     : null;
 
   return (
-    <div className="mx-auto max-w-3xl space-y-7">
+    <div className="mx-auto max-w-3xl space-y-6 sm:space-y-7">
       {/* Clean Header */}
-      <header className="flex flex-wrap items-end justify-between gap-4 border-b border-zinc-200/80 pb-6">
-        <div>
+      <header className="flex flex-col justify-between gap-4 border-b border-zinc-200/80 pb-5 sm:flex-row sm:items-end sm:pb-6">
+        <div className="min-w-0">
           <h1 className="font-display text-2xl font-bold text-zinc-900 sm:text-3xl">
             Flashcard SRS
           </h1>
-          <p className="mt-1.5 text-[15px] text-zinc-500">
+          <p className="mt-1.5 text-sm text-zinc-500 sm:text-[15px]">
             Ôn tập ngắt quãng thông minh để ghi nhớ từ vựng và cặp Paraphrase dài hạn.
           </p>
         </div>
 
-        <div className="flex flex-wrap items-center gap-2.5">
+        <div className="grid grid-cols-2 gap-2.5 sm:flex sm:shrink-0 sm:items-center">
           <button
             type="button"
             onClick={() => setAutoPlay((v) => !v)}
-            className={`inline-flex items-center gap-2 rounded-xl border px-3.5 py-2 text-[13px] font-medium transition ${
+            className={`inline-flex items-center justify-center gap-2 rounded-xl border px-3 py-2 text-[13px] font-medium transition sm:px-3.5 ${
               autoPlay
                 ? "border-blue-500 bg-blue-50 text-blue-700"
                 : "border-zinc-200 bg-white text-zinc-600 hover:bg-zinc-50"
             }`}
           >
-            <Volume2 className="h-4 w-4" />
-            {autoPlay ? "Tự phát âm: Bật" : "Tự phát âm: Tắt"}
+            <Volume2 className="h-4 w-4 shrink-0" />
+            <span className="truncate">{autoPlay ? "Tự phát âm: Bật" : "Tự phát âm: Tắt"}</span>
           </button>
 
           <button
             type="button"
             onClick={() => setListeningOnly((v) => !v)}
-            className={`inline-flex items-center gap-2 rounded-xl border px-3.5 py-2 text-[13px] font-medium transition ${
+            className={`inline-flex items-center justify-center gap-2 rounded-xl border px-3 py-2 text-[13px] font-medium transition sm:px-3.5 ${
               listeningOnly
                 ? "border-blue-500 bg-blue-50 text-blue-700"
                 : "border-zinc-200 bg-white text-zinc-700 hover:bg-zinc-50"
             }`}
           >
-            <Headphones className="h-4 w-4" />
-            {listeningOnly ? "Chỉ nghe: Bật" : "Chế độ chỉ nghe"}
+            <Headphones className="h-4 w-4 shrink-0" />
+            <span className="truncate">{listeningOnly ? "Chỉ nghe: Bật" : "Chế độ chỉ nghe"}</span>
           </button>
         </div>
       </header>
 
       {/* Filter Bar */}
-      <div className="flex flex-wrap items-center gap-3 rounded-2xl border border-zinc-200/80 bg-white p-3.5 shadow-subtle">
-        <select
+      <div className="grid grid-cols-1 gap-3 rounded-2xl border border-zinc-200/80 bg-white p-3.5 shadow-subtle sm:grid-cols-12 sm:items-center">
+        <SelectDropdown
           value={deckFilter}
-          onChange={(e) => setDeckFilter(e.target.value)}
-          className="rounded-xl border border-zinc-200 bg-zinc-50 px-3.5 py-2 text-[13px] font-medium text-zinc-800 focus:border-blue-600 focus:outline-none"
-        >
-          <option value="all">Tất cả từ ({allVocabs.length})</option>
-          <option value="due">Đến hạn ôn ({dueVocabIds.length})</option>
-          <option value="new">Từ chưa học</option>
-          <option value="mistakes">Sổ từ hay sai ({mistakeVocabIds.length})</option>
-        </select>
+          onChange={setDeckFilter}
+          options={deckOptions}
+          ariaLabel="Lọc bộ thẻ"
+          className="sm:col-span-4"
+        />
 
-        <select
+        <SelectDropdown
           value={storyFilter}
-          onChange={(e) => setStoryFilter(e.target.value)}
-          className="rounded-xl border border-zinc-200 bg-zinc-50 px-3.5 py-2 text-[13px] font-medium text-zinc-800 focus:border-blue-600 focus:outline-none"
-        >
-          <option value="all">Tất cả 20 câu chuyện</option>
-          {stories.map((s) => (
-            <option key={s.story_number} value={String(s.story_number)}>
-              Truyện {s.story_number}: {s.title}
-            </option>
-          ))}
-        </select>
+          onChange={setStoryFilter}
+          options={storyOptions}
+          ariaLabel="Lọc theo câu chuyện"
+          className="sm:col-span-5"
+        />
 
-        <div className="ml-auto text-[13px] text-zinc-500">
-          <span className="font-semibold text-zinc-900">{deck.length}</span> thẻ · Đã ôn{" "}
-          <span className="font-semibold text-blue-600">{sessionDone}</span>
+        <div className="flex items-center justify-between border-t border-zinc-100 pt-2.5 text-[13px] text-zinc-500 sm:col-span-3 sm:justify-end sm:border-t-0 sm:pt-0">
+          <span>
+            <span className="font-semibold text-zinc-900">{deck.length}</span> thẻ · Đã ôn{" "}
+            <span className="font-semibold text-blue-600">{sessionDone}</span>
+          </span>
         </div>
       </div>
 
       {/* Main Flashcard */}
       {!currentCard ? (
-        <div className="rounded-2xl border border-zinc-200/80 bg-white p-14 text-center shadow-subtle">
+        <div className="rounded-2xl border border-zinc-200/80 bg-white p-8 text-center shadow-subtle sm:p-14">
           <CheckCircle2 className="mx-auto h-11 w-11 text-emerald-500" />
           <h2 className="mt-4 font-display text-lg font-bold text-zinc-900">
             Không còn thẻ nào trong bộ lọc này
@@ -189,26 +211,26 @@ function FlashcardsInner() {
         </div>
       ) : (
         <>
-          <div className="rounded-2xl border border-zinc-200/80 bg-white p-7 shadow-card sm:p-10">
+          <div className="rounded-2xl border border-zinc-200/80 bg-white p-5 shadow-card sm:p-10">
             {!flipped ? (
-              <div className="flex min-h-[320px] flex-col items-center justify-center text-center">
+              <div className="flex min-h-[290px] flex-col items-center justify-center text-center sm:min-h-[320px]">
                 <span className="mb-5 text-xs font-medium text-zinc-400">
                   Truyện {currentCard.story_number} · Thẻ {(cursor % deck.length) + 1} /{" "}
                   {deck.length}
                 </span>
 
                 {listeningOnly ? (
-                  <div className="space-y-5">
-                    <p className="text-[15px] text-zinc-500">
+                  <div className="w-full space-y-5">
+                    <p className="text-sm text-zinc-500 sm:text-[15px]">
                       Nghe phát âm và tự nhớ mặt chữ, nghĩa tiếng Việt cùng từ đồng nghĩa
                     </p>
-                    <div className="flex flex-wrap items-center justify-center gap-3">
+                    <div className="flex flex-wrap items-center justify-center gap-2.5 sm:gap-3">
                       <button
                         type="button"
                         onClick={() =>
                           playVocabAudio(currentCard.audio_us_path, currentCard.word, "us")
                         }
-                        className="inline-flex items-center gap-2 rounded-xl bg-blue-600 px-5 py-3 text-sm font-semibold text-white shadow-subtle transition hover:bg-blue-700"
+                        className="inline-flex items-center gap-2 rounded-xl bg-blue-600 px-4 py-2.5 text-sm font-semibold text-white shadow-subtle transition hover:bg-blue-700 sm:px-5 sm:py-3"
                       >
                         <Volume2 className="h-4 w-4" /> Nghe giọng Mỹ (US)
                       </button>
@@ -217,7 +239,7 @@ function FlashcardsInner() {
                         onClick={() =>
                           playVocabAudio(currentCard.audio_uk_path, currentCard.word, "uk")
                         }
-                        className="inline-flex items-center gap-2 rounded-xl border border-zinc-200 bg-white px-5 py-3 text-sm font-semibold text-zinc-800 transition hover:bg-zinc-50"
+                        className="inline-flex items-center gap-2 rounded-xl border border-zinc-200 bg-white px-4 py-2.5 text-sm font-semibold text-zinc-800 transition hover:bg-zinc-50 sm:px-5 sm:py-3"
                       >
                         <Volume2 className="h-4 w-4 text-zinc-500" /> Nghe giọng Anh (UK)
                       </button>
@@ -225,10 +247,10 @@ function FlashcardsInner() {
                   </div>
                 ) : (
                   <>
-                    <h2 className="font-display text-4xl font-bold tracking-normal text-zinc-900 sm:text-[44px]">
+                    <h2 className="max-w-full break-words font-display text-3xl font-bold tracking-normal text-zinc-900 sm:text-[44px]">
                       {currentCard.word}
                     </h2>
-                    <div className="mt-4 flex items-center gap-3">
+                    <div className="mt-4 flex flex-wrap items-center justify-center gap-2.5 sm:gap-3">
                       <span
                         className={`rounded-lg border px-2.5 py-0.5 text-xs font-medium ${
                           POS_LABELS[currentCard.pos]?.color ?? "bg-zinc-100 text-zinc-700"
@@ -241,7 +263,7 @@ function FlashcardsInner() {
                       </span>
                     </div>
 
-                    <div className="mt-7 flex items-center gap-3">
+                    <div className="mt-7 flex flex-wrap items-center justify-center gap-2.5 sm:gap-3">
                       <button
                         type="button"
                         onClick={() =>
@@ -267,7 +289,7 @@ function FlashcardsInner() {
                 <button
                   type="button"
                   onClick={() => setFlipped(true)}
-                  className="mt-10 inline-flex items-center gap-2 rounded-xl bg-zinc-900 px-7 py-3 text-sm font-semibold text-white shadow-subtle transition hover:bg-zinc-800"
+                  className="mt-9 inline-flex w-full items-center justify-center gap-2 rounded-xl bg-zinc-900 px-7 py-3 text-sm font-semibold text-white shadow-subtle transition hover:bg-zinc-800 sm:mt-10 sm:w-auto"
                 >
                   <Eye className="h-4 w-4" /> Lật thẻ xem đáp án
                 </button>
@@ -277,7 +299,7 @@ function FlashcardsInner() {
                 <VocabDetailCard vocab={currentCard} />
 
                 {intervals && (
-                  <div className="mt-8 grid grid-cols-2 gap-3 border-t border-zinc-100 pt-6 sm:grid-cols-4">
+                  <div className="mt-7 grid grid-cols-2 gap-2.5 border-t border-zinc-100 pt-6 sm:mt-8 sm:grid-cols-4 sm:gap-3">
                     <button
                       type="button"
                       onClick={() => handleRate("again")}
@@ -316,7 +338,7 @@ function FlashcardsInner() {
             )}
           </div>
 
-          <p className="text-center text-xs text-zinc-400">
+          <p className="hidden text-center text-xs text-zinc-400 sm:block">
             Mẹo nhanh: Nhấn <kbd className="rounded border border-zinc-200 bg-white px-1.5 py-0.5 text-[11px]">Space</kbd> để lật thẻ ·{" "}
             <kbd className="rounded border border-zinc-200 bg-white px-1.5 py-0.5 text-[11px]">R</kbd> để nghe phát âm ·{" "}
             <kbd className="rounded border border-zinc-200 bg-white px-1.5 py-0.5 text-[11px]">1–4</kbd> để chấm mức độ nhớ

@@ -11,18 +11,18 @@ export default function StoriesListPage() {
   const { progressMap } = useStudy();
 
   return (
-    <div className="space-y-8">
-      <header className="border-b border-zinc-200/80 pb-6">
+    <div className="space-y-6 sm:space-y-8">
+      <header className="border-b border-zinc-200/80 pb-5 sm:pb-6">
         <h1 className="font-display text-2xl font-bold text-zinc-900 sm:text-3xl">
           20 Câu Chuyện Từ Vựng TOEIC
         </h1>
-        <p className="mt-2 max-w-2xl text-[15px] text-zinc-500">
+        <p className="mt-2 max-w-2xl text-sm text-zinc-500 sm:text-[15px]">
           Đọc từ vựng lồng ghép trong ngữ cảnh câu chuyện, chạm vào từng từ để nghe phát âm US/UK và
           học các cặp từ đồng nghĩa Paraphrase.
         </p>
       </header>
 
-      <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+      <div className="grid gap-4 sm:grid-cols-2 sm:gap-5 lg:grid-cols-3">
         {stories.map((story) => {
           const mastered = story.vocabs.filter(
             (v) => progressMap[v.id]?.status === "mastered"
@@ -36,7 +36,7 @@ export default function StoriesListPage() {
             <Link
               key={story.story_number}
               href={`/stories/${story.story_number}`}
-              className="group flex flex-col justify-between rounded-2xl border border-zinc-200/80 bg-white p-6 shadow-subtle transition hover:border-blue-300 hover:shadow-card"
+              className="group flex min-w-0 flex-col justify-between rounded-2xl border border-zinc-200/80 bg-white p-5 shadow-subtle transition hover:border-blue-300 hover:shadow-card sm:p-6"
             >
               <div>
                 <div className="flex items-center justify-between text-xs text-zinc-400">

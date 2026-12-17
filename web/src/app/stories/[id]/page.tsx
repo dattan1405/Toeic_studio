@@ -1,6 +1,6 @@
 "use client";
 
-import React, { useMemo, useState } from "react";
+import React, { useMemo, useRef, useState } from "react";
 import Link from "next/link";
 import { useParams } from "next/navigation";
 import {
@@ -59,6 +59,7 @@ export default function StoryDetailPage() {
   const [hideWords, setHideWords] = useState(false);
   const [revealedSet, setRevealedSet] = useState<Set<number>>(new Set());
   const [showWordList, setShowWordList] = useState(false);
+  const inspectorRef = useRef<HTMLDivElement>(null);
 
   const vocabByIndex = useMemo(() => {
     const map = new Map<number, VocabItem>();
@@ -87,67 +88,70 @@ export default function StoryDetailPage() {
     if (hideWords) {
       setRevealedSet((prev) => new Set(prev).add(v.index));
     }
+    if (typeof window !== "undefined" && window.innerWidth < 1024) {
+      inspectorRef.current?.scrollIntoView({ behavior: "smooth", block: "start" });
+    }
   }
 
   return (
-    <div className="space-y-8">
+    <div className="space-y-6 sm:space-y-8">
       {/* Clean Header */}
-      <header className="flex flex-wrap items-end justify-between gap-4 border-b border-zinc-200/80 pb-6">
-        <div>
+      <header className="flex flex-col justify-between gap-4 border-b border-zinc-200/80 pb-5 sm:flex-row sm:flex-wrap sm:items-end sm:pb-6">
+        <div className="min-w-0">
           <Link
             href="/stories"
             className="inline-flex items-center gap-1.5 text-[13px] font-medium text-zinc-500 transition hover:text-zinc-900"
           >
             <ArrowLeft className="h-4 w-4" /> Danh sách 20 câu chuyện
           </Link>
-          <h1 className="mt-2 font-display text-2xl font-bold text-zinc-900 sm:text-[28px]">
+          <h1 className="mt-2 font-display text-xl font-bold text-zinc-900 sm:text-[28px]">
             Câu chuyện {story.story_number}: {story.title}
           </h1>
         </div>
 
-        <div className="flex flex-wrap items-center gap-2.5">
+        <div className="flex flex-wrap items-center gap-2 sm:gap-2.5">
           <button
             type="button"
             onClick={() => {
               setHideWords(!hideWords);
               setRevealedSet(new Set());
             }}
-            className={`inline-flex items-center gap-2 rounded-xl border px-3.5 py-2.5 text-[13px] font-medium transition ${
+            className={`inline-flex flex-1 items-center justify-center gap-2 rounded-xl border px-3.5 py-2.5 text-[13px] font-medium transition sm:flex-none ${
               hideWords
                 ? "border-blue-300 bg-blue-50 text-blue-700"
                 : "border-zinc-200 bg-white text-zinc-700 hover:bg-zinc-50"
             }`}
           >
-            {hideWords ? <Eye className="h-4 w-4" /> : <EyeOff className="h-4 w-4" />}
-            {hideWords ? "Hiện lại từ" : "Ẩn từ tự kiểm tra"}
+            {hideWords ? <Eye className="h-4 w-4 shrink-0" /> : <EyeOff className="h-4 w-4 shrink-0" />}
+            <span className="truncate">{hideWords ? "Hiện lại từ" : "Ẩn từ tự kiểm tra"}</span>
           </button>
 
           <Link
             href={`/flashcards?story=${story.story_number}`}
-            className="inline-flex items-center gap-2 rounded-xl bg-zinc-900 px-4 py-2.5 text-[13px] font-semibold text-white transition hover:bg-zinc-800"
+            className="inline-flex items-center justify-center gap-2 rounded-xl bg-zinc-900 px-4 py-2.5 text-[13px] font-semibold text-white transition hover:bg-zinc-800"
           >
-            <Layers className="h-4 w-4" />
+            <Layers className="h-4 w-4 shrink-0" />
             Flashcard
           </Link>
 
           <Link
             href={`/practice?story=${story.story_number}`}
-            className="inline-flex items-center gap-2 rounded-xl border border-zinc-200 bg-white px-4 py-2.5 text-[13px] font-semibold text-zinc-800 transition hover:bg-zinc-50"
+            className="inline-flex items-center justify-center gap-2 rounded-xl border border-zinc-200 bg-white px-4 py-2.5 text-[13px] font-semibold text-zinc-800 transition hover:bg-zinc-50"
           >
-            <Target className="h-4 w-4 text-blue-600" />
+            <Target className="h-4 w-4 shrink-0 text-blue-600" />
             Luyện đề
           </Link>
         </div>
       </header>
 
       {/* Editorial Reading Split View */}
-      <div className="grid items-start gap-8 lg:grid-cols-12">
-        <section className="space-y-6 lg:col-span-7">
+      <div className="grid items-start gap-6 lg:grid-cols-12 lg:gap-8">
+        <section className="min-w-0 space-y-5 sm:space-y-6 lg:col-span-7">
           {/* Book-like Story Card */}
-          <article className="rounded-2xl border border-zinc-200/80 bg-white p-7 shadow-subtle sm:p-10">
-            <div className="mb-7 flex flex-wrap items-center justify-between gap-3 border-b border-zinc-100 pb-4 text-[13px] text-zinc-500">
-              <span>Chạm vào từ in màu để xem chi tiết ở khung bên phải</span>
-              <div className="flex items-center gap-4 text-xs">
+          <article className="rounded-2xl border border-zinc-200/80 bg-white p-5 shadow-subtle sm:p-10">
+            <div className="mb-5 flex flex-wrap items-center justify-between gap-3 border-b border-zinc-100 pb-4 text-[13px] text-zinc-500 sm:mb-7">
+              <span>Chạm vào từ in màu để xem chi tiết</span>
+              <div className="flex flex-wrap items-center gap-3.5 text-xs sm:gap-4">
                 <span className="inline-flex items-center gap-1.5">
                   <span className="h-2 w-2 rounded-full bg-blue-500" /> Chưa học
                 </span>
@@ -160,7 +164,7 @@ export default function StoryDetailPage() {
               </div>
             </div>
 
-            <div className="space-y-6 text-[17.5px] leading-[2.3] tracking-[0.012em] text-zinc-800">
+            <div className="space-y-5 text-[16px] leading-[2.15] tracking-[0.01em] text-zinc-800 sm:space-y-6 sm:text-[17.5px] sm:leading-[2.3] sm:tracking-[0.012em]">
               {paragraphs.map((tokens, pIdx) => (
                 <p key={pIdx}>
                   {tokens.map((tok, tIdx) => {
@@ -249,13 +253,13 @@ export default function StoryDetailPage() {
           </div>
 
           {/* Prev / Next Navigation */}
-          <div className="flex items-center justify-between pt-1">
+          <div className="flex items-center justify-between gap-3 pt-1">
             {storyNum > 1 ? (
               <Link
                 href={`/stories/${storyNum - 1}`}
-                className="inline-flex items-center gap-2 rounded-xl border border-zinc-200 bg-white px-4 py-2.5 text-[13px] font-semibold text-zinc-700 transition hover:bg-zinc-50"
+                className="inline-flex items-center gap-2 rounded-xl border border-zinc-200 bg-white px-3.5 py-2.5 text-[13px] font-semibold text-zinc-700 transition hover:bg-zinc-50 sm:px-4"
               >
-                <ArrowLeft className="h-4 w-4" /> Câu chuyện {storyNum - 1}
+                <ArrowLeft className="h-4 w-4 shrink-0" /> Truyện {storyNum - 1}
               </Link>
             ) : (
               <div />
@@ -263,17 +267,17 @@ export default function StoryDetailPage() {
             {storyNum < 20 && (
               <Link
                 href={`/stories/${storyNum + 1}`}
-                className="inline-flex items-center gap-2 rounded-xl bg-zinc-900 px-4 py-2.5 text-[13px] font-semibold text-white transition hover:bg-zinc-800"
+                className="inline-flex items-center gap-2 rounded-xl bg-zinc-900 px-3.5 py-2.5 text-[13px] font-semibold text-white transition hover:bg-zinc-800 sm:px-4"
               >
-                Câu chuyện {storyNum + 1} <ArrowRight className="h-4 w-4" />
+                Truyện {storyNum + 1} <ArrowRight className="h-4 w-4 shrink-0" />
               </Link>
             )}
           </div>
         </section>
 
         {/* Sticky Vocab Inspector */}
-        <aside className="lg:col-span-5">
-          <div className="sticky top-6 rounded-2xl border border-zinc-200/80 bg-white p-6 shadow-card sm:p-7">
+        <aside ref={inspectorRef} className="min-w-0 scroll-mt-20 lg:col-span-5">
+          <div className="rounded-2xl border border-zinc-200/80 bg-white p-5 shadow-card sm:p-7 lg:sticky lg:top-6">
             {selectedVocab ? (
               <>
                 <VocabDetailCard vocab={selectedVocab} compact />

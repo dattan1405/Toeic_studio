@@ -25,8 +25,8 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <StudyProvider>
           <div className="min-h-screen lg:flex">
             <Navbar />
-            <main className="flex-1 pb-28 pt-16 lg:ml-[256px] lg:pb-16 lg:pt-0">
-              <div className="mx-auto max-w-[1140px] px-5 py-7 sm:px-8 lg:px-12 lg:py-10">
+            <main className="min-w-0 flex-1 pb-24 pt-14 lg:ml-[256px] lg:pb-16 lg:pt-0">
+              <div className="mx-auto w-full max-w-[1140px] px-4 py-5 sm:px-8 sm:py-7 lg:px-12 lg:py-10">
                 {children}
               </div>
             </main>

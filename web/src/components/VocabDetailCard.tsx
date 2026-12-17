@@ -20,37 +20,37 @@ export function VocabDetailCard({ vocab, compact = false }: VocabDetailCardProps
   return (
     <div className="space-y-6">
       {/* 1. Header: Word, POS, Meaning, US/UK Audio */}
-      <div>
+      <div className="min-w-0">
         <div className="flex flex-wrap items-center justify-between gap-2">
-          <div className="flex flex-wrap items-center gap-3">
-            <h3 className="font-display text-2xl font-bold tracking-normal text-zinc-900 sm:text-[26px]">
+          <div className="flex min-w-0 flex-wrap items-center gap-2.5 sm:gap-3">
+            <h3 className="break-words font-display text-2xl font-bold tracking-normal text-zinc-900 sm:text-[26px]">
               {vocab.word}
             </h3>
             <span
-              className={`rounded-lg border px-2.5 py-0.5 text-xs font-medium ${posMeta.color}`}
+              className={`shrink-0 rounded-lg border px-2.5 py-0.5 text-xs font-medium ${posMeta.color}`}
             >
               {posMeta.label}
             </span>
           </div>
-          <span className="text-xs text-zinc-400">
+          <span className="shrink-0 text-xs text-zinc-400">
             Truyện {vocab.story_number} · #{vocab.index}
           </span>
         </div>
 
-        <p className="mt-2.5 text-[17px] font-semibold leading-relaxed text-blue-600">
+        <p className="mt-2.5 text-[16px] font-semibold leading-relaxed text-blue-600 sm:text-[17px]">
           {vocab.meaning_vi}
         </p>
 
         {/* Pronunciation pills */}
-        <div className="mt-4 flex flex-wrap items-center gap-2.5">
+        <div className="mt-4 flex flex-wrap items-center gap-2 sm:gap-2.5">
           <button
             type="button"
             onClick={() => playVocabAudio(vocab.audio_us_path, vocab.word, "us")}
-            className="inline-flex items-center gap-2 rounded-xl border border-zinc-200 bg-zinc-50/80 px-3.5 py-2 text-[13px] font-medium text-zinc-700 transition hover:border-blue-300 hover:bg-blue-50/70 hover:text-blue-700"
+            className="inline-flex max-w-full items-center gap-2 rounded-xl border border-zinc-200 bg-zinc-50/80 px-3 py-2 text-[13px] font-medium text-zinc-700 transition hover:border-blue-300 hover:bg-blue-50/70 hover:text-blue-700 sm:px-3.5"
           >
-            <Volume2 className="h-4 w-4 text-blue-600" />
-            <span className="font-semibold">US</span>
-            <span className="font-mono text-[12.5px] tracking-wide text-zinc-500">
+            <Volume2 className="h-4 w-4 shrink-0 text-blue-600" />
+            <span className="shrink-0 font-semibold">US</span>
+            <span className="truncate font-mono text-[12px] tracking-wide text-zinc-500 sm:text-[12.5px]">
               {vocab.ipa_us}
             </span>
           </button>
@@ -58,11 +58,11 @@ export function VocabDetailCard({ vocab, compact = false }: VocabDetailCardProps
           <button
             type="button"
             onClick={() => playVocabAudio(vocab.audio_uk_path, vocab.word, "uk")}
-            className="inline-flex items-center gap-2 rounded-xl border border-zinc-200 bg-zinc-50/80 px-3.5 py-2 text-[13px] font-medium text-zinc-700 transition hover:border-blue-300 hover:bg-blue-50/70 hover:text-blue-700"
+            className="inline-flex max-w-full items-center gap-2 rounded-xl border border-zinc-200 bg-zinc-50/80 px-3 py-2 text-[13px] font-medium text-zinc-700 transition hover:border-blue-300 hover:bg-blue-50/70 hover:text-blue-700 sm:px-3.5"
           >
-            <Volume2 className="h-4 w-4 text-zinc-500" />
-            <span className="font-semibold">UK</span>
-            <span className="font-mono text-[12.5px] tracking-wide text-zinc-500">
+            <Volume2 className="h-4 w-4 shrink-0 text-zinc-500" />
+            <span className="shrink-0 font-semibold">UK</span>
+            <span className="truncate font-mono text-[12px] tracking-wide text-zinc-500 sm:text-[12.5px]">
               {vocab.ipa_uk}
             </span>
           </button>

@@ -316,7 +316,7 @@ export function Navbar() {
       </header>
 
       {/* Mobile Bottom Tab Bar */}
-      <nav className="fixed inset-x-0 bottom-0 z-30 flex items-center justify-around border-t border-zinc-200/80 bg-white/95 px-2 py-2 backdrop-blur lg:hidden">
+      <nav className="fixed inset-x-0 bottom-0 z-30 grid grid-cols-5 border-t border-zinc-200/80 bg-white/95 px-1 pb-[max(0.5rem,env(safe-area-inset-bottom))] pt-2 backdrop-blur lg:hidden">
         {NAV_ITEMS.map(({ href, short, icon: Icon }) => {
           const active = href === "/" ? currentPath === "/" : currentPath.startsWith(href);
           return (
@@ -327,12 +327,19 @@ export function Navbar() {
               onClick={() => {
                 if (pathname !== href) setPendingHref(href);
               }}
-              className={`flex flex-col items-center gap-1 rounded-lg px-2.5 py-1 text-[11px] font-medium transition ${
-                active ? "text-blue-600" : "text-zinc-500"
+              className={`relative flex flex-col items-center justify-center gap-1 rounded-lg py-1 text-[11px] font-medium transition ${
+                active ? "text-blue-600 font-semibold" : "text-zinc-500"
               }`}
             >
-              <Icon className="h-[18px] w-[18px]" />
-              <span>{short}</span>
+              <span className="relative">
+                <Icon className="h-[18px] w-[18px]" />
+                {href === "/flashcards" && dueVocabIds.length > 0 && (
+                  <span className="absolute -right-2.5 -top-1.5 flex h-4 min-w-[16px] items-center justify-center rounded-full bg-blue-600 px-1 text-[9px] font-bold text-white">
+                    {dueVocabIds.length > 99 ? "99+" : dueVocabIds.length}
+                  </span>
+                )}
+              </span>
+              <span className="truncate">{short}</span>
             </Link>
           );
         })}
