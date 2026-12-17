@@ -1,0 +1,567 @@
+[
+  {
+    "story_number": 16,
+    "page": 22,
+    "title": "Thư mời tham gia buổi tiệc",
+    "content_raw": "Nhằm ghi nhận sự dedication1 của employee2, công ty gửi đến toàn bộ nhân viên email lần thứ 2 như là reminder3 để tham gia buổi tiệc anniversary4 kỷ niệm 10 năm công ty hoạt động. Ceremony5 sẽ được hold6 ở nhà hàng White Palace, adjacent to7 VPT bank. Sau 1 tháng undergo8 quá trình renovation9, nhà hàng đã có spacious interior10. Đồng thời design11 cũng innovate12 hơn rất nhiều. Vấn đề bây giờ là bạn phải xác nhận có tham gia hay không để chúng tôi biết chắc number13 của attendee14 để book table15. whether or not16 bạn có tham gia thì cũng phải phản hồi lại email cho chúng tôi. Lưu ý, bữa tiệc này intend for17 tất cả nhân viên, kể cả nhân viên temporary18. Bạn sẽ nhận advance ticket19 prior to20 20 tháng này. Chúng tôi extend our sincere thanks21 tới tất cả các bạn, và rất hi vọng rằng nhìn thấy các bạn ở ngày hôm đó. Đặc biệt, công ty sẽ vinh danh Pak, cũng là người sắp retire22 vào tháng tới, người đã gắn bó cùng với công ty 30 năm qua.",
+    "content_marked": "Nhằm ghi nhận sự {{dedication|1}} của {{employee|2}}, công ty gửi đến toàn bộ nhân viên email lần thứ 2 như là {{reminder|3}} để tham gia buổi tiệc {{anniversary|4}} kỷ niệm 10 năm công ty hoạt động. {{Ceremony|5}} sẽ được {{hold|6}} ở nhà hàng White Palace, {{adjacent to|7}} VPT bank. Sau 1 tháng {{undergo|8}} quá trình {{renovation|9}}, nhà hàng đã có {{spacious interior|10}}. Đồng thời {{design|11}} cũng {{innovate|12}} hơn rất nhiều. Vấn đề bây giờ là bạn phải xác nhận có tham gia hay không để chúng tôi biết chắc {{number|13}} của {{attendee|14}} để {{book table|15}}. {{whether or not|16}} bạn có tham gia thì cũng phải phản hồi lại email cho chúng tôi. Lưu ý, bữa tiệc này {{intend for|17}} tất cả nhân viên, kể cả nhân viên {{temporary|18}}. Bạn sẽ nhận {{advance ticket|19}} {{prior to|20}} 20 tháng này. Chúng tôi {{extend our sincere thanks|21}} tới tất cả các bạn, và rất hi vọng rằng nhìn thấy các bạn ở ngày hôm đó. Đặc biệt, công ty sẽ vinh danh Pak, cũng là người sắp {{retire|22}} vào tháng tới, người đã gắn bó cùng với công ty 30 năm qua.",
+    "vocab_count": 22,
+    "vocabs": [
+      {
+        "index": 1,
+        "word_raw": "dedication",
+        "meaning_pdf": "sự cống hiến"
+      },
+      {
+        "index": 2,
+        "word_raw": "employee",
+        "meaning_pdf": "nhân viên"
+      },
+      {
+        "index": 3,
+        "word_raw": "reminder",
+        "meaning_pdf": "lời nhắc"
+      },
+      {
+        "index": 4,
+        "word_raw": "anniversary",
+        "meaning_pdf": "lễ kỷ niệm"
+      },
+      {
+        "index": 5,
+        "word_raw": "Ceremony",
+        "meaning_pdf": "buổi lễ"
+      },
+      {
+        "index": 6,
+        "word_raw": "hold",
+        "meaning_pdf": "tổ chức"
+      },
+      {
+        "index": 7,
+        "word_raw": "adjacent to",
+        "meaning_pdf": "gần"
+      },
+      {
+        "index": 8,
+        "word_raw": "undergo",
+        "meaning_pdf": "trải qua"
+      },
+      {
+        "index": 9,
+        "word_raw": "renovation",
+        "meaning_pdf": "sự tân trang lại"
+      },
+      {
+        "index": 10,
+        "word_raw": "spacious interior",
+        "meaning_pdf": "nội thất rộng rãi"
+      },
+      {
+        "index": 11,
+        "word_raw": "design",
+        "meaning_pdf": "thiết kế"
+      },
+      {
+        "index": 12,
+        "word_raw": "innovate",
+        "meaning_pdf": "sáng tạo"
+      },
+      {
+        "index": 13,
+        "word_raw": "number",
+        "meaning_pdf": "con số"
+      },
+      {
+        "index": 14,
+        "word_raw": "attendee",
+        "meaning_pdf": "người tham gia"
+      },
+      {
+        "index": 15,
+        "word_raw": "book table",
+        "meaning_pdf": "đặt bàn"
+      },
+      {
+        "index": 16,
+        "word_raw": "whether or not",
+        "meaning_pdf": "dù có hay ko"
+      },
+      {
+        "index": 17,
+        "word_raw": "intend for",
+        "meaning_pdf": "dành cho"
+      },
+      {
+        "index": 18,
+        "word_raw": "temporary",
+        "meaning_pdf": "tạm thời"
+      },
+      {
+        "index": 19,
+        "word_raw": "advance ticket",
+        "meaning_pdf": "vé trước"
+      },
+      {
+        "index": 20,
+        "word_raw": "prior to",
+        "meaning_pdf": "trước"
+      },
+      {
+        "index": 21,
+        "word_raw": "extend our sincere thanks",
+        "meaning_pdf": "bày tỏ những lời cảm ơn chân thành"
+      },
+      {
+        "index": 22,
+        "word_raw": "retire",
+        "meaning_pdf": "về hưu"
+      }
+    ]
+  },
+  {
+    "story_number": 17,
+    "page": 23,
+    "title": "Ngày cuối tuần",
+    "content_raw": "Hôm nay là cuối tuần, Tin thật sự muốn đi đâu đó để giảm cằn thẳng vì nguyên cả tuần rồi Tin tin có đến 3 project1 và phải chạy để không bị behind schedule2. Tin muốn đi museum3, nhưng mà concert4 cuối tuần này cũng đang có discount5 đến 30% nên Tin đang phân vân. Tin rủ những người bạn của mình thì họ lại muốn đi đến trung tâm thương mại Vincom mới mở. Vì ở đó sẽ có rất nhiều loại hình entertainment6 nên sẽ vui lắm. Tin đồng ý. Để attract7 customer8 nhiều hơn, Vincon đã treo băng rôn quảng cáo khá lớn và phát brochure9 trước đó cả tuần. Tới nơi, cả nhóm vô cùng impressed10 bởi design11 của toà nhà. Từ elevator12 cho đến đèn trang trí, nội thất,… quá hoàn hảo. Họ quả thật là expert13 trong việc chinh phục khách hàng. Đúng là không phụ lòng expect14 của khách hàng, cũng không không advertise15 sai sự thật. Ngày nay, ngoài việc ăn no qua, thì việc mặc đẹp, mặc durable16 và items17 có giá reasonable18 là những điều không thể bỏ qua. Tin và bạn đi vào khu vực trò chơi thì may mắn fill out a form19 mà nhận được 1 voucher20 trị giá là 1 vacation21 2 ngày 3 đêm lại Đà Lạt, cùng với complimentary22 tất cả bữa ăn. Cả nhóm vô cùng mãn nguyện.",
+    "content_marked": "Hôm nay là cuối tuần, Tin thật sự muốn đi đâu đó để giảm cằn thẳng vì nguyên cả tuần rồi Tin tin có đến 3 {{project|1}} và phải chạy để không bị {{behind schedule|2}}. Tin muốn đi {{museum|3}}, nhưng mà {{concert|4}} cuối tuần này cũng đang có {{discount|5}} đến 30% nên Tin đang phân vân. Tin rủ những người bạn của mình thì họ lại muốn đi đến trung tâm thương mại Vincom mới mở. Vì ở đó sẽ có rất nhiều loại hình {{entertainment|6}} nên sẽ vui lắm. Tin đồng ý. Để {{attract|7}} {{customer|8}} nhiều hơn, Vincon đã treo băng rôn quảng cáo khá lớn và phát {{brochure|9}} trước đó cả tuần. Tới nơi, cả nhóm vô cùng {{impressed|10}} bởi {{design|11}} của toà nhà. Từ {{elevator|12}} cho đến đèn trang trí, nội thất,… quá hoàn hảo. Họ quả thật là {{expert|13}} trong việc chinh phục khách hàng. Đúng là không phụ lòng {{expect|14}} của khách hàng, cũng không không {{advertise|15}} sai sự thật. Ngày nay, ngoài việc ăn no qua, thì việc mặc đẹp, mặc {{durable|16}} và {{items|17}} có giá {{reasonable|18}} là những điều không thể bỏ qua. Tin và bạn đi vào khu vực trò chơi thì may mắn {{fill out a form|19}} mà nhận được 1 {{voucher|20}} trị giá là 1 {{vacation|21}} 2 ngày 3 đêm lại Đà Lạt, cùng với {{complimentary|22}} tất cả bữa ăn. Cả nhóm vô cùng mãn nguyện.",
+    "vocab_count": 22,
+    "vocabs": [
+      {
+        "index": 1,
+        "word_raw": "project",
+        "meaning_pdf": "dự án"
+      },
+      {
+        "index": 2,
+        "word_raw": "behind schedule",
+        "meaning_pdf": "chậm tiến độ"
+      },
+      {
+        "index": 3,
+        "word_raw": "museum",
+        "meaning_pdf": "bảo tàng"
+      },
+      {
+        "index": 4,
+        "word_raw": "concert",
+        "meaning_pdf": "buổi hoà nhạc"
+      },
+      {
+        "index": 5,
+        "word_raw": "discount",
+        "meaning_pdf": "giảm giá"
+      },
+      {
+        "index": 6,
+        "word_raw": "entertainment",
+        "meaning_pdf": "vui chơi giải trí"
+      },
+      {
+        "index": 7,
+        "word_raw": "attract",
+        "meaning_pdf": "thu hút"
+      },
+      {
+        "index": 8,
+        "word_raw": "customer",
+        "meaning_pdf": "khách hàng"
+      },
+      {
+        "index": 9,
+        "word_raw": "brochure",
+        "meaning_pdf": "tờ rơi"
+      },
+      {
+        "index": 10,
+        "word_raw": "impressed",
+        "meaning_pdf": "ấn tượng"
+      },
+      {
+        "index": 11,
+        "word_raw": "design",
+        "meaning_pdf": "thiết kế"
+      },
+      {
+        "index": 12,
+        "word_raw": "elevator",
+        "meaning_pdf": "thang máy"
+      },
+      {
+        "index": 13,
+        "word_raw": "expert",
+        "meaning_pdf": "chuyên gia"
+      },
+      {
+        "index": 14,
+        "word_raw": "expect",
+        "meaning_pdf": "kỳ vọng"
+      },
+      {
+        "index": 15,
+        "word_raw": "advertise",
+        "meaning_pdf": "quảng cáo"
+      },
+      {
+        "index": 16,
+        "word_raw": "durable",
+        "meaning_pdf": "bền"
+      },
+      {
+        "index": 17,
+        "word_raw": "items",
+        "meaning_pdf": "món hàng"
+      },
+      {
+        "index": 18,
+        "word_raw": "reasonable",
+        "meaning_pdf": "hợp lý, rẻ"
+      },
+      {
+        "index": 19,
+        "word_raw": "fill out a form",
+        "meaning_pdf": "điền vào phiếu"
+      },
+      {
+        "index": 20,
+        "word_raw": "voucher",
+        "meaning_pdf": "phiếu quà tặng"
+      },
+      {
+        "index": 21,
+        "word_raw": "vacation",
+        "meaning_pdf": "kỳ nghỉ"
+      },
+      {
+        "index": 22,
+        "word_raw": "complimentary",
+        "meaning_pdf": "miễn phí"
+      }
+    ]
+  },
+  {
+    "story_number": 18,
+    "page": 24,
+    "title": "Một ngày tồi tệ",
+    "content_raw": "Hôm nay Tin phải go on business1 ở Acex conference center2. Tin book3 vé máy bay khứ hồi trước đó 2 tuần. Đồng thời cũng đã đặt reservation4 khách sạn. Khi Tin ra sân bay thì lại nhận được announcement5 là máy bay bị postpone6 lại hôm sau mới đi, vì lý do bad weather7. Tin rất lo lắng vì sợ trễ công tác. Tin đổi vé máy bay thì nhân viên hướng dẫn Tin proceed to8 cổng số 7 để làm procedure9. Khi tới nơi, nhân viên nói rằng currently10 tất cả các chuyến bay đều đã được đặt vé sạch. Vậy là không còn choice11 nào khác, Tin đành lỡ hội nghị và phải contact12 đối tác xin lỗi. Điều này cũng có nghĩa là những document13 Tin prepare14 sẽ không còn ý nghĩa gì nữa. Tin gọi cho khách sạn xem có lấy lại được tiền không thì result15 cũng không được. Đây là lần thứ 2 consecutive16 Tin đi máy bay hãng này và gặp trouble17 hoài. Tin consider18 về việc có nên bay hãng này nữa hay không.",
+    "content_marked": "Hôm nay Tin phải {{go on business|1}} ở {{Acex conference center|2}}. Tin {{book|3}} vé máy bay khứ hồi trước đó 2 tuần. Đồng thời cũng đã đặt {{reservation|4}} khách sạn. Khi Tin ra sân bay thì lại nhận được {{announcement|5}} là máy bay bị {{postpone|6}} lại hôm sau mới đi, vì lý do {{bad weather|7}}. Tin rất lo lắng vì sợ trễ công tác. Tin đổi vé máy bay thì nhân viên hướng dẫn Tin {{proceed to|8}} cổng số 7 để làm {{procedure|9}}. Khi tới nơi, nhân viên nói rằng {{currently|10}} tất cả các chuyến bay đều đã được đặt vé sạch. Vậy là không còn {{choice|11}} nào khác, Tin đành lỡ hội nghị và phải {{contact|12}} đối tác xin lỗi. Điều này cũng có nghĩa là những {{document|13}} Tin {{prepare|14}} sẽ không còn ý nghĩa gì nữa. Tin gọi cho khách sạn xem có lấy lại được tiền không thì {{result|15}} cũng không được. Đây là lần thứ 2 {{consecutive|16}} Tin đi máy bay hãng này và gặp {{trouble|17}} hoài. Tin {{consider|18}} về việc có nên bay hãng này nữa hay không.",
+    "vocab_count": 18,
+    "vocabs": [
+      {
+        "index": 1,
+        "word_raw": "go on business",
+        "meaning_pdf": "đi công tác"
+      },
+      {
+        "index": 2,
+        "word_raw": "Acex conference center",
+        "meaning_pdf": "trung tâm hội nghị"
+      },
+      {
+        "index": 3,
+        "word_raw": "book",
+        "meaning_pdf": "đặt vé"
+      },
+      {
+        "index": 4,
+        "word_raw": "reservation",
+        "meaning_pdf": "đặt phòng trước"
+      },
+      {
+        "index": 5,
+        "word_raw": "announcement",
+        "meaning_pdf": "thông báo"
+      },
+      {
+        "index": 6,
+        "word_raw": "postpone",
+        "meaning_pdf": "trì hoãn"
+      },
+      {
+        "index": 7,
+        "word_raw": "bad weather",
+        "meaning_pdf": "thời tiết xấu"
+      },
+      {
+        "index": 8,
+        "word_raw": "proceed to",
+        "meaning_pdf": "chuyển đến"
+      },
+      {
+        "index": 9,
+        "word_raw": "procedure",
+        "meaning_pdf": "thủ tục"
+      },
+      {
+        "index": 10,
+        "word_raw": "currently",
+        "meaning_pdf": "hiện tại"
+      },
+      {
+        "index": 11,
+        "word_raw": "choice",
+        "meaning_pdf": "sự lựa chọn"
+      },
+      {
+        "index": 12,
+        "word_raw": "contact",
+        "meaning_pdf": "liên hệ"
+      },
+      {
+        "index": 13,
+        "word_raw": "document",
+        "meaning_pdf": "tài liệu"
+      },
+      {
+        "index": 14,
+        "word_raw": "prepare",
+        "meaning_pdf": "chuẩn bị"
+      },
+      {
+        "index": 15,
+        "word_raw": "result",
+        "meaning_pdf": "kết quả"
+      },
+      {
+        "index": 16,
+        "word_raw": "consecutive",
+        "meaning_pdf": "liên tiếp"
+      },
+      {
+        "index": 17,
+        "word_raw": "trouble",
+        "meaning_pdf": "rắc rối"
+      },
+      {
+        "index": 18,
+        "word_raw": "consider",
+        "meaning_pdf": "xem xét"
+      }
+    ]
+  },
+  {
+    "story_number": 19,
+    "page": 25,
+    "title": "thư mời dự họp",
+    "content_raw": "Anh ngữ Benzen announce1 tất cả các khách hàng và nhân viên company2 về việc quan trọng sau đây. Over3 5 năm hoạt động và develop4, BenzenEnglish chính thức establish5 và được locate6 tại Thủ Đức. Lễ khai trương sẽ được take place7 vào đầu tuần sau. Riêng cuối tuần này, các division8 sẽ có 1 cuộc meeting9 để nắm bắt rõ về vấn đề này. Mong các bạn keep an appointment10. Không vắng under any circumstances11. Để đảm bảo cuộc họp brief12 và productive13, vui lòng đọc kỹ detail14 được attach15 trong email này. Cuộc họp được expected16 trong thời gian kéo dài 30 phút thay vì 1 tiếng as planned17. Presence18 của bạn là rất quan trọng, tuy nhiên, cũng nhớ rằng, trong cuộc họp có nhiều thông tin confidential19 nên vui lòng không disclose20 ra ngoài. Anh Tin sẽ in charge of21 cuộc họp này nên có gì cần cứ liên hệ anh ấy. Về phía khách hàng, as part of22 việc tri ân, Benzen sẽ có những gift23 xinh xắn vào ngày hôm đó cho các bạn.",
+    "content_marked": "Anh ngữ Benzen {{announce|1}} tất cả các khách hàng và nhân viên {{company|2}} về việc quan trọng sau đây. {{Over|3}} 5 năm hoạt động và {{develop|4}}, BenzenEnglish chính thức {{establish|5}} và được {{locate|6}} tại Thủ Đức. Lễ khai trương sẽ được {{take place|7}} vào đầu tuần sau. Riêng cuối tuần này, các {{division|8}} sẽ có 1 cuộc {{meeting|9}} để nắm bắt rõ về vấn đề này. Mong các bạn {{keep an appointment|10}}. Không vắng {{under any circumstances|11}}. Để đảm bảo cuộc họp {{brief|12}} và {{productive|13}}, vui lòng đọc kỹ {{detail|14}} được {{attach|15}} trong email này. Cuộc họp được {{expected|16}} trong thời gian kéo dài 30 phút thay vì 1 tiếng {{as planned|17}}. {{Presence|18}} của bạn là rất quan trọng, tuy nhiên, cũng nhớ rằng, trong cuộc họp có nhiều thông tin {{confidential|19}} nên vui lòng không {{disclose|20}} ra ngoài. Anh Tin sẽ {{in charge of|21}} cuộc họp này nên có gì cần cứ liên hệ anh ấy. Về phía khách hàng, {{as part of|22}} việc tri ân, Benzen sẽ có những {{gift|23}} xinh xắn vào ngày hôm đó cho các bạn.",
+    "vocab_count": 23,
+    "vocabs": [
+      {
+        "index": 1,
+        "word_raw": "announce",
+        "meaning_pdf": "thông báo"
+      },
+      {
+        "index": 2,
+        "word_raw": "company",
+        "meaning_pdf": "công ty"
+      },
+      {
+        "index": 3,
+        "word_raw": "Over",
+        "meaning_pdf": "hơn"
+      },
+      {
+        "index": 4,
+        "word_raw": "develop",
+        "meaning_pdf": "phát triển"
+      },
+      {
+        "index": 5,
+        "word_raw": "establish",
+        "meaning_pdf": "thành lập, thiết lập"
+      },
+      {
+        "index": 6,
+        "word_raw": "locate",
+        "meaning_pdf": "toạ lạc"
+      },
+      {
+        "index": 7,
+        "word_raw": "take place",
+        "meaning_pdf": "diễn ra"
+      },
+      {
+        "index": 8,
+        "word_raw": "division",
+        "meaning_pdf": "phòng ban"
+      },
+      {
+        "index": 9,
+        "word_raw": "meeting",
+        "meaning_pdf": "cuộc họp"
+      },
+      {
+        "index": 10,
+        "word_raw": "keep an appointment",
+        "meaning_pdf": "tham gia họp"
+      },
+      {
+        "index": 11,
+        "word_raw": "under any circumstances",
+        "meaning_pdf": "dưới bất kỳ hoàn cảnh nào"
+      },
+      {
+        "index": 12,
+        "word_raw": "brief",
+        "meaning_pdf": "ngắn gọn, nhanh chóng"
+      },
+      {
+        "index": 13,
+        "word_raw": "productive",
+        "meaning_pdf": "hiệu quả"
+      },
+      {
+        "index": 14,
+        "word_raw": "detail",
+        "meaning_pdf": "chi tiết"
+      },
+      {
+        "index": 15,
+        "word_raw": "attach",
+        "meaning_pdf": "đính kèm"
+      },
+      {
+        "index": 16,
+        "word_raw": "expected",
+        "meaning_pdf": "mong đợi"
+      },
+      {
+        "index": 17,
+        "word_raw": "as planned",
+        "meaning_pdf": "như kế hoạch"
+      },
+      {
+        "index": 18,
+        "word_raw": "Presence",
+        "meaning_pdf": "sự có mặt, sự hiện diện"
+      },
+      {
+        "index": 19,
+        "word_raw": "confidential",
+        "meaning_pdf": "bí mật"
+      },
+      {
+        "index": 20,
+        "word_raw": "disclose",
+        "meaning_pdf": "tiết lộ"
+      },
+      {
+        "index": 21,
+        "word_raw": "in charge of",
+        "meaning_pdf": "chịu trách nhiệm"
+      },
+      {
+        "index": 22,
+        "word_raw": "as part of",
+        "meaning_pdf": "như phần của"
+      },
+      {
+        "index": 23,
+        "word_raw": "gift",
+        "meaning_pdf": "quà tặng"
+      }
+    ]
+  },
+  {
+    "story_number": 20,
+    "page": 26,
+    "title": "Bộ từ vựng TOEIC độc quyền",
+    "content_raw": "BenzenEnglish vừa tung ra bộ tài liệu học TOEIC kiểu mới, được compose1 công phu, exclusive2 và unique3 trên market4 hiện nay. Bộ truyện được launch5 ra prior to6 2 tuần as anticipated7. Người học có thể figure out8 sự khác biệt obviously9 so với các competitor10. Chính người sáng lập trung tâm đã giành thời gian contribute11 khả năng của mình để sáng tạo nên, đồng thời customize12 lại cho phù hợp với cách học và ability13 của học sinh Việt Nam. Bộ truyện tỉnh lượt phần phiên âm để avoid14 sự phức tạp, các bạn có thể tìm thấy nguồn tra ở phần hướng dẫn. 20 câu chuyện chứa variety15, relatively16 sufficient17 những từ vựng essential18 cho cấp độ 550 TOEIC. Rất hi vọng bộ truyện này sẽ giúp các bạn học từ vựng TOEIC nhanh chóng, dễ thuộc và đạt được kết quả thật tốt.",
+    "content_marked": "BenzenEnglish vừa tung ra bộ tài liệu học TOEIC kiểu mới, được {{compose|1}} công phu, {{exclusive|2}} và {{unique|3}} trên {{market|4}} hiện nay. Bộ truyện được {{launch|5}} ra {{prior to|6}} 2 tuần {{as anticipated|7}}. Người học có thể {{figure out|8}} sự khác biệt {{obviously|9}} so với các {{competitor|10}}. Chính người sáng lập trung tâm đã giành thời {{gian contribute|11}} khả năng của mình để sáng tạo nên, đồng thời {{customize|12}} lại cho phù hợp với cách học và {{ability|13}} của học sinh Việt Nam. Bộ truyện tỉnh lượt phần phiên âm để {{avoid|14}} sự phức tạp, các bạn có thể tìm thấy nguồn tra ở phần hướng dẫn. 20 câu chuyện chứa {{variety|15}}, {{relatively|16}} {{sufficient|17}} những từ vựng {{essential|18}} cho cấp độ 550 TOEIC. Rất hi vọng bộ truyện này sẽ giúp các bạn học từ vựng TOEIC nhanh chóng, dễ thuộc và đạt được kết quả thật tốt.",
+    "vocab_count": 18,
+    "vocabs": [
+      {
+        "index": 1,
+        "word_raw": "compose",
+        "meaning_pdf": "biên soạn"
+      },
+      {
+        "index": 2,
+        "word_raw": "exclusive",
+        "meaning_pdf": "độc quyền"
+      },
+      {
+        "index": 3,
+        "word_raw": "unique",
+        "meaning_pdf": "duy nhất"
+      },
+      {
+        "index": 4,
+        "word_raw": "market",
+        "meaning_pdf": "thị trường"
+      },
+      {
+        "index": 5,
+        "word_raw": "launch",
+        "meaning_pdf": "tung ra"
+      },
+      {
+        "index": 6,
+        "word_raw": "prior to",
+        "meaning_pdf": "trước"
+      },
+      {
+        "index": 7,
+        "word_raw": "as anticipated",
+        "meaning_pdf": "được mong đợi, dự đoán"
+      },
+      {
+        "index": 8,
+        "word_raw": "figure out",
+        "meaning_pdf": "tìm ra"
+      },
+      {
+        "index": 9,
+        "word_raw": "obviously",
+        "meaning_pdf": "rõ ràng"
+      },
+      {
+        "index": 10,
+        "word_raw": "competitor",
+        "meaning_pdf": "đối thủ"
+      },
+      {
+        "index": 11,
+        "word_raw": "gian contribute",
+        "meaning_pdf": "đóng góp"
+      },
+      {
+        "index": 12,
+        "word_raw": "customize",
+        "meaning_pdf": "điều chỉnh lại cho phù hợp"
+      },
+      {
+        "index": 13,
+        "word_raw": "ability",
+        "meaning_pdf": "khả năng"
+      },
+      {
+        "index": 14,
+        "word_raw": "avoid",
+        "meaning_pdf": "tránh"
+      },
+      {
+        "index": 15,
+        "word_raw": "variety",
+        "meaning_pdf": "sự đa dạng"
+      },
+      {
+        "index": 16,
+        "word_raw": "relatively",
+        "meaning_pdf": "tương đối"
+      },
+      {
+        "index": 17,
+        "word_raw": "sufficient",
+        "meaning_pdf": "đủ"
+      },
+      {
+        "index": 18,
+        "word_raw": "essential",
+        "meaning_pdf": "cần thiết"
+      }
+    ]
+  }
+]

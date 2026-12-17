@@ -1,0 +1,23 @@
+# Dependencies & build outputs
+node_modules/
+.next/
+out/
+*.tsbuildinfo
+next-env.d.ts
+
+# Environment secrets
+.env
+.env*.local
+
+# Python virtual env & cache
+.venv/
+__pycache__/
+*.pyc
+
+# Source PDF folder & files
+PDF/
+*.pdf
+
+# OS / Editor
+.DS_Store
+Thumbs.db

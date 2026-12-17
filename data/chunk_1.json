@@ -1,0 +1,687 @@
+[
+  {
+    "story_number": 1,
+    "page": 4,
+    "title": "Khi Tin gặp sếp xin nghỉ làm",
+    "content_raw": "Hôm nay, Tin lên văn phòng gặp sếp xin nghỉ làm. Sếp vô cùng surprised(1), và hỏi vì sao Tin lại decide(2) như vậy. Tin nói, Tin muốn nghỉ làm để focus(3) vào business(4) riêng của mình. Cứ tưởng Tin sẽ bị phạt vì breach (the contract)(5). Bất ngờ thay, sếp không tức giận mà lại accept(6) và nói sẽ support(7) Tin nếu Tin cần. Buổi chiều, Tin đi tìm chủ nhà và negotiate(8) hợp đồng thuê nhà. Tin bị obligate(9) phải đóng deposit(10) 6 tháng, tuy nhiên, hiện tại Tin không affordable(11) nên Tin convince(12) chủ nhà cho thêm 1 ít thời gian. Cuối cùng, 2 party(13) cũng compromise(14) và sign the contract(15). Tin và một số người bạn của mình đang lên strategy(16) về marketing, product(17),… Tin biết rằng, customer satisfaction(18) là vô cùng quan trọng, therefore(19), Tin đã xem xét việc lower price(20) nhưng vẫn đảm bảo quality(21) cho customer(22).",
+    "content_marked": "Hôm nay, Tin lên văn phòng gặp sếp xin nghỉ làm. Sếp vô cùng {{surprised|1}}, và hỏi vì sao Tin lại {{decide|2}} như vậy. Tin nói, Tin muốn nghỉ làm để {{focus|3}} vào {{business|4}} riêng của mình. Cứ tưởng Tin sẽ bị phạt vì {{breach (the contract)|5}}. Bất ngờ thay, sếp không tức giận mà lại {{accept|6}} và nói sẽ {{support|7}} Tin nếu Tin cần. Buổi chiều, Tin đi tìm chủ nhà và {{negotiate|8}} hợp đồng thuê nhà. Tin bị {{obligate|9}} phải đóng {{deposit|10}} 6 tháng, tuy nhiên, hiện tại Tin không {{affordable|11}} nên Tin {{convince|12}} chủ nhà cho thêm 1 ít thời gian. Cuối cùng, 2 {{party|13}} cũng {{compromise|14}} và {{sign the contract|15}}. Tin và một số người bạn của mình đang lên {{strategy|16}} về marketing, {{product|17}},… Tin biết rằng, {{customer satisfaction|18}} là vô cùng quan trọng, {{therefore|19}}, Tin đã xem xét việc {{lower price|20}} nhưng vẫn đảm bảo {{quality|21}} cho {{customer|22}}.",
+    "vocab_count": 22,
+    "vocabs": [
+      {
+        "index": 1,
+        "word_raw": "surprised",
+        "meaning_pdf": "Ngạc nhiên"
+      },
+      {
+        "index": 2,
+        "word_raw": "decide",
+        "meaning_pdf": "Quyết định"
+      },
+      {
+        "index": 3,
+        "word_raw": "focus",
+        "meaning_pdf": "Tập trung"
+      },
+      {
+        "index": 4,
+        "word_raw": "business",
+        "meaning_pdf": "Kinh doanh"
+      },
+      {
+        "index": 5,
+        "word_raw": "breach (the contract)",
+        "meaning_pdf": "Phá vỡ hợp đồng"
+      },
+      {
+        "index": 6,
+        "word_raw": "accept",
+        "meaning_pdf": "Chấp nhận"
+      },
+      {
+        "index": 7,
+        "word_raw": "support",
+        "meaning_pdf": "Hỗ trợ"
+      },
+      {
+        "index": 8,
+        "word_raw": "negotiate",
+        "meaning_pdf": "Thương lượng"
+      },
+      {
+        "index": 9,
+        "word_raw": "obligate",
+        "meaning_pdf": "Bắt buộc"
+      },
+      {
+        "index": 10,
+        "word_raw": "deposit",
+        "meaning_pdf": "Tiền đặt cọc"
+      },
+      {
+        "index": 11,
+        "word_raw": "affordable",
+        "meaning_pdf": "Có khả năng chi trả"
+      },
+      {
+        "index": 12,
+        "word_raw": "convince",
+        "meaning_pdf": "Thuyết phục"
+      },
+      {
+        "index": 13,
+        "word_raw": "party",
+        "meaning_pdf": "Các bên"
+      },
+      {
+        "index": 14,
+        "word_raw": "compromise",
+        "meaning_pdf": "Thống nhất"
+      },
+      {
+        "index": 15,
+        "word_raw": "sign the contract",
+        "meaning_pdf": "Ký hợp đồng"
+      },
+      {
+        "index": 16,
+        "word_raw": "strategy",
+        "meaning_pdf": "Chiến lược"
+      },
+      {
+        "index": 17,
+        "word_raw": "product",
+        "meaning_pdf": "Sản phẩm"
+      },
+      {
+        "index": 18,
+        "word_raw": "customer satisfaction",
+        "meaning_pdf": "Sự hài lòng của khách hàng"
+      },
+      {
+        "index": 19,
+        "word_raw": "therefore",
+        "meaning_pdf": "Do đó"
+      },
+      {
+        "index": 20,
+        "word_raw": "lower price",
+        "meaning_pdf": "Giảm giá"
+      },
+      {
+        "index": 21,
+        "word_raw": "quality",
+        "meaning_pdf": "Chất lượng"
+      },
+      {
+        "index": 22,
+        "word_raw": "customer",
+        "meaning_pdf": "Khách hàng"
+      }
+    ]
+  },
+  {
+    "story_number": 2,
+    "page": 5,
+    "title": "Ngày khai trương",
+    "content_raw": "Hôm nay là ngày grand opening(1), sáng nay Tin dậy sớm để prepare(2) mọi thứ cho đâu vào đấy. 01 tuần trước, Tin đã đi phát brochure(3) khắp nơi, advertise(4) trên internet về buổi lễ hôm nay nên hi vọng sẽ attract(5) nhiều người. Hơn nữa, với convenient location(6) của công ty nên hôm nay có nhiều người well-attended(7). Nhân dịp khai trương, công ty đưa ra 01 special offer(8), đó là discount(9) 30% tất cả các sản phẩm nếu khách hàng purchase(10) trong hôm nay. Bởi vì khách hàng thường luôn compare(11) giá cả khi mua hàng, Tin đã dự trù nhiều dòng sản phẩm various(12) để accommodate(13) nhu cầu của khách hàng. Ngoài ra, those who(14) mua hàng hôm nay sẽ được free shipping(15). Công ty announce(16), mọi người gather(17) tập trung trước sân khấu, Tin address(18) một bài demonstration(19) về các benefit(20) nếu khách hàng mua hàng tại công ty của Tin. Ai nấy cũng đều evaluate(21) cao về speech(22) của Tin. Đặc biệt, nếu ai apply for(23) membership(24) sẽ được giảm thêm nữa.",
+    "content_marked": "Hôm nay là ngày {{grand opening|1}}, sáng nay Tin dậy sớm để {{prepare|2}} mọi thứ cho đâu vào đấy. 01 tuần trước, Tin đã đi phát {{brochure|3}} khắp nơi, {{advertise|4}} trên internet về buổi lễ hôm nay nên hi vọng sẽ {{attract|5}} nhiều người. Hơn nữa, với {{convenient location|6}} của công ty nên hôm nay có nhiều người {{well-attended|7}}. Nhân dịp khai trương, công ty đưa ra 01 {{special offer|8}}, đó là {{discount|9}} 30% tất cả các sản phẩm nếu khách hàng {{purchase|10}} trong hôm nay. Bởi vì khách hàng thường luôn {{compare|11}} giá cả khi mua hàng, Tin đã dự trù nhiều dòng sản phẩm {{various|12}} để {{accommodate|13}} nhu cầu của khách hàng. Ngoài ra, {{those who|14}} mua hàng hôm nay sẽ được {{free shipping|15}}. Công ty {{announce|16}}, mọi người {{gather|17}} tập trung trước sân khấu, Tin {{address|18}} một bài {{demonstration|19}} về các {{benefit|20}} nếu khách hàng mua hàng tại công ty của Tin. Ai nấy cũng đều {{evaluate|21}} cao về {{speech|22}} của Tin. Đặc biệt, nếu ai {{apply for|23}} {{membership|24}} sẽ được giảm thêm nữa.",
+    "vocab_count": 24,
+    "vocabs": [
+      {
+        "index": 1,
+        "word_raw": "grand opening",
+        "meaning_pdf": "Khai trương"
+      },
+      {
+        "index": 2,
+        "word_raw": "prepare",
+        "meaning_pdf": "chuẩn bị"
+      },
+      {
+        "index": 3,
+        "word_raw": "brochure",
+        "meaning_pdf": "Sách quảng cáo sản phẩm"
+      },
+      {
+        "index": 4,
+        "word_raw": "advertise",
+        "meaning_pdf": "quảng cáo"
+      },
+      {
+        "index": 5,
+        "word_raw": "attract",
+        "meaning_pdf": "thu hút"
+      },
+      {
+        "index": 6,
+        "word_raw": "convenient location",
+        "meaning_pdf": "địa điểm/vị trí thuận tiện"
+      },
+      {
+        "index": 7,
+        "word_raw": "well-attended",
+        "meaning_pdf": "có nhiều người tham dự"
+      },
+      {
+        "index": 8,
+        "word_raw": "special offer",
+        "meaning_pdf": "giảm giá đặc biệt"
+      },
+      {
+        "index": 9,
+        "word_raw": "discount",
+        "meaning_pdf": "giảm giá"
+      },
+      {
+        "index": 10,
+        "word_raw": "purchase",
+        "meaning_pdf": "mua"
+      },
+      {
+        "index": 11,
+        "word_raw": "compare",
+        "meaning_pdf": "so sánh"
+      },
+      {
+        "index": 12,
+        "word_raw": "various",
+        "meaning_pdf": "đa dạng"
+      },
+      {
+        "index": 13,
+        "word_raw": "accommodate",
+        "meaning_pdf": "đáp ứng"
+      },
+      {
+        "index": 14,
+        "word_raw": "those who",
+        "meaning_pdf": "những ai người mà"
+      },
+      {
+        "index": 15,
+        "word_raw": "free shipping",
+        "meaning_pdf": "miễn phí giao hàng"
+      },
+      {
+        "index": 16,
+        "word_raw": "announce",
+        "meaning_pdf": "thông báo"
+      },
+      {
+        "index": 17,
+        "word_raw": "gather",
+        "meaning_pdf": "tập hợp"
+      },
+      {
+        "index": 18,
+        "word_raw": "address",
+        "meaning_pdf": "phát biểu"
+      },
+      {
+        "index": 19,
+        "word_raw": "demonstration",
+        "meaning_pdf": "bài chứng minh/thuyết minh"
+      },
+      {
+        "index": 20,
+        "word_raw": "benefit",
+        "meaning_pdf": "lợi ích"
+      },
+      {
+        "index": 21,
+        "word_raw": "evaluate",
+        "meaning_pdf": "đánh giá"
+      },
+      {
+        "index": 22,
+        "word_raw": "speech",
+        "meaning_pdf": "bài nói/bài phát biểu"
+      },
+      {
+        "index": 23,
+        "word_raw": "apply for",
+        "meaning_pdf": "đăng ký"
+      },
+      {
+        "index": 24,
+        "word_raw": "membership",
+        "meaning_pdf": "thành viên"
+      }
+    ]
+  },
+  {
+    "story_number": 3,
+    "page": 6,
+    "title": "Chuyện ở công ty của Tin",
+    "content_raw": "Hôm nay, Tin hold(1) một meeting(2) tại headquarters(3) của công ty. Currently(4), công ty đang có 1 accountant(5) và 02 technician(6). Trong cuộc họp này, Tin trình bày plan(7) và determine(8) rằng goal(9) của công ty phải đạt revenue(10) ít nhất 1 triệu đô trong năm nay và sẽ establish(11) một branch(12) năm tới. Do vậy, Tin designate(13) Anna làm head of sales department(14). Tin rất impressed(15) với Anna về experience(16) của cô ấy trong buổi interview(17) vừa rồi.Tin believe(18) rằng công ty sẽ develop(19) nếu có Anna contribute(20) sức lực. Nhiệm vụ của Anna không chỉ làm sao để increase sales(21) của công ty lên mà còn phải responsible for(22) việc tìm ra supplier(23) tốt. Tất nhiên Anna có thể dùng budget(24) của công ty và nhờ human resources department(25) để support(26) tìm. Nếu thuận lợi, cuối năm mọi người đều sẽ được tăng salary(27) và tất nhiên là có opportunity(28) để được promote(29) lên các vị trí khác.",
+    "content_marked": "Hôm nay, Tin {{hold|1}} một {{meeting|2}} tại {{headquarters|3}} của công ty. {{Currently|4}}, công ty đang có 1 {{accountant|5}} và 02 {{technician|6}}. Trong cuộc họp này, Tin trình bày {{plan|7}} và {{determine|8}} rằng {{goal|9}} của công ty phải đạt {{revenue|10}} ít nhất 1 triệu đô trong năm nay và sẽ {{establish|11}} một {{branch|12}} năm tới. Do vậy, Tin {{designate|13}} Anna làm {{head of sales department|14}}. Tin rất {{impressed|15}} với Anna về {{experience|16}} của cô ấy trong buổi {{interview|17}} vừa rồi.Tin {{believe|18}} rằng công ty sẽ {{develop|19}} nếu có {{Anna contribute|20}} sức lực. Nhiệm vụ của Anna không chỉ làm sao để {{increase sales|21}} của công ty lên mà còn phải {{responsible for|22}} việc tìm ra {{supplier|23}} tốt. Tất nhiên Anna có thể dùng {{budget|24}} của công ty và nhờ {{human resources department|25}} để {{support|26}} tìm. Nếu thuận lợi, cuối năm mọi người đều sẽ được tăng {{salary|27}} và tất nhiên là có {{opportunity|28}} để được {{promote|29}} lên các vị trí khác.",
+    "vocab_count": 29,
+    "vocabs": [
+      {
+        "index": 1,
+        "word_raw": "hold",
+        "meaning_pdf": "tổ chức"
+      },
+      {
+        "index": 2,
+        "word_raw": "meeting",
+        "meaning_pdf": "cuộc họp"
+      },
+      {
+        "index": 3,
+        "word_raw": "headquarters",
+        "meaning_pdf": "trụ sở chính"
+      },
+      {
+        "index": 4,
+        "word_raw": "Currently",
+        "meaning_pdf": "Hiện tại"
+      },
+      {
+        "index": 5,
+        "word_raw": "accountant",
+        "meaning_pdf": "kế toán"
+      },
+      {
+        "index": 6,
+        "word_raw": "technician",
+        "meaning_pdf": "kỹ thuật viên"
+      },
+      {
+        "index": 7,
+        "word_raw": "plan",
+        "meaning_pdf": "kế hoạch"
+      },
+      {
+        "index": 8,
+        "word_raw": "determine",
+        "meaning_pdf": "xác định"
+      },
+      {
+        "index": 9,
+        "word_raw": "goal",
+        "meaning_pdf": "mục tiêu"
+      },
+      {
+        "index": 10,
+        "word_raw": "revenue",
+        "meaning_pdf": "doanh thu"
+      },
+      {
+        "index": 11,
+        "word_raw": "establish",
+        "meaning_pdf": "thành lập"
+      },
+      {
+        "index": 12,
+        "word_raw": "branch",
+        "meaning_pdf": "chi nhánh"
+      },
+      {
+        "index": 13,
+        "word_raw": "designate",
+        "meaning_pdf": "chỉ định"
+      },
+      {
+        "index": 14,
+        "word_raw": "head of sales department",
+        "meaning_pdf": "trưởng phòng bán hàng"
+      },
+      {
+        "index": 15,
+        "word_raw": "impressed",
+        "meaning_pdf": "ấn tượng"
+      },
+      {
+        "index": 16,
+        "word_raw": "experience",
+        "meaning_pdf": "kinh nghiệm"
+      },
+      {
+        "index": 17,
+        "word_raw": "interview",
+        "meaning_pdf": "phỏng vấn"
+      },
+      {
+        "index": 18,
+        "word_raw": "believe",
+        "meaning_pdf": "tin tưởng"
+      },
+      {
+        "index": 19,
+        "word_raw": "develop",
+        "meaning_pdf": "phát triển"
+      },
+      {
+        "index": 20,
+        "word_raw": "Anna contribute",
+        "meaning_pdf": "đóng góp"
+      },
+      {
+        "index": 21,
+        "word_raw": "increase sales",
+        "meaning_pdf": "tăng bán hàng"
+      },
+      {
+        "index": 22,
+        "word_raw": "responsible for",
+        "meaning_pdf": "chịu trách nhiệm"
+      },
+      {
+        "index": 23,
+        "word_raw": "supplier",
+        "meaning_pdf": "nhà cung cấp"
+      },
+      {
+        "index": 24,
+        "word_raw": "budget",
+        "meaning_pdf": "ngân sách"
+      },
+      {
+        "index": 25,
+        "word_raw": "human resources department",
+        "meaning_pdf": "phòng nhân sự"
+      },
+      {
+        "index": 26,
+        "word_raw": "support",
+        "meaning_pdf": "hỗ trợ"
+      },
+      {
+        "index": 27,
+        "word_raw": "salary",
+        "meaning_pdf": "lương"
+      },
+      {
+        "index": 28,
+        "word_raw": "opportunity",
+        "meaning_pdf": "cơ hội"
+      },
+      {
+        "index": 29,
+        "word_raw": "promote",
+        "meaning_pdf": "thăng tiến"
+      }
+    ]
+  },
+  {
+    "story_number": 4,
+    "page": 7,
+    "title": "Tình hình không ổn",
+    "content_raw": "Tình hình kinh doanh không tốt. Tin đang kêu gọi mọi người đưa ra những initiative1 để giúp công ty stay competitive2. Các colleague3 nhìn nhau nhưng không ai có opinion4 gì cả. Tin accept5 sẽ có rất nhiều risk6, nhưng nếu không change7 thì công ty càng khó khăn hơn. Nguyên nhân phần lớn đến từ các product8 của công ty continuously9 bị defective10 do các máy móc khi Tin mua về đã outdated11 khiến khách hàng complain12 và họ muốn return13 lại. Một số muốn replace14 sản phẩm mới, số khác đòi refund15. Giải pháp bây giờ là phải invest16 lại các máy móc mới, hiện đại hơn. However17, price18 của máy móc relatively19 mắc nên việc tìm manufacturer20 sao cho giá reasonable21 là việc urgent22 ngay bây giờ. Tin hi vọng within23 1 tuần, có thể solve24 được tình trạng này của company25.",
+    "content_marked": "Tình hình kinh doanh không tốt. Tin đang kêu gọi mọi người đưa ra những {{initiative|1}} để giúp công ty {{stay competitive|2}}. Các {{colleague|3}} nhìn nhau nhưng không ai có {{opinion|4}} gì cả. Tin {{accept|5}} sẽ có rất nhiều {{risk|6}}, nhưng nếu không {{change|7}} thì công ty càng khó khăn hơn. Nguyên nhân phần lớn đến từ các {{product|8}} của công ty {{continuously|9}} bị {{defective|10}} do các máy móc khi Tin mua về đã {{outdated|11}} khiến khách hàng {{complain|12}} và họ muốn {{return|13}} lại. Một số muốn {{replace|14}} sản phẩm mới, số khác đòi {{refund|15}}. Giải pháp bây giờ là phải {{invest|16}} lại các máy móc mới, hiện đại hơn. {{However|17}}, {{price|18}} của máy móc {{relatively|19}} mắc nên việc tìm {{manufacturer|20}} sao cho giá {{reasonable|21}} là việc {{urgent|22}} ngay bây giờ. Tin hi vọng {{within|23}} 1 tuần, có thể {{solve|24}} được tình trạng này của {{company|25}}.",
+    "vocab_count": 25,
+    "vocabs": [
+      {
+        "index": 1,
+        "word_raw": "initiative",
+        "meaning_pdf": "sáng kiến"
+      },
+      {
+        "index": 2,
+        "word_raw": "stay competitive",
+        "meaning_pdf": "cạnh tranh"
+      },
+      {
+        "index": 3,
+        "word_raw": "colleague",
+        "meaning_pdf": "đồng nghiệp"
+      },
+      {
+        "index": 4,
+        "word_raw": "opinion",
+        "meaning_pdf": "ý kiến"
+      },
+      {
+        "index": 5,
+        "word_raw": "accept",
+        "meaning_pdf": "chấp nhận"
+      },
+      {
+        "index": 6,
+        "word_raw": "risk",
+        "meaning_pdf": "rủi ro"
+      },
+      {
+        "index": 7,
+        "word_raw": "change",
+        "meaning_pdf": "thay đổi"
+      },
+      {
+        "index": 8,
+        "word_raw": "product",
+        "meaning_pdf": "sản phẩm"
+      },
+      {
+        "index": 9,
+        "word_raw": "continuously",
+        "meaning_pdf": "liên tục"
+      },
+      {
+        "index": 10,
+        "word_raw": "defective",
+        "meaning_pdf": "bị lỗi"
+      },
+      {
+        "index": 11,
+        "word_raw": "outdated",
+        "meaning_pdf": "lỗi thời"
+      },
+      {
+        "index": 12,
+        "word_raw": "complain",
+        "meaning_pdf": "phàn nàn"
+      },
+      {
+        "index": 13,
+        "word_raw": "return",
+        "meaning_pdf": "trả lại"
+      },
+      {
+        "index": 14,
+        "word_raw": "replace",
+        "meaning_pdf": "thay thế"
+      },
+      {
+        "index": 15,
+        "word_raw": "refund",
+        "meaning_pdf": "hoàn tiền"
+      },
+      {
+        "index": 16,
+        "word_raw": "invest",
+        "meaning_pdf": "đầu tư"
+      },
+      {
+        "index": 17,
+        "word_raw": "However",
+        "meaning_pdf": "tuy nhiên"
+      },
+      {
+        "index": 18,
+        "word_raw": "price",
+        "meaning_pdf": "giá"
+      },
+      {
+        "index": 19,
+        "word_raw": "relatively",
+        "meaning_pdf": "tương đối"
+      },
+      {
+        "index": 20,
+        "word_raw": "manufacturer",
+        "meaning_pdf": "nhà sản xuất"
+      },
+      {
+        "index": 21,
+        "word_raw": "reasonable",
+        "meaning_pdf": "hợp lý"
+      },
+      {
+        "index": 22,
+        "word_raw": "urgent",
+        "meaning_pdf": "khẩn cấp"
+      },
+      {
+        "index": 23,
+        "word_raw": "within",
+        "meaning_pdf": "trong vòng"
+      },
+      {
+        "index": 24,
+        "word_raw": "solve",
+        "meaning_pdf": "giải quyết"
+      },
+      {
+        "index": 25,
+        "word_raw": "company",
+        "meaning_pdf": "công ty"
+      }
+    ]
+  },
+  {
+    "story_number": 5,
+    "page": 8,
+    "title": "Nâng cấp an ninh máy tính ở công ty",
+    "content_raw": "Tin quyết định order1 20 computer2 mới về cho công ty. Nhà cung ứng guarantee3 những máy này sẽ tăng productivity4 một cách considerably5 và compatible6 với những cái printer7 hiện tại ở công ty. Ngày mai, technician8 sẽ đến và lắp đặt máy tính cũng như network9. Công ty cũng mua thêm software10 để make sure11 rằng tất cả các document12 quan trọng và confidential13 không bị mất cắp. Ngay bây giờ, nhân viên cần copy14 tất cả data15 quan trọng ra disk16 bởi vì ngày mai sẽ không thể access17 máy tính được. Việc làm này sẽ facilitate18 công việc của nhân viên. Sau khi install19 xong, nhân viên cần tham gia buổi training session20 hướng dẫn sử dụng và sau đó phải tuân thủ đúng process21. Nếu có bất cứ thắc mắc nào, đừng hesitate22 để contact23 phòng technical support24. Detail25 sẽ được gửi qua email của mỗi người, khi nhận được, vui lòng reply to26 là bạn đã nhận được announcement27.",
+    "content_marked": "Tin quyết định {{order|1}} 20 {{computer|2}} mới về cho công ty. Nhà cung ứng {{guarantee|3}} những máy này sẽ tăng {{productivity|4}} một cách {{considerably|5}} và {{compatible|6}} với những cái {{printer|7}} hiện tại ở công ty. Ngày mai, {{technician|8}} sẽ đến và lắp đặt máy tính cũng như {{network|9}}. Công ty cũng mua thêm {{software|10}} để {{make sure|11}} rằng tất cả các {{document|12}} quan trọng và {{confidential|13}} không bị mất cắp. Ngay bây giờ, nhân viên cần {{copy|14}} tất cả {{data|15}} quan trọng ra {{disk|16}} bởi vì ngày mai sẽ không thể {{access|17}} máy tính được. Việc làm này sẽ {{facilitate|18}} công việc của nhân viên. Sau khi {{install|19}} xong, nhân viên cần tham gia buổi {{training session|20}} hướng dẫn sử dụng và sau đó phải tuân thủ đúng {{process|21}}. Nếu có bất cứ thắc mắc nào, đừng {{hesitate|22}} để {{contact|23}} phòng {{technical support|24}}. {{Detail|25}} sẽ được gửi qua email của mỗi người, khi nhận được, vui lòng {{reply to|26}} là bạn đã nhận được {{announcement|27}}.",
+    "vocab_count": 27,
+    "vocabs": [
+      {
+        "index": 1,
+        "word_raw": "order",
+        "meaning_pdf": "đặt hàng"
+      },
+      {
+        "index": 2,
+        "word_raw": "computer",
+        "meaning_pdf": "máy tính"
+      },
+      {
+        "index": 3,
+        "word_raw": "guarantee",
+        "meaning_pdf": "đảm báo"
+      },
+      {
+        "index": 4,
+        "word_raw": "productivity",
+        "meaning_pdf": "năng suất"
+      },
+      {
+        "index": 5,
+        "word_raw": "considerably",
+        "meaning_pdf": "đáng kể"
+      },
+      {
+        "index": 6,
+        "word_raw": "compatible",
+        "meaning_pdf": "tương thích"
+      },
+      {
+        "index": 7,
+        "word_raw": "printer",
+        "meaning_pdf": "máy in"
+      },
+      {
+        "index": 8,
+        "word_raw": "technician",
+        "meaning_pdf": "kỹ thuật viên"
+      },
+      {
+        "index": 9,
+        "word_raw": "network",
+        "meaning_pdf": "hệ thống mạng"
+      },
+      {
+        "index": 10,
+        "word_raw": "software",
+        "meaning_pdf": "phần mềm"
+      },
+      {
+        "index": 11,
+        "word_raw": "make sure",
+        "meaning_pdf": "đảm bảo"
+      },
+      {
+        "index": 12,
+        "word_raw": "document",
+        "meaning_pdf": "tài liệu"
+      },
+      {
+        "index": 13,
+        "word_raw": "confidential",
+        "meaning_pdf": "bí mật"
+      },
+      {
+        "index": 14,
+        "word_raw": "copy",
+        "meaning_pdf": "sao chép"
+      },
+      {
+        "index": 15,
+        "word_raw": "data",
+        "meaning_pdf": "dữ liệu"
+      },
+      {
+        "index": 16,
+        "word_raw": "disk",
+        "meaning_pdf": "ổ đĩa"
+      },
+      {
+        "index": 17,
+        "word_raw": "access",
+        "meaning_pdf": "truy cập"
+      },
+      {
+        "index": 18,
+        "word_raw": "facilitate",
+        "meaning_pdf": "làm cho dễ dàng"
+      },
+      {
+        "index": 19,
+        "word_raw": "install",
+        "meaning_pdf": "cài đặt"
+      },
+      {
+        "index": 20,
+        "word_raw": "training session",
+        "meaning_pdf": "buổi họp huấn luyện"
+      },
+      {
+        "index": 21,
+        "word_raw": "process",
+        "meaning_pdf": "quy trình"
+      },
+      {
+        "index": 22,
+        "word_raw": "hesitate",
+        "meaning_pdf": "do dự"
+      },
+      {
+        "index": 23,
+        "word_raw": "contact",
+        "meaning_pdf": "liên hệ"
+      },
+      {
+        "index": 24,
+        "word_raw": "technical support",
+        "meaning_pdf": "hỗ trợ kỹ thuật"
+      },
+      {
+        "index": 25,
+        "word_raw": "Detail",
+        "meaning_pdf": "chi tiết"
+      },
+      {
+        "index": 26,
+        "word_raw": "reply to",
+        "meaning_pdf": "hồi đáp lại"
+      },
+      {
+        "index": 27,
+        "word_raw": "announcement",
+        "meaning_pdf": "thông báo"
+      }
+    ]
+  }
+]

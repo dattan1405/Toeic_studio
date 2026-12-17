@@ -1,0 +1,4939 @@
+[
+  {
+    "story_number": 16,
+    "page": 22,
+    "title": "Thư mời tham gia buổi tiệc",
+    "content_raw": "Nhằm ghi nhận sự dedication1 của employee2, công ty gửi đến toàn bộ nhân viên email lần thứ 2 như là reminder3 để tham gia buổi tiệc anniversary4 kỷ niệm 10 năm công ty hoạt động. Ceremony5 sẽ được hold6 ở nhà hàng White Palace, adjacent to7 VPT bank. Sau 1 tháng undergo8 quá trình renovation9, nhà hàng đã có spacious interior10. Đồng thời design11 cũng innovate12 hơn rất nhiều. Vấn đề bây giờ là bạn phải xác nhận có tham gia hay không để chúng tôi biết chắc number13 của attendee14 để book table15. whether or not16 bạn có tham gia thì cũng phải phản hồi lại email cho chúng tôi. Lưu ý, bữa tiệc này intend for17 tất cả nhân viên, kể cả nhân viên temporary18. Bạn sẽ nhận advance ticket19 prior to20 20 tháng này. Chúng tôi extend our sincere thanks21 tới tất cả các bạn, và rất hi vọng rằng nhìn thấy các bạn ở ngày hôm đó. Đặc biệt, công ty sẽ vinh danh Pak, cũng là người sắp retire22 vào tháng tới, người đã gắn bó cùng với công ty 30 năm qua.",
+    "content_marked": "Nhằm ghi nhận sự {{dedication|1}} của {{employee|2}}, công ty gửi đến toàn bộ nhân viên email lần thứ 2 như là {{reminder|3}} để tham gia buổi tiệc {{anniversary|4}} kỷ niệm 10 năm công ty hoạt động. {{Ceremony|5}} sẽ được {{hold|6}} ở nhà hàng White Palace, {{adjacent to|7}} VPT bank. Sau 1 tháng {{undergo|8}} quá trình {{renovation|9}}, nhà hàng đã có {{spacious interior|10}}. Đồng thời {{design|11}} cũng {{innovate|12}} hơn rất nhiều. Vấn đề bây giờ là bạn phải xác nhận có tham gia hay không để chúng tôi biết chắc {{number|13}} của {{attendee|14}} để {{book table|15}}. {{whether or not|16}} bạn có tham gia thì cũng phải phản hồi lại email cho chúng tôi. Lưu ý, bữa tiệc này {{intend for|17}} tất cả nhân viên, kể cả nhân viên {{temporary|18}}. Bạn sẽ nhận {{advance ticket|19}} {{prior to|20}} 20 tháng này. Chúng tôi {{extend our sincere thanks|21}} tới tất cả các bạn, và rất hi vọng rằng nhìn thấy các bạn ở ngày hôm đó. Đặc biệt, công ty sẽ vinh danh Pak, cũng là người sắp {{retire|22}} vào tháng tới, người đã gắn bó cùng với công ty 30 năm qua.",
+    "vocab_count": 22,
+    "vocabs": [
+      {
+        "index": 1,
+        "word_raw": "dedication",
+        "meaning_pdf": "sự cống hiến",
+        "word": "dedication",
+        "ipa_us": "/ˌded.ɪˈkeɪ.ʃən/",
+        "ipa_uk": "/ˌded.ɪˈkeɪ.ʃən/",
+        "pos": "n",
+        "meaning_vi": "sự cống hiến, sự tận tâm",
+        "synonyms": [
+          {
+            "word": "commitment",
+            "pos": "n",
+            "ipa": "/kəˈmɪt.mənt/",
+            "meaning_vi": "sự cam kết, tận tụy",
+            "paraphrase_note": "Cặp paraphrase kinh điển trong TOEIC Part 4/7 bài phát biểu vinh danh nhân viên (recognition speeches).",
+            "toeic_frequency": "very_high"
+          },
+          {
+            "word": "devotion",
+            "pos": "n",
+            "ipa": "/dɪˈvoʊ.ʃən/",
+            "meaning_vi": "sự hết lòng, tận tâm",
+            "paraphrase_note": "Thường thay thế 'dedication' trong thư cảm ơn hoặc bài phát biểu nghỉ hưu (Part 7).",
+            "toeic_frequency": "high"
+          },
+          {
+            "word": "hard work",
+            "pos": "phrase",
+            "ipa": "/ˌhɑːrd ˈwɜːrk/",
+            "meaning_vi": "sự làm việc chăm chỉ",
+            "paraphrase_note": "Đáp án Part 3/4 thường dùng 'hard work' để paraphrase cho 'dedication' trong audio.",
+            "toeic_frequency": "very_high"
+          }
+        ],
+        "word_family": [
+          {
+            "word": "dedicate",
+            "pos": "v",
+            "meaning_vi": "cống hiến, dành trọn"
+          },
+          {
+            "word": "dedicated",
+            "pos": "adj",
+            "meaning_vi": "tận tâm, chuyên dụng"
+          }
+        ],
+        "collocations": [
+          "dedication to quality (sự tận tâm với chất lượng)",
+          "recognize someone's dedication (ghi nhận sự cống hiến của ai)"
+        ],
+        "example_en": "Management would like to express its appreciation for your dedication to the company over the past decade.",
+        "example_vi": "Ban lãnh đạo muốn bày tỏ sự trân trọng đối với sự cống hiến của bạn cho công ty trong thập kỷ qua."
+      },
+      {
+        "index": 2,
+        "word_raw": "employee",
+        "meaning_pdf": "nhân viên",
+        "word": "employee",
+        "ipa_us": "/ɪmˈplɔɪ.iː/",
+        "ipa_uk": "/ɪmˈplɔɪ.iː/",
+        "pos": "n",
+        "meaning_vi": "nhân viên, người lao động",
+        "synonyms": [
+          {
+            "word": "staff member",
+            "pos": "n",
+            "ipa": "/stæf ˈmem.bər/",
+            "meaning_vi": "thành viên nhân sự, nhân viên",
+            "paraphrase_note": "Xuất hiện liên tục trong Part 3/4/7 để thay thế 'employee' mà không lặp từ.",
+            "toeic_frequency": "very_high"
+          },
+          {
+            "word": "worker",
+            "pos": "n",
+            "ipa": "/ˈwɜːr.kər/",
+            "meaning_vi": "người lao động, công nhân",
+            "paraphrase_note": "Hay dùng trong câu hỏi Part 7 để paraphrase cho 'employee' trong thông báo nội bộ.",
+            "toeic_frequency": "very_high"
+          },
+          {
+            "word": "personnel",
+            "pos": "n",
+            "ipa": "/ˌpɜːr.sənˈel/",
+            "meaning_vi": "đội ngũ nhân sự (danh từ không đếm được)",
+            "paraphrase_note": "Rất hay ra trong văn bản trang trọng (memo, policy) thay cho 'employees'.",
+            "toeic_frequency": "high"
+          }
+        ],
+        "word_family": [
+          {
+            "word": "employ",
+            "pos": "v",
+            "meaning_vi": "tuyển dụng, thuê"
+          },
+          {
+            "word": "employer",
+            "pos": "n",
+            "meaning_vi": "nhà tuyển dụng, chủ lao động"
+          },
+          {
+            "word": "employment",
+            "pos": "n",
+            "meaning_vi": "việc làm, sự tuyển dụng"
+          }
+        ],
+        "collocations": [
+          "full-time employee (nhân viên toàn thời gian)",
+          "employee benefits (phúc lợi nhân viên)"
+        ],
+        "example_en": "All employees are required to wear their identification badges while on company premises.",
+        "example_vi": "Tất cả nhân viên được yêu cầu đeo thẻ định danh khi ở trong khuôn viên công ty."
+      },
+      {
+        "index": 3,
+        "word_raw": "reminder",
+        "meaning_pdf": "lời nhắc",
+        "word": "reminder",
+        "ipa_us": "/rɪˈmaɪn.dər/",
+        "ipa_uk": "/rɪˈmaɪn.dər/",
+        "pos": "n",
+        "meaning_vi": "lời nhắc nhở, thư nhắc",
+        "synonyms": [
+          {
+            "word": "notice",
+            "pos": "n",
+            "ipa": "/ˈnoʊ.tɪs/",
+            "meaning_vi": "thông báo",
+            "paraphrase_note": "Trong Part 7, 'reminder email' thường được paraphrase thành 'follow-up notice'.",
+            "toeic_frequency": "very_high"
+          },
+          {
+            "word": "notification",
+            "pos": "n",
+            "ipa": "/ˌnoʊ.t̬ə.fəˈkeɪ.ʃən/",
+            "meaning_vi": "sự thông báo, thư báo",
+            "paraphrase_note": "Thường dùng trong hệ thống tự động (automated notification/reminder) ở Part 6/7.",
+            "toeic_frequency": "high"
+          }
+        ],
+        "word_family": [
+          {
+            "word": "remind",
+            "pos": "v",
+            "meaning_vi": "nhắc nhở"
+          }
+        ],
+        "collocations": [
+          "a friendly reminder (một lời nhắc nhở thân thiện)",
+          "send a reminder (gửi lời nhắc)"
+        ],
+        "example_en": "This email serves as a friendly reminder that the quarterly expense reports are due this Friday.",
+        "example_vi": "Email này đóng vai trò như một lời nhắc nhở thân thiện rằng các báo cáo chi phí hàng quý đến hạn vào thứ Sáu này."
+      },
+      {
+        "index": 4,
+        "word_raw": "anniversary",
+        "meaning_pdf": "lễ kỷ niệm",
+        "word": "anniversary",
+        "ipa_us": "/ˌæn.əˈvɜːr.sər.i/",
+        "ipa_uk": "/ˌæn.ɪˈvɜː.sər.i/",
+        "pos": "n",
+        "meaning_vi": "ngày kỷ niệm, lễ kỷ niệm thành lập",
+        "synonyms": [
+          {
+            "word": "milestone",
+            "pos": "n",
+            "ipa": "/ˈmaɪl.stoʊn/",
+            "meaning_vi": "cột mốc quan trọng",
+            "paraphrase_note": "Bài đọc Part 7 về kỷ niệm 10/20 năm thành lập công ty hay paraphrase 'anniversary' bằng 'milestone'.",
+            "toeic_frequency": "high"
+          },
+          {
+            "word": "celebration",
+            "pos": "n",
+            "ipa": "/ˌsel.əˈbreɪ.ʃən/",
+            "meaning_vi": "buổi lễ ăn mừng, kỷ niệm",
+            "paraphrase_note": "Câu hỏi Part 3/4/7 hay hỏi 'What is the celebration for?' khi nhắc đến 'anniversary'.",
+            "toeic_frequency": "very_high"
+          }
+        ],
+        "word_family": [],
+        "collocations": [
+          "celebrate an anniversary (tổ chức lễ kỷ niệm)",
+          "anniversary banquet (tiệc kỷ niệm)"
+        ],
+        "example_en": "To mark its tenth anniversary, the bookstore is offering a twenty percent discount on all purchases.",
+        "example_vi": "Để đánh dấu kỷ niệm 10 năm thành lập, hiệu sách đang giảm giá 20% cho tất cả các giao dịch mua hàng."
+      },
+      {
+        "index": 5,
+        "word_raw": "Ceremony",
+        "meaning_pdf": "buổi lễ",
+        "word": "ceremony",
+        "ipa_us": "/ˈser.ə.moʊ.ni/",
+        "ipa_uk": "/ˈser.ɪ.mə.ni/",
+        "pos": "n",
+        "meaning_vi": "buổi lễ, nghi lễ",
+        "synonyms": [
+          {
+            "word": "event",
+            "pos": "n",
+            "ipa": "/ɪˈvent/",
+            "meaning_vi": "sự kiện",
+            "paraphrase_note": "Từ thay thế phổ biến nhất trong câu hỏi TOEIC cho 'award ceremony' hoặc 'opening ceremony'.",
+            "toeic_frequency": "very_high"
+          },
+          {
+            "word": "formal occasion",
+            "pos": "phrase",
+            "ipa": "/ˈfɔːr.məl əˈkeɪ.ʒən/",
+            "meaning_vi": "dịp trang trọng",
+            "paraphrase_note": "Thường xuất hiện trong Part 7 để mô tả tính chất trang trọng của buổi lễ.",
+            "toeic_frequency": "high"
+          }
+        ],
+        "word_family": [
+          {
+            "word": "ceremonial",
+            "pos": "adj",
+            "meaning_vi": "thuộc nghi lễ, trang trọng"
+          }
+        ],
+        "collocations": [
+          "awards ceremony (lễ trao giải)",
+          "ribbon-cutting ceremony (lễ cắt băng khánh thành)"
+        ],
+        "example_en": "The annual awards ceremony will take place in the grand ballroom of the Grandview Hotel.",
+        "example_vi": "Lễ trao giải thường niên sẽ diễn ra tại phòng khiêu vũ lớn của khách sạn Grandview."
+      },
+      {
+        "index": 6,
+        "word_raw": "hold",
+        "meaning_pdf": "tổ chức",
+        "word": "hold",
+        "ipa_us": "/hoʊld/",
+        "ipa_uk": "/həʊld/",
+        "pos": "v",
+        "meaning_vi": "tổ chức (sự kiện, cuộc họp)",
+        "synonyms": [
+          {
+            "word": "host",
+            "pos": "v",
+            "ipa": "/hoʊst/",
+            "meaning_vi": "đăng cai, tổ chức",
+            "paraphrase_note": "Cực hay xuất hiện trong Part 3/4/7 ở dạng bị động 'be held' <-> 'be hosted'.",
+            "toeic_frequency": "very_high"
+          },
+          {
+            "word": "organize",
+            "pos": "v",
+            "ipa": "/ˈɔːr.ɡə.naɪz/",
+            "meaning_vi": "tổ chức, sắp xếp",
+            "paraphrase_note": "Paraphrase trực tiếp cho 'hold a meeting/workshop/conference'.",
+            "toeic_frequency": "very_high"
+          },
+          {
+            "word": "conduct",
+            "pos": "v",
+            "ipa": "/kənˈdʌkt/",
+            "meaning_vi": "tiến hành, tổ chức",
+            "paraphrase_note": "Hay đi với 'interview, seminar, training session' thay cho 'hold'.",
+            "toeic_frequency": "very_high"
+          }
+        ],
+        "word_family": [
+          {
+            "word": "holder",
+            "pos": "n",
+            "meaning_vi": "người nắm giữ (vé, thẻ, bằng cấp)"
+          }
+        ],
+        "collocations": [
+          "hold a conference (tổ chức hội nghị)",
+          "hold a press briefing (tổ chức buổi họp báo)"
+        ],
+        "example_en": "The board of directors will hold an emergency meeting tomorrow morning to discuss the merger.",
+        "example_vi": "Hội đồng quản trị sẽ tổ chức một cuộc họp khẩn cấp vào sáng mai để thảo luận về vụ sáp nhập."
+      },
+      {
+        "index": 7,
+        "word_raw": "adjacent to",
+        "meaning_pdf": "gần",
+        "word": "adjacent to",
+        "ipa_us": "/əˈdʒeɪ.sənt tuː/",
+        "ipa_uk": "/əˈdʒeɪ.sənt tuː/",
+        "pos": "phrase",
+        "meaning_vi": "liền kề với, ngay cạnh",
+        "synonyms": [
+          {
+            "word": "next to",
+            "pos": "prep",
+            "ipa": "/nekst tuː/",
+            "meaning_vi": "bên cạnh",
+            "paraphrase_note": "Bẫy paraphrase cực phổ biến trong Part 3/4 có bản đồ (graphic questions) và Part 7.",
+            "toeic_frequency": "very_high"
+          },
+          {
+            "word": "nearby",
+            "pos": "adj",
+            "ipa": "/ˌnɪrˈbaɪ/",
+            "meaning_vi": "gần đó",
+            "paraphrase_note": "Thường dùng để chỉ vị trí bãi đậu xe hoặc nhà ga gần văn phòng.",
+            "toeic_frequency": "very_high"
+          },
+          {
+            "word": "in close proximity to",
+            "pos": "phrase",
+            "ipa": "/ɪn kloʊs prɑːkˈsɪm.ə.t̬i tuː/",
+            "meaning_vi": "ở rất gần với",
+            "paraphrase_note": "Cách diễn đạt trang trọng trong quảng cáo bất động sản và khách sạn Part 7.",
+            "toeic_frequency": "high"
+          }
+        ],
+        "word_family": [
+          {
+            "word": "adjacent",
+            "pos": "adj",
+            "meaning_vi": "liền kề, kế bên"
+          }
+        ],
+        "collocations": [
+          "adjacent to the main entrance (ngay cạnh lối vào chính)",
+          "adjacent parking lot (bãi đậu xe liền kề)"
+        ],
+        "example_en": "Visitors may park free of charge in the multi-level garage adjacent to the exhibition hall.",
+        "example_vi": "Khách tham quan có thể đậu xe miễn phí tại nhà để xe nhiều tầng ngay cạnh sảnh triển lãm."
+      },
+      {
+        "index": 8,
+        "word_raw": "undergo",
+        "meaning_pdf": "trải qua",
+        "word": "undergo",
+        "ipa_us": "/ˌʌn.dərˈɡoʊ/",
+        "ipa_uk": "/ˌʌn.dəˈɡəʊ/",
+        "pos": "v",
+        "meaning_vi": "trải qua (sửa chữa, kiểm tra, đào tạo)",
+        "synonyms": [
+          {
+            "word": "experience",
+            "pos": "v",
+            "ipa": "/ɪkˈspɪr.i.əns/",
+            "meaning_vi": "trải qua, gặp phải",
+            "paraphrase_note": "Thường thay thế 'undergo' khi nói về thay đổi lớn (undergo changes = experience changes).",
+            "toeic_frequency": "very_high"
+          },
+          {
+            "word": "go through",
+            "pos": "phrase",
+            "ipa": "/ɡoʊ θruː/",
+            "meaning_vi": "trải qua, tiến hành qua",
+            "paraphrase_note": "Hay xuất hiện trong hội thoại Part 3 thay cho 'undergo training/inspection'.",
+            "toeic_frequency": "high"
+          }
+        ],
+        "word_family": [],
+        "collocations": [
+          "undergo renovations (trải qua quá trình cải tạo)",
+          "undergo a safety inspection (trải qua cuộc kiểm tra an toàn)"
+        ],
+        "example_en": "The main lobby is currently undergoing major renovations and will reopen on October 15.",
+        "example_vi": "Sảnh chính hiện đang trải qua quá trình cải tạo lớn và sẽ mở cửa trở lại vào ngày 15 tháng 10."
+      },
+      {
+        "index": 9,
+        "word_raw": "renovation",
+        "meaning_pdf": "sự tân trang lại",
+        "word": "renovation",
+        "ipa_us": "/ˌren.əˈveɪ.ʃən/",
+        "ipa_uk": "/ˌren.əˈveɪ.ʃən/",
+        "pos": "n",
+        "meaning_vi": "sự cải tạo, sự tân trang",
+        "synonyms": [
+          {
+            "word": "remodeling",
+            "pos": "n",
+            "ipa": "/ˌriːˈmɑː.dəl.ɪŋ/",
+            "meaning_vi": "việc sửa sang, tu sửa lại",
+            "paraphrase_note": "Cặp paraphrase cực mạnh của ETS cho 'renovation' trong Part 3/4/7 về văn phòng, nhà hàng.",
+            "toeic_frequency": "very_high"
+          },
+          {
+            "word": "refurbishment",
+            "pos": "n",
+            "ipa": "/ˌriːˈfɜːr.bɪʃ.mənt/",
+            "meaning_vi": "sự tân trang, làm mới",
+            "paraphrase_note": "Xuất hiện nhiều trong bài đọc Part 7 về khách sạn hoặc tòa nhà thương mại.",
+            "toeic_frequency": "high"
+          },
+          {
+            "word": "upgrade",
+            "pos": "n",
+            "ipa": "/ˈʌp.ɡreɪd/",
+            "meaning_vi": "sự nâng cấp",
+            "paraphrase_note": "Đáp án Part 3/4 thường dùng 'facility upgrade' để paraphrase cho 'building renovation'.",
+            "toeic_frequency": "very_high"
+          }
+        ],
+        "word_family": [
+          {
+            "word": "renovate",
+            "pos": "v",
+            "meaning_vi": "cải tạo, tân trang"
+          },
+          {
+            "word": "renovated",
+            "pos": "adj",
+            "meaning_vi": "được cải tạo, tân trang"
+          }
+        ],
+        "collocations": [
+          "extensive renovation (cuộc cải tạo quy mô lớn)",
+          "under renovation (đang trong quá trình cải tạo)"
+        ],
+        "example_en": "Due to the ongoing renovation of the second floor, the marketing team has temporarily relocated to Room 402.",
+        "example_vi": "Do quá trình cải tạo đang diễn ra ở tầng hai, đội ngũ tiếp thị đã tạm thời chuyển đến Phòng 402."
+      },
+      {
+        "index": 10,
+        "word_raw": "spacious interior",
+        "meaning_pdf": "nội thất rộng rãi",
+        "word": "spacious interior",
+        "ipa_us": "/ˈspeɪ.ʃəs ɪnˈtɪr.i.ər/",
+        "ipa_uk": "/ˈspeɪ.ʃəs ɪnˈtɪə.ri.ər/",
+        "pos": "phrase",
+        "meaning_vi": "không gian nội thất rộng rãi",
+        "synonyms": [
+          {
+            "word": "roomy space",
+            "pos": "phrase",
+            "ipa": "/ˈruː.mi speɪs/",
+            "meaning_vi": "không gian rộng rãi",
+            "paraphrase_note": "Paraphrase tự nhiên trong Part 3/7 khi đánh giá địa điểm tổ chức tiệc hoặc văn phòng.",
+            "toeic_frequency": "high"
+          },
+          {
+            "word": "ample indoor area",
+            "pos": "phrase",
+            "ipa": "/ˈæm.pəl ˈɪn.dɔːr ˈer.i.ə/",
+            "meaning_vi": "khu vực trong nhà rộng lớn",
+            "paraphrase_note": "'Ample' thường xuyên được ETS dùng để paraphrase cho 'spacious/large'.",
+            "toeic_frequency": "high"
+          }
+        ],
+        "word_family": [
+          {
+            "word": "space",
+            "pos": "n",
+            "meaning_vi": "không gian, khoảng trống"
+          },
+          {
+            "word": "spacious",
+            "pos": "adj",
+            "meaning_vi": "rộng rãi"
+          },
+          {
+            "word": "spaciousness",
+            "pos": "n",
+            "meaning_vi": "sự rộng rãi"
+          }
+        ],
+        "collocations": [
+          "feature a spacious interior (sở hữu nội thất rộng rãi)",
+          "modern interior design (thiết kế nội thất hiện đại)"
+        ],
+        "example_en": "The newly remodeled conference venue boasts a spacious interior capable of seating up to 500 guests.",
+        "example_vi": "Địa điểm hội nghị mới được sửa sang tự hào có không gian nội thất rộng rãi với sức chứa lên đến 500 khách."
+      },
+      {
+        "index": 11,
+        "word_raw": "design",
+        "meaning_pdf": "thiết kế",
+        "word": "design",
+        "ipa_us": "/dɪˈzaɪn/",
+        "ipa_uk": "/dɪˈzaɪn/",
+        "pos": "n",
+        "meaning_vi": "thiết kế, kiểu dáng",
+        "synonyms": [
+          {
+            "word": "layout",
+            "pos": "n",
+            "ipa": "/ˈleɪ.aʊt/",
+            "meaning_vi": "bố cục, cách bố trí",
+            "paraphrase_note": "Rất hay paraphrase cho 'design' khi nói về cửa hàng, văn phòng hoặc trang web.",
+            "toeic_frequency": "very_high"
+          },
+          {
+            "word": "style",
+            "pos": "n",
+            "ipa": "/staɪl/",
+            "meaning_vi": "phong cách, kiểu dáng",
+            "paraphrase_note": "Thường dùng thay thế trong đánh giá sản phẩm hoặc kiến trúc ở Part 7.",
+            "toeic_frequency": "high"
+          }
+        ],
+        "word_family": [
+          {
+            "word": "design",
+            "pos": "v",
+            "meaning_vi": "thiết kế"
+          },
+          {
+            "word": "designer",
+            "pos": "n",
+            "meaning_vi": "nhà thiết kế"
+          }
+        ],
+        "collocations": [
+          "innovative design (thiết kế sáng tạo)",
+          "ergonomic design (thiết kế công thái học)"
+        ],
+        "example_en": "Customers praised the sleek design of the latest smartphone model for its comfort and ease of use.",
+        "example_vi": "Khách hàng khen ngợi thiết kế tinh tế của mẫu điện thoại thông minh mới nhất vì sự thoải mái và dễ sử dụng."
+      },
+      {
+        "index": 12,
+        "word_raw": "innovate",
+        "meaning_pdf": "sáng tạo",
+        "word": "innovate",
+        "ipa_us": "/ˈɪn.ə.veɪt/",
+        "ipa_uk": "/ˈɪn.ə.veɪt/",
+        "pos": "v",
+        "meaning_vi": "đổi mới, sáng tạo",
+        "synonyms": [
+          {
+            "word": "modernize",
+            "pos": "v",
+            "ipa": "/ˈmɑː.dər.naɪz/",
+            "meaning_vi": "hiện đại hóa",
+            "paraphrase_note": "Thường dùng trong Part 7 khi doanh nghiệp đổi mới quy trình hoặc cơ sở vật chất.",
+            "toeic_frequency": "high"
+          },
+          {
+            "word": "pioneer",
+            "pos": "v",
+            "ipa": "/ˌpaɪ.əˈnɪr/",
+            "meaning_vi": "tiên phong, mở đường",
+            "paraphrase_note": "Hay xuất hiện trong bài báo kinh doanh Part 7 nói về công ty công nghệ sáng tạo.",
+            "toeic_frequency": "high"
+          }
+        ],
+        "word_family": [
+          {
+            "word": "innovation",
+            "pos": "n",
+            "meaning_vi": "sự đổi mới, sáng kiến"
+          },
+          {
+            "word": "innovative",
+            "pos": "adj",
+            "meaning_vi": "có tính đổi mới, sáng tạo"
+          },
+          {
+            "word": "innovator",
+            "pos": "n",
+            "meaning_vi": "người đổi mới"
+          }
+        ],
+        "collocations": [
+          "constantly innovate (không ngừng đổi mới)",
+          "innovative approach (cách tiếp cận sáng tạo)"
+        ],
+        "example_en": "To remain competitive in the tech industry, companies must continuously innovate their product lines.",
+        "example_vi": "Để duy trì khả năng cạnh tranh trong ngành công nghệ, các công ty phải liên tục đổi mới các dòng sản phẩm của mình."
+      },
+      {
+        "index": 13,
+        "word_raw": "number",
+        "meaning_pdf": "con số",
+        "word": "number",
+        "ipa_us": "/ˈnʌm.bər/",
+        "ipa_uk": "/ˈnʌm.bər/",
+        "pos": "n",
+        "meaning_vi": "số lượng, con số",
+        "synonyms": [
+          {
+            "word": "figure",
+            "pos": "n",
+            "ipa": "/ˈfɪɡ.jər/",
+            "meaning_vi": "số liệu, con số",
+            "paraphrase_note": "Paraphrase cực phổ biến trong báo cáo tài chính, doanh số Part 3/4/7 (sales figures).",
+            "toeic_frequency": "very_high"
+          },
+          {
+            "word": "headcount",
+            "pos": "n",
+            "ipa": "/ˈhed.kaʊnt/",
+            "meaning_vi": "tổng số người tham dự / nhân sự",
+            "paraphrase_note": "Thường thay cho 'number of attendees' trong email tổ chức sự kiện và đặt tiệc.",
+            "toeic_frequency": "high"
+          },
+          {
+            "word": "quantity",
+            "pos": "n",
+            "ipa": "/ˈkwɑːn.t̬ə.t̬i/",
+            "meaning_vi": "số lượng",
+            "paraphrase_note": "Hay xuất hiện trong đơn đặt hàng (purchase order) để thay thế 'number of items'.",
+            "toeic_frequency": "very_high"
+          }
+        ],
+        "word_family": [
+          {
+            "word": "numerous",
+            "pos": "adj",
+            "meaning_vi": "nhiều, đông đảo"
+          },
+          {
+            "word": "numerical",
+            "pos": "adj",
+            "meaning_vi": "thuộc về con số"
+          }
+        ],
+        "collocations": [
+          "a growing number of (ngày càng nhiều)",
+          "final headcount / exact number (số lượng chính xác)"
+        ],
+        "example_en": "Please confirm the exact number of guests by Wednesday so we can finalize the catering order.",
+        "example_vi": "Vui lòng xác nhận số lượng khách chính xác trước thứ Tư để chúng tôi có thể chốt đơn đặt tiệc."
+      },
+      {
+        "index": 14,
+        "word_raw": "attendee",
+        "meaning_pdf": "người tham gia",
+        "word": "attendee",
+        "ipa_us": "/əˌtenˈdiː/",
+        "ipa_uk": "/əˌtenˈdiː/",
+        "pos": "n",
+        "meaning_vi": "người tham dự",
+        "synonyms": [
+          {
+            "word": "participant",
+            "pos": "n",
+            "ipa": "/pɑːrˈtɪs.ə.pənt/",
+            "meaning_vi": "người tham gia",
+            "paraphrase_note": "Cặp từ đồng nghĩa tần suất cao nhất trong TOEIC cho hội thảo, hội nghị, khóa đào tạo.",
+            "toeic_frequency": "very_high"
+          },
+          {
+            "word": "guest",
+            "pos": "n",
+            "ipa": "/ɡest/",
+            "meaning_vi": "khách mời",
+            "paraphrase_note": "Dùng thay cho 'attendee' trong ngữ cảnh tiệc kỷ niệm hoặc lễ trao giải.",
+            "toeic_frequency": "very_high"
+          }
+        ],
+        "word_family": [
+          {
+            "word": "attend",
+            "pos": "v",
+            "meaning_vi": "tham dự"
+          },
+          {
+            "word": "attendance",
+            "pos": "n",
+            "meaning_vi": "sự tham dự, số người tham dự"
+          }
+        ],
+        "collocations": [
+          "conference attendees (người tham dự hội nghị)",
+          "registered attendees (những người đã đăng ký tham dự)"
+        ],
+        "example_en": "All workshop attendees will receive a certificate of completion and a digital copy of the presentation slides.",
+        "example_vi": "Tất cả người tham dự hội thảo sẽ nhận được giấy chứng nhận hoàn thành và bản sao kỹ thuật số của các trang trình chiếu."
+      },
+      {
+        "index": 15,
+        "word_raw": "book table",
+        "meaning_pdf": "đặt bàn",
+        "word": "book a table",
+        "ipa_us": "/bʊk ə ˈteɪ.bəl/",
+        "ipa_uk": "/bʊk ə ˈteɪ.bəl/",
+        "pos": "phrase",
+        "meaning_vi": "đặt bàn (tại nhà hàng)",
+        "synonyms": [
+          {
+            "word": "make a reservation",
+            "pos": "phrase",
+            "ipa": "/meɪk ə ˌrez.ərˈveɪ.ʃən/",
+            "meaning_vi": "đặt chỗ trước",
+            "paraphrase_note": "Paraphrase kinh điển trong Part 3/4/7 về nhà hàng và khách sạn.",
+            "toeic_frequency": "very_high"
+          },
+          {
+            "word": "reserve seating",
+            "pos": "phrase",
+            "ipa": "/rɪˈzɜːrv ˈsiː.t̬ɪŋ/",
+            "meaning_vi": "đặt chỗ ngồi trước",
+            "paraphrase_note": "Thường xuất hiện trong email đặt tiệc nhóm lớn cho công ty.",
+            "toeic_frequency": "high"
+          }
+        ],
+        "word_family": [
+          {
+            "word": "booking",
+            "pos": "n",
+            "meaning_vi": "việc đặt chỗ, đặt vé"
+          }
+        ],
+        "collocations": [
+          "book a table in advance (đặt bàn trước)",
+          "book a private dining room (đặt phòng ăn riêng)"
+        ],
+        "example_en": "I called the restaurant to book a table for twelve people for our client dinner next Tuesday.",
+        "example_vi": "Tôi đã gọi cho nhà hàng để đặt một bàn cho mười hai người cho bữa tối tiếp khách hàng vào thứ Ba tới."
+      },
+      {
+        "index": 16,
+        "word_raw": "whether or not",
+        "meaning_pdf": "dù có hay ko",
+        "word": "whether or not",
+        "ipa_us": "/ˈweð.ər ɔːr nɑːt/",
+        "ipa_uk": "/ˈweð.ər ɔː nɒt/",
+        "pos": "conj",
+        "meaning_vi": "cho dù có ... hay không",
+        "synonyms": [
+          {
+            "word": "regardless of whether",
+            "pos": "phrase",
+            "ipa": "/rɪˈɡɑːrd.ləs əv ˈweð.ər/",
+            "meaning_vi": "bất kể là có ... hay không",
+            "paraphrase_note": "Cấu trúc hay xuất hiện trong câu hỏi điều kiện và chính sách Part 5/6/7.",
+            "toeic_frequency": "high"
+          },
+          {
+            "word": "if",
+            "pos": "conj",
+            "ipa": "/ɪf/",
+            "meaning_vi": "liệu rằng",
+            "paraphrase_note": "Dùng tương đương trong mệnh đề danh từ (let us know if / whether you can attend).",
+            "toeic_frequency": "very_high"
+          }
+        ],
+        "word_family": [],
+        "collocations": [
+          "confirm whether or not (xác nhận liệu có hay không)",
+          "decide whether or not to (quyết định xem có nên ... hay không)"
+        ],
+        "example_en": "Please reply to this message by Friday to let us know whether or not you plan to attend the banquet.",
+        "example_vi": "Vui lòng trả lời tin nhắn này trước thứ Sáu để cho chúng tôi biết liệu bạn có dự định tham dự bữa tiệc hay không."
+      },
+      {
+        "index": 17,
+        "word_raw": "intend for",
+        "meaning_pdf": "dành cho",
+        "word": "intend for",
+        "ipa_us": "/ɪnˈtend fɔːr/",
+        "ipa_uk": "/ɪnˈtend fɔːr/",
+        "pos": "phrase",
+        "meaning_vi": "dành cho, nhắm tới đối tượng",
+        "synonyms": [
+          {
+            "word": "design for",
+            "pos": "phrase",
+            "ipa": "/dɪˈzaɪn fɔːr/",
+            "meaning_vi": "được thiết kế dành cho",
+            "paraphrase_note": "Cấu trúc bị động 'be intended for' hay được paraphrase bằng 'be designed for' trong Part 7.",
+            "toeic_frequency": "very_high"
+          },
+          {
+            "word": "aim at",
+            "pos": "phrase",
+            "ipa": "/eɪm æt/",
+            "meaning_vi": "nhắm tới (đối tượng mục tiêu)",
+            "paraphrase_note": "Hay dùng trong câu hỏi 'Who is this notice intended for?' <-> 'Who is the target audience?'.",
+            "toeic_frequency": "very_high"
+          }
+        ],
+        "word_family": [
+          {
+            "word": "intend",
+            "pos": "v",
+            "meaning_vi": "dự định, có ý định"
+          },
+          {
+            "word": "intention",
+            "pos": "n",
+            "meaning_vi": "ý định, mục đích"
+          },
+          {
+            "word": "intentional",
+            "pos": "adj",
+            "meaning_vi": "có chủ ý"
+          }
+        ],
+        "collocations": [
+          "be intended for internal use (dành cho mục đích sử dụng nội bộ)",
+          "be intended for all staff (dành cho toàn thể nhân viên)"
+        ],
+        "example_en": "This introductory training course is intended for newly hired sales representatives.",
+        "example_vi": "Khóa đào tạo nhập môn này dành cho các đại diện bán hàng mới được tuyển dụng."
+      },
+      {
+        "index": 18,
+        "word_raw": "temporary",
+        "meaning_pdf": "tạm thời",
+        "word": "temporary",
+        "ipa_us": "/ˈtem.pə.rer.i/",
+        "ipa_uk": "/ˈtem.pər.ər.i/",
+        "pos": "adj",
+        "meaning_vi": "tạm thời, thời vụ",
+        "synonyms": [
+          {
+            "word": "short-term",
+            "pos": "adj",
+            "ipa": "/ˌʃɔːrtˈtɜːrm/",
+            "meaning_vi": "ngắn hạn",
+            "paraphrase_note": "Cặp paraphrase cực hay gặp cho hợp đồng hoặc vị trí việc làm (temporary staff = short-term workers).",
+            "toeic_frequency": "very_high"
+          },
+          {
+            "word": "interim",
+            "pos": "adj",
+            "ipa": "/ˈɪn.t̬ər.ɪm/",
+            "meaning_vi": "lâm thời, tạm quyền",
+            "paraphrase_note": "Thường xuất hiện trong thông báo bổ nhiệm nhân sự (interim director/manager) ở Part 7.",
+            "toeic_frequency": "high"
+          },
+          {
+            "word": "provisional",
+            "pos": "adj",
+            "ipa": "/prəˈvɪʒ.ən.əl/",
+            "meaning_vi": "tạm thời, dự kiến",
+            "paraphrase_note": "Dùng cho lịch trình hoặc thỏa thuận tạm thời trong Part 6/7.",
+            "toeic_frequency": "high"
+          }
+        ],
+        "word_family": [
+          {
+            "word": "temporarily",
+            "pos": "adv",
+            "meaning_vi": "một cách tạm thời"
+          }
+        ],
+        "collocations": [
+          "temporary employee (nhân viên thời vụ/tạm thời)",
+          "temporary closure (việc đóng cửa tạm thời)"
+        ],
+        "example_en": "The warehouse hired ten temporary workers to help handle the surge in holiday shipments.",
+        "example_vi": "Nhà kho đã thuê mười công nhân thời vụ để hỗ trợ xử lý lượng hàng hóa tăng vọt trong dịp lễ."
+      },
+      {
+        "index": 19,
+        "word_raw": "advance ticket",
+        "meaning_pdf": "vé trước",
+        "word": "advance ticket",
+        "ipa_us": "/ədˈvæns ˈtɪk.ɪt/",
+        "ipa_uk": "/ədˈvɑːns ˈtɪk.ɪt/",
+        "pos": "phrase",
+        "meaning_vi": "vé đặt trước, vé mua sớm",
+        "synonyms": [
+          {
+            "word": "early-bird pass",
+            "pos": "phrase",
+            "ipa": "/ˌɜːr.liˈbɜːrd pæs/",
+            "meaning_vi": "vé ưu đãi mua sớm",
+            "paraphrase_note": "Xuất hiện nhiều trong tờ rơi quảng cáo sự kiện, hội nghị Part 7.",
+            "toeic_frequency": "high"
+          },
+          {
+            "word": "pre-purchased admission",
+            "pos": "phrase",
+            "ipa": "/ˌpriːˈpɜːr.tʃəst ədˈmɪʃ.ən/",
+            "meaning_vi": "vé vào cửa mua trước",
+            "paraphrase_note": "Trong TOEIC, 'ticket' thường được paraphrase thành 'admission' hoặc 'pass'.",
+            "toeic_frequency": "high"
+          }
+        ],
+        "word_family": [
+          {
+            "word": "advance",
+            "pos": "n",
+            "meaning_vi": "sự tiến bộ; khoản ứng trước"
+          },
+          {
+            "word": "advanced",
+            "pos": "adj",
+            "meaning_vi": "tiên tiến, nâng cao"
+          }
+        ],
+        "collocations": [
+          "purchase advance tickets (mua vé trước)",
+          "in advance (trước thời hạn)"
+        ],
+        "example_en": "Advance tickets for the charity concert are available online at a discounted rate until May 10.",
+        "example_vi": "Vé đặt trước cho buổi hòa nhạc từ thiện hiện có bán trực tuyến với mức giá ưu đãi cho đến ngày 10 tháng 5."
+      },
+      {
+        "index": 20,
+        "word_raw": "prior to",
+        "meaning_pdf": "trước",
+        "word": "prior to",
+        "ipa_us": "/ˈpraɪ.ər tuː/",
+        "ipa_uk": "/ˈpraɪ.ər tuː/",
+        "pos": "prep",
+        "meaning_vi": "trước (một thời điểm hoặc sự kiện)",
+        "synonyms": [
+          {
+            "word": "before",
+            "pos": "prep",
+            "ipa": "/bɪˈfɔːr/",
+            "meaning_vi": "trước khi",
+            "paraphrase_note": "Cặp paraphrase 100% xuất hiện trong mọi đề TOEIC Part 5/6/7. Lưu ý: sau 'prior to' là N hoặc V-ing.",
+            "toeic_frequency": "very_high"
+          },
+          {
+            "word": "ahead of",
+            "pos": "prep",
+            "ipa": "/əˈhed əv/",
+            "meaning_vi": "trước (thời hạn, lịch trình)",
+            "paraphrase_note": "Hay dùng với 'ahead of schedule' hoặc 'ahead of the deadline'.",
+            "toeic_frequency": "very_high"
+          }
+        ],
+        "word_family": [
+          {
+            "word": "prior",
+            "pos": "adj",
+            "meaning_vi": "trước đó (prior experience/notice)"
+          },
+          {
+            "word": "priority",
+            "pos": "n",
+            "meaning_vi": "sự ưu tiên"
+          }
+        ],
+        "collocations": [
+          "prior to departure (trước khi khởi hành)",
+          "prior to the deadline (trước hạn chót)"
+        ],
+        "example_en": "All travelers must check in online at least two hours prior to their scheduled departure.",
+        "example_vi": "Tất cả hành khách phải làm thủ tục trực tuyến ít nhất hai giờ trước giờ khởi hành dự kiến."
+      },
+      {
+        "index": 21,
+        "word_raw": "extend our sincere thanks",
+        "meaning_pdf": "bày tỏ những lời cảm ơn chân thành",
+        "word": "extend our sincere thanks",
+        "ipa_us": "/ɪkˈstend aʊər sɪnˈsɪr θæŋks/",
+        "ipa_uk": "/ɪkˈstend aʊə sɪnˈsɪə θæŋks/",
+        "pos": "phrase",
+        "meaning_vi": "gửi lời cảm ơn chân thành",
+        "synonyms": [
+          {
+            "word": "express our gratitude",
+            "pos": "phrase",
+            "ipa": "/ɪkˈspres aʊər ˈɡræt̬.ə.tuːd/",
+            "meaning_vi": "bày tỏ lòng biết ơn",
+            "paraphrase_note": "Cụm từ trang trọng hay xuất hiện trong đoạn kết email và thư cảm ơn Part 7.",
+            "toeic_frequency": "very_high"
+          },
+          {
+            "word": "offer our appreciation",
+            "pos": "phrase",
+            "ipa": "/ˈɔː.fər aʊər əˌpriː.ʃiˈeɪ.ʃən/",
+            "meaning_vi": "gửi lời trân trọng cảm ơn",
+            "paraphrase_note": "Thường dùng để paraphrase cho 'thank' trong câu hỏi mục đích thư (Part 7).",
+            "toeic_frequency": "high"
+          }
+        ],
+        "word_family": [
+          {
+            "word": "sincere",
+            "pos": "adj",
+            "meaning_vi": "chân thành"
+          },
+          {
+            "word": "sincerely",
+            "pos": "adv",
+            "meaning_vi": "một cách chân thành"
+          },
+          {
+            "word": "sincerity",
+            "pos": "n",
+            "meaning_vi": "sự chân thành"
+          }
+        ],
+        "collocations": [
+          "extend sincere apologies (gửi lời xin lỗi chân thành)",
+          "extend an invitation (gửi lời mời)"
+        ],
+        "example_en": "We would like to extend our sincere thanks to everyone who volunteered at the community fundraiser.",
+        "example_vi": "Chúng tôi xin gửi lời cảm ơn chân thành đến tất cả những ai đã tình nguyện tại sự kiện gây quỹ cộng đồng."
+      },
+      {
+        "index": 22,
+        "word_raw": "retire",
+        "meaning_pdf": "về hưu",
+        "word": "retire",
+        "ipa_us": "/rɪˈtaɪr/",
+        "ipa_uk": "/rɪˈtaɪər/",
+        "pos": "v",
+        "meaning_vi": "nghỉ hưu, về hưu",
+        "synonyms": [
+          {
+            "word": "step down",
+            "pos": "phrase",
+            "ipa": "/step daʊn/",
+            "meaning_vi": "từ chức, rút lui khỏi vị trí",
+            "paraphrase_note": "Rất hay paraphrase cho 'retire' khi nói về giám đốc hoặc quản lý cấp cao trong Part 4/7.",
+            "toeic_frequency": "very_high"
+          },
+          {
+            "word": "leave the workforce",
+            "pos": "phrase",
+            "ipa": "/liːv ðə ˈwɜːrk.fɔːrs/",
+            "meaning_vi": "rời khỏi lực lượng lao động",
+            "paraphrase_note": "Thỉnh thoảng xuất hiện trong bài báo nhân sự Part 7.",
+            "toeic_frequency": "high"
+          }
+        ],
+        "word_family": [
+          {
+            "word": "retirement",
+            "pos": "n",
+            "meaning_vi": "sự nghỉ hưu"
+          },
+          {
+            "word": "retired",
+            "pos": "adj",
+            "meaning_vi": "đã nghỉ hưu"
+          },
+          {
+            "word": "retiree",
+            "pos": "n",
+            "meaning_vi": "người đã nghỉ hưu"
+          }
+        ],
+        "collocations": [
+          "retire from a position (nghỉ hưu khỏi một vị trí)",
+          "retirement party (tiệc chia tay nghỉ hưu)"
+        ],
+        "example_en": "After thirty years of distinguished service, Mr. Park plans to retire at the end of next month.",
+        "example_vi": "Sau ba mươi năm cống hiến xuất sắc, ông Park dự định sẽ nghỉ hưu vào cuối tháng tới."
+      }
+    ]
+  },
+  {
+    "story_number": 17,
+    "page": 23,
+    "title": "Ngày cuối tuần",
+    "content_raw": "Hôm nay là cuối tuần, Tin thật sự muốn đi đâu đó để giảm cằn thẳng vì nguyên cả tuần rồi Tin tin có đến 3 project1 và phải chạy để không bị behind schedule2. Tin muốn đi museum3, nhưng mà concert4 cuối tuần này cũng đang có discount5 đến 30% nên Tin đang phân vân. Tin rủ những người bạn của mình thì họ lại muốn đi đến trung tâm thương mại Vincom mới mở. Vì ở đó sẽ có rất nhiều loại hình entertainment6 nên sẽ vui lắm. Tin đồng ý. Để attract7 customer8 nhiều hơn, Vincon đã treo băng rôn quảng cáo khá lớn và phát brochure9 trước đó cả tuần. Tới nơi, cả nhóm vô cùng impressed10 bởi design11 của toà nhà. Từ elevator12 cho đến đèn trang trí, nội thất,… quá hoàn hảo. Họ quả thật là expert13 trong việc chinh phục khách hàng. Đúng là không phụ lòng expect14 của khách hàng, cũng không không advertise15 sai sự thật. Ngày nay, ngoài việc ăn no qua, thì việc mặc đẹp, mặc durable16 và items17 có giá reasonable18 là những điều không thể bỏ qua. Tin và bạn đi vào khu vực trò chơi thì may mắn fill out a form19 mà nhận được 1 voucher20 trị giá là 1 vacation21 2 ngày 3 đêm lại Đà Lạt, cùng với complimentary22 tất cả bữa ăn. Cả nhóm vô cùng mãn nguyện.",
+    "content_marked": "Hôm nay là cuối tuần, Tin thật sự muốn đi đâu đó để giảm cằn thẳng vì nguyên cả tuần rồi Tin tin có đến 3 {{project|1}} và phải chạy để không bị {{behind schedule|2}}. Tin muốn đi {{museum|3}}, nhưng mà {{concert|4}} cuối tuần này cũng đang có {{discount|5}} đến 30% nên Tin đang phân vân. Tin rủ những người bạn của mình thì họ lại muốn đi đến trung tâm thương mại Vincom mới mở. Vì ở đó sẽ có rất nhiều loại hình {{entertainment|6}} nên sẽ vui lắm. Tin đồng ý. Để {{attract|7}} {{customer|8}} nhiều hơn, Vincon đã treo băng rôn quảng cáo khá lớn và phát {{brochure|9}} trước đó cả tuần. Tới nơi, cả nhóm vô cùng {{impressed|10}} bởi {{design|11}} của toà nhà. Từ {{elevator|12}} cho đến đèn trang trí, nội thất,… quá hoàn hảo. Họ quả thật là {{expert|13}} trong việc chinh phục khách hàng. Đúng là không phụ lòng {{expect|14}} của khách hàng, cũng không không {{advertise|15}} sai sự thật. Ngày nay, ngoài việc ăn no qua, thì việc mặc đẹp, mặc {{durable|16}} và {{items|17}} có giá {{reasonable|18}} là những điều không thể bỏ qua. Tin và bạn đi vào khu vực trò chơi thì may mắn {{fill out a form|19}} mà nhận được 1 {{voucher|20}} trị giá là 1 {{vacation|21}} 2 ngày 3 đêm lại Đà Lạt, cùng với {{complimentary|22}} tất cả bữa ăn. Cả nhóm vô cùng mãn nguyện.",
+    "vocab_count": 22,
+    "vocabs": [
+      {
+        "index": 1,
+        "word_raw": "project",
+        "meaning_pdf": "dự án",
+        "word": "project",
+        "ipa_us": "/ˈprɑː.dʒekt/",
+        "ipa_uk": "/ˈprɒdʒ.ekt/",
+        "pos": "n",
+        "meaning_vi": "dự án",
+        "synonyms": [
+          {
+            "word": "initiative",
+            "pos": "n",
+            "ipa": "/ɪˈnɪʃ.ə.t̬ɪv/",
+            "meaning_vi": "sáng kiến, dự án chiến lược",
+            "paraphrase_note": "ETS cực thích dùng 'initiative' để paraphrase cho 'project' trong Part 4/7 về doanh nghiệp.",
+            "toeic_frequency": "very_high"
+          },
+          {
+            "word": "assignment",
+            "pos": "n",
+            "ipa": "/əˈsaɪn.mənt/",
+            "meaning_vi": "nhiệm vụ, dự án được giao",
+            "paraphrase_note": "Xuất hiện nhiều trong hội thoại Part 3 khi đồng nghiệp bàn về khối lượng công việc.",
+            "toeic_frequency": "very_high"
+          },
+          {
+            "word": "undertaking",
+            "pos": "n",
+            "ipa": "/ˌʌn.dərˈteɪ.kɪŋ/",
+            "meaning_vi": "công trình, dự án lớn",
+            "paraphrase_note": "Thường gặp trong bài báo Part 7 mô tả dự án quy mô lớn (major undertaking).",
+            "toeic_frequency": "high"
+          }
+        ],
+        "word_family": [
+          {
+            "word": "project",
+            "pos": "v",
+            "meaning_vi": "dự báo, dự kiến (trọng âm 2: /prəˈdʒekt/)"
+          },
+          {
+            "word": "projection",
+            "pos": "n",
+            "meaning_vi": "sự dự báo (doanh thu, ngân sách)"
+          }
+        ],
+        "collocations": [
+          "project deadline (hạn chót dự án)",
+          "oversee a project (giám sát một dự án)"
+        ],
+        "example_en": "Our engineering team has been working overtime to complete the software development project before the deadline.",
+        "example_vi": "Đội ngũ kỹ thuật của chúng tôi đã làm thêm giờ để hoàn thành dự án phát triển phần mềm trước hạn chót."
+      },
+      {
+        "index": 2,
+        "word_raw": "behind schedule",
+        "meaning_pdf": "chậm tiến độ",
+        "word": "behind schedule",
+        "ipa_us": "/bɪˈhaɪnd ˈskedʒ.uːl/",
+        "ipa_uk": "/bɪˈhaɪnd ˈʃedʒ.uːl/",
+        "pos": "phrase",
+        "meaning_vi": "chậm tiến độ, trễ lịch trình",
+        "synonyms": [
+          {
+            "word": "delayed",
+            "pos": "adj",
+            "ipa": "/dɪˈleɪd/",
+            "meaning_vi": "bị trì hoãn, chậm trễ",
+            "paraphrase_note": "Paraphrase kinh điển trong Part 3/4/7 cho 'fall behind schedule'.",
+            "toeic_frequency": "very_high"
+          },
+          {
+            "word": "overdue",
+            "pos": "adj",
+            "ipa": "/ˌoʊ.vərˈduː/",
+            "meaning_vi": "quá hạn",
+            "paraphrase_note": "Dùng cho báo cáo, thanh toán hoặc lô hàng bị trễ hạn.",
+            "toeic_frequency": "very_high"
+          },
+          {
+            "word": "running late",
+            "pos": "phrase",
+            "ipa": "/ˈrʌn.ɪŋ leɪt/",
+            "meaning_vi": "đang bị trễ giờ",
+            "paraphrase_note": "Rất hay dùng trong hội thoại Part 3 khi nói về chuyến bay, cuộc họp hoặc giao hàng.",
+            "toeic_frequency": "high"
+          }
+        ],
+        "word_family": [
+          {
+            "word": "schedule",
+            "pos": "n",
+            "meaning_vi": "lịch trình, tiến độ"
+          },
+          {
+            "word": "scheduled",
+            "pos": "adj",
+            "meaning_vi": "theo lịch trình, dự kiến"
+          }
+        ],
+        "collocations": [
+          "fall behind schedule (bị chậm tiến độ)",
+          "ahead of schedule (vượt tiến độ)"
+        ],
+        "example_en": "Because of the shortage of raw materials, the factory construction is currently two weeks behind schedule.",
+        "example_vi": "Do tình trạng thiếu hụt nguyên vật liệu, việc xây dựng nhà máy hiện đang chậm tiến độ hai tuần."
+      },
+      {
+        "index": 3,
+        "word_raw": "museum",
+        "meaning_pdf": "bảo tàng",
+        "word": "museum",
+        "ipa_us": "/mjuːˈziː.əm/",
+        "ipa_uk": "/mjuːˈziː.əm/",
+        "pos": "n",
+        "meaning_vi": "bảo tàng",
+        "synonyms": [
+          {
+            "word": "gallery",
+            "pos": "n",
+            "ipa": "/ˈɡæl.ər.i/",
+            "meaning_vi": "phòng trưng bày, triển lãm nghệ thuật",
+            "paraphrase_note": "Thường đi kèm hoặc thay thế 'art museum' trong Part 4 (bài hướng dẫn tham quan) và Part 7.",
+            "toeic_frequency": "very_high"
+          },
+          {
+            "word": "exhibition center",
+            "pos": "n",
+            "ipa": "/ˌek.səˈbɪʃ.ən ˈsen.t̬ər/",
+            "meaning_vi": "trung tâm triển lãm",
+            "paraphrase_note": "Xuất hiện trong thông báo văn hóa hoặc quảng cáo du lịch Part 7.",
+            "toeic_frequency": "high"
+          }
+        ],
+        "word_family": [],
+        "collocations": [
+          "museum curator (người phụ trách bảo tàng)",
+          "museum admission (vé vào cửa bảo tàng)"
+        ],
+        "example_en": "The city history museum will extend its opening hours on weekends for the special photography exhibit.",
+        "example_vi": "Bảo tàng lịch sử thành phố sẽ kéo dài giờ mở cửa vào cuối tuần cho buổi triển lãm nhiếp ảnh đặc biệt."
+      },
+      {
+        "index": 4,
+        "word_raw": "concert",
+        "meaning_pdf": "buổi hoà nhạc",
+        "word": "concert",
+        "ipa_us": "/ˈkɑːn.sɜːrt/",
+        "ipa_uk": "/ˈkɒn.sət/",
+        "pos": "n",
+        "meaning_vi": "buổi hòa nhạc",
+        "synonyms": [
+          {
+            "word": "performance",
+            "pos": "n",
+            "ipa": "/pərˈfɔːr.məns/",
+            "meaning_vi": "buổi biểu diễn",
+            "paraphrase_note": "Cặp paraphrase cực phổ biến trong Part 3/4/7 (concert ticket <-> performance admission).",
+            "toeic_frequency": "very_high"
+          },
+          {
+            "word": "recital",
+            "pos": "n",
+            "ipa": "/rɪˈsaɪ.t̬əl/",
+            "meaning_vi": "buổi độc tấu, hòa nhạc thính phòng",
+            "paraphrase_note": "Thỉnh thoảng xuất hiện trong bài nghe Part 4 giới thiệu nghệ sĩ âm nhạc.",
+            "toeic_frequency": "high"
+          }
+        ],
+        "word_family": [],
+        "collocations": [
+          "concert hall (nhà hát hòa nhạc)",
+          "benefit concert (buổi hòa nhạc gây quỹ)"
+        ],
+        "example_en": "Tickets for the outdoor symphony concert sold out within two hours of going on sale.",
+        "example_vi": "Vé cho buổi hòa nhạc giao hưởng ngoài trời đã bán hết chỉ trong vòng hai giờ kể từ khi mở bán."
+      },
+      {
+        "index": 5,
+        "word_raw": "discount",
+        "meaning_pdf": "giảm giá",
+        "word": "discount",
+        "ipa_us": "/ˈdɪs.kaʊnt/",
+        "ipa_uk": "/ˈdɪs.kaʊnt/",
+        "pos": "n",
+        "meaning_vi": "sự giảm giá, chiết khấu",
+        "synonyms": [
+          {
+            "word": "price reduction",
+            "pos": "phrase",
+            "ipa": "/praɪs rɪˈdʌk.ʃən/",
+            "meaning_vi": "việc giảm giá",
+            "paraphrase_note": "Paraphrase kinh điển của ETS cho 'discount' trong câu hỏi Part 3/4/7.",
+            "toeic_frequency": "very_high"
+          },
+          {
+            "word": "markdown",
+            "pos": "n",
+            "ipa": "/ˈmɑːrk.daʊn/",
+            "meaning_vi": "mức hạ giá (bán lẻ)",
+            "paraphrase_note": "Hay xuất hiện trong quảng cáo cửa hàng bán lẻ hoặc thông báo khuyến mãi Part 7.",
+            "toeic_frequency": "high"
+          },
+          {
+            "word": "rebate",
+            "pos": "n",
+            "ipa": "/ˈriː.beɪt/",
+            "meaning_vi": "khoản hoàn tiền chiết khấu",
+            "paraphrase_note": "Thường gặp trong ngữ cảnh mua sỉ hoặc chương trình khuyến mãi điện tử.",
+            "toeic_frequency": "high"
+          }
+        ],
+        "word_family": [
+          {
+            "word": "discount",
+            "pos": "v",
+            "meaning_vi": "giảm giá, chiết khấu"
+          },
+          {
+            "word": "discounted",
+            "pos": "adj",
+            "meaning_vi": "được giảm giá (discounted rate)"
+          }
+        ],
+        "collocations": [
+          "offer a 20% discount (giảm giá 20%)",
+          "bulk discount (chiết khấu khi mua số lượng lớn)"
+        ],
+        "example_en": "Members of the loyalty program receive a fifteen percent discount on all seasonal merchandise.",
+        "example_vi": "Thành viên của chương trình khách hàng thân thiết nhận được mức giảm giá 15% cho tất cả hàng hóa theo mùa."
+      },
+      {
+        "index": 6,
+        "word_raw": "entertainment",
+        "meaning_pdf": "vui chơi giải trí",
+        "word": "entertainment",
+        "ipa_us": "/ˌen.t̬ərˈteɪn.mənt/",
+        "ipa_uk": "/ˌen.təˈteɪn.mənt/",
+        "pos": "n",
+        "meaning_vi": "sự giải trí, hoạt động vui chơi giải trí",
+        "synonyms": [
+          {
+            "word": "recreation",
+            "pos": "n",
+            "ipa": "/ˌrek.riˈeɪ.ʃən/",
+            "meaning_vi": "hoạt động giải trí, tiêu khiển",
+            "paraphrase_note": "Hay xuất hiện trong quảng cáo khu nghỉ dưỡng, trung tâm cộng đồng Part 7.",
+            "toeic_frequency": "high"
+          },
+          {
+            "word": "leisure",
+            "pos": "n",
+            "ipa": "/ˈliː.ʒər/",
+            "meaning_vi": "thời gian rảnh rỗi, hoạt động thư giãn",
+            "paraphrase_note": "Thường đi trong cụm 'leisure facilities' để paraphrase cho 'entertainment options'.",
+            "toeic_frequency": "high"
+          }
+        ],
+        "word_family": [
+          {
+            "word": "entertain",
+            "pos": "v",
+            "meaning_vi": "giải trí, tiếp đãi (khách hàng)"
+          },
+          {
+            "word": "entertaining",
+            "pos": "adj",
+            "meaning_vi": "thú vị, mang tính giải trí"
+          },
+          {
+            "word": "entertainer",
+            "pos": "n",
+            "meaning_vi": "nghệ sĩ biểu diễn"
+          }
+        ],
+        "collocations": [
+          "live entertainment (biểu diễn giải trí trực tiếp)",
+          "entertainment industry (ngành công nghiệp giải trí)"
+        ],
+        "example_en": "The downtown shopping complex features fine dining, a cinema, and live entertainment every weekend.",
+        "example_vi": "Khu phức hợp mua sắm trung tâm thành phố có nhà hàng cao cấp, rạp chiếu phim và biểu diễn giải trí trực tiếp vào mỗi cuối tuần."
+      },
+      {
+        "index": 7,
+        "word_raw": "attract",
+        "meaning_pdf": "thu hút",
+        "word": "attract",
+        "ipa_us": "/əˈtrækt/",
+        "ipa_uk": "/əˈtrækt/",
+        "pos": "v",
+        "meaning_vi": "thu hút, lôi cuốn",
+        "synonyms": [
+          {
+            "word": "draw",
+            "pos": "v",
+            "ipa": "/drɔː/",
+            "meaning_vi": "thu hút (khách hàng, đám đông)",
+            "paraphrase_note": "Cặp paraphrase cực mạnh: 'attract customers/visitors' <-> 'draw crowds/patrons'.",
+            "toeic_frequency": "very_high"
+          },
+          {
+            "word": "appeal to",
+            "pos": "phrase",
+            "ipa": "/əˈpiːl tuː/",
+            "meaning_vi": "hấp dẫn đối với",
+            "paraphrase_note": "Thường dùng trong chiến lược tiếp thị Part 6/7 (appeal to younger consumers).",
+            "toeic_frequency": "very_high"
+          }
+        ],
+        "word_family": [
+          {
+            "word": "attraction",
+            "pos": "n",
+            "meaning_vi": "điểm thu hút, sức hấp dẫn"
+          },
+          {
+            "word": "attractive",
+            "pos": "adj",
+            "meaning_vi": "hấp dẫn, thu hút"
+          }
+        ],
+        "collocations": [
+          "attract new customers (thu hút khách hàng mới)",
+          "attract top talent (thu hút nhân tài hàng đầu)"
+        ],
+        "example_en": "The retail chain launched a social media campaign to attract younger shoppers to its stores.",
+        "example_vi": "Chuỗi bán lẻ đã phát động một chiến dịch truyền thông xã hội để thu hút những người mua sắm trẻ tuổi đến các cửa hàng của mình."
+      },
+      {
+        "index": 8,
+        "word_raw": "customer",
+        "meaning_pdf": "khách hàng",
+        "word": "customer",
+        "ipa_us": "/ˈkʌs.tə.mər/",
+        "ipa_uk": "/ˈkʌs.tə.mər/",
+        "pos": "n",
+        "meaning_vi": "khách hàng",
+        "synonyms": [
+          {
+            "word": "client",
+            "pos": "n",
+            "ipa": "/ˈklaɪ.ənt/",
+            "meaning_vi": "khách hàng (dịch vụ chuyên nghiệp, doanh nghiệp)",
+            "paraphrase_note": "Cặp từ đồng nghĩa xuất hiện nhiều nhất trong toàn bộ đề thi TOEIC.",
+            "toeic_frequency": "very_high"
+          },
+          {
+            "word": "patron",
+            "pos": "n",
+            "ipa": "/ˈpeɪ.trən/",
+            "meaning_vi": "khách quen, khách hàng (nhà hàng, thư viện, khách sạn)",
+            "paraphrase_note": "Rất hay xuất hiện trong thông báo của nhà hàng, rạp hát hoặc thư viện (Part 4/7).",
+            "toeic_frequency": "very_high"
+          },
+          {
+            "word": "consumer",
+            "pos": "n",
+            "ipa": "/kənˈsuː.mər/",
+            "meaning_vi": "người tiêu dùng",
+            "paraphrase_note": "Thường dùng trong bài báo kinh tế hoặc nghiên cứu thị trường Part 7.",
+            "toeic_frequency": "very_high"
+          }
+        ],
+        "word_family": [
+          {
+            "word": "customize",
+            "pos": "v",
+            "meaning_vi": "tùy chỉnh theo yêu cầu khách hàng"
+          },
+          {
+            "word": "custom",
+            "pos": "adj",
+            "meaning_vi": "đặt làm riêng"
+          }
+        ],
+        "collocations": [
+          "customer satisfaction (sự hài lòng của khách hàng)",
+          "customer service representative (nhân viên chăm sóc khách hàng)"
+        ],
+        "example_en": "Our customer service team strives to resolve all billing inquiries within twenty-four hours.",
+        "example_vi": "Đội ngũ chăm sóc khách hàng của chúng tôi nỗ lực giải quyết mọi thắc mắc về hóa đơn trong vòng 24 giờ."
+      },
+      {
+        "index": 9,
+        "word_raw": "brochure",
+        "meaning_pdf": "tờ rơi",
+        "word": "brochure",
+        "ipa_us": "/broʊˈʃʊr/",
+        "ipa_uk": "/ˈbrəʊ.ʃər/",
+        "pos": "n",
+        "meaning_vi": "tờ gấp quảng cáo, sách giới thiệu mỏng",
+        "synonyms": [
+          {
+            "word": "pamphlet",
+            "pos": "n",
+            "ipa": "/ˈpæm.flət/",
+            "meaning_vi": "sách nhỏ, tờ rơi thông tin",
+            "paraphrase_note": "Paraphrase trực tiếp cho 'brochure' trong Part 3/4/7 về du lịch và hội chợ.",
+            "toeic_frequency": "very_high"
+          },
+          {
+            "word": "flyer",
+            "pos": "n",
+            "ipa": "/ˈflaɪ.ər/",
+            "meaning_vi": "tờ rơi quảng cáo",
+            "paraphrase_note": "Thường dùng thay thế trong ngữ cảnh quảng bá sự kiện hoặc khai trương cửa hàng.",
+            "toeic_frequency": "very_high"
+          },
+          {
+            "word": "booklet",
+            "pos": "n",
+            "ipa": "/ˈbʊk.lət/",
+            "meaning_vi": "cuốn sách nhỏ, cẩm nang",
+            "paraphrase_note": "Hay dùng trong Part 4/7 khi phát tài liệu hướng dẫn cho khách tham quan.",
+            "toeic_frequency": "high"
+          }
+        ],
+        "word_family": [],
+        "collocations": [
+          "promotional brochure (tờ gấp quảng bá)",
+          "distribute brochures (phát tờ gấp quảng cáo)"
+        ],
+        "example_en": "Informational brochures detailing our tour packages are available at the hotel reception desk.",
+        "example_vi": "Các tờ gấp thông tin nêu chi tiết về các gói du lịch của chúng tôi có sẵn tại quầy lễ tân khách sạn."
+      },
+      {
+        "index": 10,
+        "word_raw": "impressed",
+        "meaning_pdf": "ấn tượng",
+        "word": "impressed",
+        "ipa_us": "/ɪmˈprest/",
+        "ipa_uk": "/ɪmˈprest/",
+        "pos": "adj",
+        "meaning_vi": "bị ấn tượng, cảm phục",
+        "synonyms": [
+          {
+            "word": "pleased",
+            "pos": "adj",
+            "ipa": "/pliːzd/",
+            "meaning_vi": "hài lòng",
+            "paraphrase_note": "Thường dùng trong đánh giá khách hàng (Part 7) hoặc hội thoại Part 3 để paraphrase 'impressed'.",
+            "toeic_frequency": "very_high"
+          },
+          {
+            "word": "amazed",
+            "pos": "adj",
+            "ipa": "/əˈmeɪzd/",
+            "meaning_vi": "kinh ngạc, ấn tượng mạnh",
+            "paraphrase_note": "Hay xuất hiện trong câu hỏi thái độ người nói (Part 3/4).",
+            "toeic_frequency": "high"
+          }
+        ],
+        "word_family": [
+          {
+            "word": "impress",
+            "pos": "v",
+            "meaning_vi": "gây ấn tượng"
+          },
+          {
+            "word": "impressive",
+            "pos": "adj",
+            "meaning_vi": "đầy ấn tượng (dùng cho vật/kết quả)"
+          },
+          {
+            "word": "impression",
+            "pos": "n",
+            "meaning_vi": "ấn tượng"
+          }
+        ],
+        "collocations": [
+          "be impressed with / by (bị ấn tượng bởi)",
+          "make a strong impression (tạo ấn tượng mạnh)"
+        ],
+        "example_en": "The hiring committee was deeply impressed by the candidate's leadership experience and fluency in three languages.",
+        "example_vi": "Hội đồng tuyển dụng đã vô cùng ấn tượng trước kinh nghiệm lãnh đạo và sự thông thạo ba ngôn ngữ của ứng viên."
+      },
+      {
+        "index": 11,
+        "word_raw": "design",
+        "meaning_pdf": "thiết kế",
+        "word": "design",
+        "ipa_us": "/dɪˈzaɪn/",
+        "ipa_uk": "/dɪˈzaɪn/",
+        "pos": "n",
+        "meaning_vi": "thiết kế, kiến trúc",
+        "synonyms": [
+          {
+            "word": "architecture",
+            "pos": "n",
+            "ipa": "/ˈɑːr.kə.tek.tʃər/",
+            "meaning_vi": "kiến trúc",
+            "paraphrase_note": "Khi nói về tòa nhà (building design), ETS thường paraphrase thành 'architecture'.",
+            "toeic_frequency": "high"
+          },
+          {
+            "word": "structure",
+            "pos": "n",
+            "ipa": "/ˈstrʌk.tʃər/",
+            "meaning_vi": "cấu trúc, kết cấu",
+            "paraphrase_note": "Thường dùng trong bài đọc về xây dựng và quy hoạch đô thị Part 7.",
+            "toeic_frequency": "high"
+          }
+        ],
+        "word_family": [
+          {
+            "word": "design",
+            "pos": "v",
+            "meaning_vi": "thiết kế"
+          },
+          {
+            "word": "designer",
+            "pos": "n",
+            "meaning_vi": "nhà thiết kế"
+          }
+        ],
+        "collocations": [
+          "architectural design (thiết kế kiến trúc)",
+          "design specifications (thông số kỹ thuật thiết kế)"
+        ],
+        "example_en": "The award-winning design of the new headquarters maximizes natural light to reduce energy consumption.",
+        "example_vi": "Thiết kế đoạt giải thưởng của trụ sở mới tối đa hóa ánh sáng tự nhiên nhằm giảm mức tiêu thụ năng lượng."
+      },
+      {
+        "index": 12,
+        "word_raw": "elevator",
+        "meaning_pdf": "thang máy",
+        "word": "elevator",
+        "ipa_us": "/ˈel.ə.veɪ.t̬ər/",
+        "ipa_uk": "/ˈel.ɪ.veɪ.tər/",
+        "pos": "n",
+        "meaning_vi": "thang máy",
+        "synonyms": [
+          {
+            "word": "lift",
+            "pos": "n",
+            "ipa": "/lɪft/",
+            "meaning_vi": "thang máy (Anh-Anh)",
+            "paraphrase_note": "Rất hay xuất hiện trong giọng Anh/Úc ở Part 1/3/4 của đề TOEIC hiện đại.",
+            "toeic_frequency": "very_high"
+          },
+          {
+            "word": "freight elevator",
+            "pos": "n",
+            "ipa": "/freɪt ˈel.ə.veɪ.t̬ər/",
+            "meaning_vi": "thang máy chở hàng",
+            "paraphrase_note": "Hay xuất hiện trong thông báo bảo trì tòa nhà ở Part 4/7.",
+            "toeic_frequency": "high"
+          }
+        ],
+        "word_family": [
+          {
+            "word": "elevate",
+            "pos": "v",
+            "meaning_vi": "nâng lên, đưa lên cao"
+          },
+          {
+            "word": "elevation",
+            "pos": "n",
+            "meaning_vi": "độ cao"
+          }
+        ],
+        "collocations": [
+          "out-of-service elevator (thang máy đang hỏng/ngưng hoạt động)",
+          "elevator maintenance (bảo trì thang máy)"
+        ],
+        "example_en": "Please use the stairs or the west-wing elevators while the main elevators are being serviced.",
+        "example_vi": "Vui lòng sử dụng cầu thang bộ hoặc thang máy cánh tây trong khi các thang máy chính đang được bảo trì."
+      },
+      {
+        "index": 13,
+        "word_raw": "expert",
+        "meaning_pdf": "chuyên gia",
+        "word": "expert",
+        "ipa_us": "/ˈek.spɜːrt/",
+        "ipa_uk": "/ˈek.spɜːt/",
+        "pos": "n",
+        "meaning_vi": "chuyên gia",
+        "synonyms": [
+          {
+            "word": "specialist",
+            "pos": "n",
+            "ipa": "/ˈspeʃ.əl.ɪst/",
+            "meaning_vi": "chuyên viên, chuyên gia",
+            "paraphrase_note": "Cặp paraphrase kinh điển trong Part 3/4/7 (IT expert <-> technology specialist).",
+            "toeic_frequency": "very_high"
+          },
+          {
+            "word": "professional",
+            "pos": "n",
+            "ipa": "/prəˈfeʃ.ən.əl/",
+            "meaning_vi": "người có chuyên môn, chuyên gia",
+            "paraphrase_note": "Rất hay thay cho 'expert' trong bài giới thiệu diễn giả hội thảo.",
+            "toeic_frequency": "very_high"
+          },
+          {
+            "word": "authority",
+            "pos": "n",
+            "ipa": "/əˈθɔːr.ə.t̬i/",
+            "meaning_vi": "chuyên gia đầu ngành, người có uy tín",
+            "paraphrase_note": "Thường gặp trong cụm 'a leading authority on...' ở Part 7.",
+            "toeic_frequency": "high"
+          }
+        ],
+        "word_family": [
+          {
+            "word": "expertise",
+            "pos": "n",
+            "meaning_vi": "kiến thức chuyên môn (hay ra Part 5)"
+          },
+          {
+            "word": "expertly",
+            "pos": "adv",
+            "meaning_vi": "một cách thành thạo, chuyên nghiệp"
+          }
+        ],
+        "collocations": [
+          "industry expert (chuyên gia trong ngành)",
+          "seek expert advice (tìm kiếm lời khuyên chuyên gia)"
+        ],
+        "example_en": "We invited a cybersecurity expert to lead a seminar on protecting corporate data.",
+        "example_vi": "Chúng tôi đã mời một chuyên gia an ninh mạng đến chủ trì buổi hội thảo về bảo vệ dữ liệu doanh nghiệp."
+      },
+      {
+        "index": 14,
+        "word_raw": "expect",
+        "meaning_pdf": "kỳ vọng",
+        "word": "expect",
+        "ipa_us": "/ɪkˈspekt/",
+        "ipa_uk": "/ɪkˈspekt/",
+        "pos": "v",
+        "meaning_vi": "kỳ vọng, mong đợi, dự kiến",
+        "synonyms": [
+          {
+            "word": "anticipate",
+            "pos": "v",
+            "ipa": "/ænˈtɪs.ə.peɪt/",
+            "meaning_vi": "dự đoán, lường trước, mong đợi",
+            "paraphrase_note": "Cặp paraphrase cực phổ biến trong Part 5/6/7 (be expected to <-> be anticipated to).",
+            "toeic_frequency": "very_high"
+          },
+          {
+            "word": "forecast",
+            "pos": "v",
+            "ipa": "/ˈfɔːr.kæst/",
+            "meaning_vi": "dự báo",
+            "paraphrase_note": "Thường thay cho 'expect' trong báo cáo doanh thu, tăng trưởng kinh tế.",
+            "toeic_frequency": "high"
+          }
+        ],
+        "word_family": [
+          {
+            "word": "expectation",
+            "pos": "n",
+            "meaning_vi": "sự kỳ vọng, mong đợi"
+          },
+          {
+            "word": "expected",
+            "pos": "adj",
+            "meaning_vi": "được dự kiến, mong đợi"
+          },
+          {
+            "word": "unexpectedly",
+            "pos": "adv",
+            "meaning_vi": "một cách bất ngờ"
+          }
+        ],
+        "collocations": [
+          "exceed expectations (vượt quá sự mong đợi)",
+          "be expected to arrive (được dự kiến sẽ đến)"
+        ],
+        "example_en": "Analysts expect online sales to rise by at least fifteen percent during the fourth quarter.",
+        "example_vi": "Các nhà phân tích kỳ vọng doanh số bán hàng trực tuyến sẽ tăng ít nhất 15% trong quý IV."
+      },
+      {
+        "index": 15,
+        "word_raw": "advertise",
+        "meaning_pdf": "quảng cáo",
+        "word": "advertise",
+        "ipa_us": "/ˈæd.vər.taɪz/",
+        "ipa_uk": "/ˈæd.və.taɪz/",
+        "pos": "v",
+        "meaning_vi": "quảng cáo, quảng bá",
+        "synonyms": [
+          {
+            "word": "promote",
+            "pos": "v",
+            "ipa": "/prəˈmoʊt/",
+            "meaning_vi": "quảng bá, xúc tiến",
+            "paraphrase_note": "Cặp paraphrase phổ biến nhất trong chủ đề marketing TOEIC Part 3/4/7.",
+            "toeic_frequency": "very_high"
+          },
+          {
+            "word": "publicize",
+            "pos": "v",
+            "ipa": "/ˈpʌb.lə.saɪz/",
+            "meaning_vi": "công bố rộng rãi, quảng bá",
+            "paraphrase_note": "Thường dùng cho việc quảng bá sự kiện, chiến dịch cộng đồng ở Part 6/7.",
+            "toeic_frequency": "high"
+          }
+        ],
+        "word_family": [
+          {
+            "word": "advertisement",
+            "pos": "n",
+            "meaning_vi": "mẫu quảng cáo"
+          },
+          {
+            "word": "advertising",
+            "pos": "n",
+            "meaning_vi": "ngành quảng cáo, hoạt động quảng cáo"
+          },
+          {
+            "word": "advertiser",
+            "pos": "n",
+            "meaning_vi": "nhà quảng cáo"
+          }
+        ],
+        "collocations": [
+          "advertise a vacant position (đăng tuyển vị trí trống)",
+          "advertising campaign (chiến dịch quảng cáo)"
+        ],
+        "example_en": "The human resources department will advertise the managerial opening on several job portals next week.",
+        "example_vi": "Phòng nhân sự sẽ đăng tuyển vị trí quản lý trên một số cổng thông tin việc làm vào tuần tới."
+      },
+      {
+        "index": 16,
+        "word_raw": "durable",
+        "meaning_pdf": "bền",
+        "word": "durable",
+        "ipa_us": "/ˈdʊr.ə.bəl/",
+        "ipa_uk": "/ˈdjʊə.rə.bəl/",
+        "pos": "adj",
+        "meaning_vi": "bền, chắc chắn, dùng được lâu dài",
+        "synonyms": [
+          {
+            "word": "long-lasting",
+            "pos": "adj",
+            "ipa": "/ˌlɑːŋˈlæs.tɪŋ/",
+            "meaning_vi": "bền lâu, lâu dài",
+            "paraphrase_note": "Paraphrase cực hay gặp trong quảng cáo sản phẩm và đánh giá khách hàng Part 7.",
+            "toeic_frequency": "very_high"
+          },
+          {
+            "word": "sturdy",
+            "pos": "adj",
+            "ipa": "/ˈstɜːr.di/",
+            "meaning_vi": "vững chắc, cứng cáp",
+            "paraphrase_note": "Thường dùng mô tả đồ nội thất, thiết bị, hành lý trong Part 3/7.",
+            "toeic_frequency": "very_high"
+          },
+          {
+            "word": "heavy-duty",
+            "pos": "adj",
+            "ipa": "/ˌhev.iˈduː.t̬i/",
+            "meaning_vi": "chịu lực cao, siêu bền",
+            "paraphrase_note": "Xuất hiện trong catalog dụng cụ và vật liệu công nghiệp Part 7.",
+            "toeic_frequency": "high"
+          }
+        ],
+        "word_family": [
+          {
+            "word": "durability",
+            "pos": "n",
+            "meaning_vi": "độ bền"
+          }
+        ],
+        "collocations": [
+          "durable materials (vật liệu bền bỉ)",
+          "known for its durability (nổi tiếng về độ bền)"
+        ],
+        "example_en": "Our outdoor furniture is crafted from durable weather-resistant materials backed by a five-year warranty.",
+        "example_vi": "Đồ nội thất ngoài trời của chúng tôi được chế tác từ vật liệu bền bỉ chống chịu thời tiết và đi kèm bảo hành năm năm."
+      },
+      {
+        "index": 17,
+        "word_raw": "items",
+        "meaning_pdf": "món hàng",
+        "word": "item",
+        "ipa_us": "/ˈaɪ.t̬əm/",
+        "ipa_uk": "/ˈaɪ.təm/",
+        "pos": "n",
+        "meaning_vi": "món hàng, mặt hàng, mục (trong danh sách)",
+        "synonyms": [
+          {
+            "word": "merchandise",
+            "pos": "n",
+            "ipa": "/ˈmɜːr.tʃən.daɪs/",
+            "meaning_vi": "hàng hóa (không đếm được)",
+            "paraphrase_note": "Từ paraphrase siêu phổ biến cho 'items' trong bán lẻ, đổi trả hàng Part 3/4/7.",
+            "toeic_frequency": "very_high"
+          },
+          {
+            "word": "product",
+            "pos": "n",
+            "ipa": "/ˈprɑː.dʌkt/",
+            "meaning_vi": "sản phẩm",
+            "paraphrase_note": "Dùng thay thế liên tục trong đơn hàng và hóa đơn Part 7.",
+            "toeic_frequency": "very_high"
+          },
+          {
+            "word": "goods",
+            "pos": "n",
+            "ipa": "/ɡʊdz/",
+            "meaning_vi": "hàng hóa",
+            "paraphrase_note": "Thường xuất hiện trong vận chuyển, kho vận (damaged goods = damaged items).",
+            "toeic_frequency": "very_high"
+          }
+        ],
+        "word_family": [
+          {
+            "word": "itemize",
+            "pos": "v",
+            "meaning_vi": "liệt kê từng mục (itemized receipt)"
+          }
+        ],
+        "collocations": [
+          "defective item (món hàng bị lỗi)",
+          "agenda item (nội dung trong chương trình nghị sự)"
+        ],
+        "example_en": "Customers may return any unworn item with a valid receipt within thirty days of purchase.",
+        "example_vi": "Khách hàng có thể trả lại bất kỳ món hàng nào chưa qua sử dụng kèm hóa đơn hợp lệ trong vòng 30 ngày kể từ ngày mua."
+      },
+      {
+        "index": 18,
+        "word_raw": "reasonable",
+        "meaning_pdf": "hợp lý, rẻ",
+        "word": "reasonable",
+        "ipa_us": "/ˈriː.zən.ə.bəl/",
+        "ipa_uk": "/ˈriː.zən.ə.bəl/",
+        "pos": "adj",
+        "meaning_vi": "hợp lý, phải chăng (về giá cả, yêu cầu)",
+        "synonyms": [
+          {
+            "word": "affordable",
+            "pos": "adj",
+            "ipa": "/əˈfɔːr.də.bəl/",
+            "meaning_vi": "có giá phải chăng, vừa túi tiền",
+            "paraphrase_note": "Cặp paraphrase 10/10 trong TOEIC cho 'reasonable price' <-> 'affordable rate'.",
+            "toeic_frequency": "very_high"
+          },
+          {
+            "word": "fair",
+            "pos": "adj",
+            "ipa": "/fer/",
+            "meaning_vi": "công bằng, hợp lý",
+            "paraphrase_note": "Thường dùng trong thương lượng hợp đồng hoặc đánh giá mức giá.",
+            "toeic_frequency": "high"
+          },
+          {
+            "word": "moderate",
+            "pos": "adj",
+            "ipa": "/ˈmɑː.dər.ət/",
+            "meaning_vi": "vừa phải, không quá đắt",
+            "paraphrase_note": "Hay xuất hiện trong bài đánh giá nhà hàng, khách sạn Part 7 (moderately priced).",
+            "toeic_frequency": "high"
+          }
+        ],
+        "word_family": [
+          {
+            "word": "reason",
+            "pos": "n",
+            "meaning_vi": "lý do"
+          },
+          {
+            "word": "reasonably",
+            "pos": "adv",
+            "meaning_vi": "một cách hợp lý, phải chăng"
+          }
+        ],
+        "collocations": [
+          "reasonably priced (có giá cả phải chăng)",
+          "within a reasonable time frame (trong khoảng thời gian hợp lý)"
+        ],
+        "example_en": "The catering company offers a wide selection of gourmet dishes at a very reasonable price.",
+        "example_vi": "Công ty cung cấp dịch vụ ăn uống mang đến nhiều lựa chọn món ăn cao cấp với mức giá rất hợp lý."
+      },
+      {
+        "index": 19,
+        "word_raw": "fill out a form",
+        "meaning_pdf": "điền vào phiếu",
+        "word": "fill out a form",
+        "ipa_us": "/fɪl aʊt ə fɔːrm/",
+        "ipa_uk": "/fɪl aʊt ə fɔːm/",
+        "pos": "phrase",
+        "meaning_vi": "điền vào biểu mẫu",
+        "synonyms": [
+          {
+            "word": "complete a form",
+            "pos": "phrase",
+            "ipa": "/kəmˈpliːt ə fɔːrm/",
+            "meaning_vi": "hoàn thành biểu mẫu",
+            "paraphrase_note": "Paraphrase chuẩn mực nhất của ETS cho 'fill out a form' trong Part 3/4/6/7.",
+            "toeic_frequency": "very_high"
+          },
+          {
+            "word": "submit an application",
+            "pos": "phrase",
+            "ipa": "/səbˈmɪt ən ˌæp.ləˈkeɪ.ʃən/",
+            "meaning_vi": "nộp đơn đăng ký",
+            "paraphrase_note": "Thường dùng thay thế trong quy trình đăng ký thành viên hoặc tuyển dụng.",
+            "toeic_frequency": "very_high"
+          }
+        ],
+        "word_family": [],
+        "collocations": [
+          "fill out a registration form (điền vào phiếu đăng ký)",
+          "fill out a feedback survey (điền vào phiếu khảo sát phản hồi)"
+        ],
+        "example_en": "To enter the promotional giveaway, simply fill out the registration form on our website.",
+        "example_vi": "Để tham gia chương trình tặng quà khuyến mãi, chỉ cần điền vào biểu mẫu đăng ký trên trang web của chúng tôi."
+      },
+      {
+        "index": 20,
+        "word_raw": "voucher",
+        "meaning_pdf": "phiếu quà tặng",
+        "word": "voucher",
+        "ipa_us": "/ˈvaʊ.tʃər/",
+        "ipa_uk": "/ˈvaʊ.tʃər/",
+        "pos": "n",
+        "meaning_vi": "phiếu quà tặng, phiếu ưu đãi/đổi hàng",
+        "synonyms": [
+          {
+            "word": "coupon",
+            "pos": "n",
+            "ipa": "/ˈkuː.pɑːn/",
+            "meaning_vi": "phiếu giảm giá",
+            "paraphrase_note": "Cặp paraphrase cực phổ biến trong Part 3/4/7 về mua sắm, nhà hàng và du lịch.",
+            "toeic_frequency": "very_high"
+          },
+          {
+            "word": "gift certificate",
+            "pos": "n",
+            "ipa": "/ɡɪft sərˈtɪf.ə.kət/",
+            "meaning_vi": "phiếu quà tặng",
+            "paraphrase_note": "Hay xuất hiện trong email đền bù khách hàng hoặc chương trình khuyến mãi Part 7.",
+            "toeic_frequency": "very_high"
+          }
+        ],
+        "word_family": [],
+        "collocations": [
+          "redeem a voucher (đổi/sử dụng phiếu ưu đãi)",
+          "travel voucher (phiếu ưu đãi du lịch)"
+        ],
+        "example_en": "As an apology for the flight delay, the airline issued each passenger a fifty-dollar meal voucher.",
+        "example_vi": "Như một lời xin lỗi cho sự chậm trễ chuyến bay, hãng hàng không đã cấp cho mỗi hành khách một phiếu ăn trị giá 50 đô la."
+      },
+      {
+        "index": 21,
+        "word_raw": "vacation",
+        "meaning_pdf": "kỳ nghỉ",
+        "word": "vacation",
+        "ipa_us": "/veɪˈkeɪ.ʃən/",
+        "ipa_uk": "/vəˈkeɪ.ʃən/",
+        "pos": "n",
+        "meaning_vi": "kỳ nghỉ, ngày nghỉ phép",
+        "synonyms": [
+          {
+            "word": "holiday",
+            "pos": "n",
+            "ipa": "/ˈhɑː.lə.deɪ/",
+            "meaning_vi": "kỳ nghỉ (Anh-Anh), ngày lễ",
+            "paraphrase_note": "Thường dùng trong giọng Anh/Úc ở Part 3/4 thay cho 'vacation'.",
+            "toeic_frequency": "very_high"
+          },
+          {
+            "word": "time off",
+            "pos": "phrase",
+            "ipa": "/taɪm ɑːf/",
+            "meaning_vi": "thời gian nghỉ phép",
+            "paraphrase_note": "Rất phổ biến trong email xin nghỉ phép (request time off / paid leave) ở Part 7.",
+            "toeic_frequency": "very_high"
+          },
+          {
+            "word": "leave",
+            "pos": "n",
+            "ipa": "/liːv/",
+            "meaning_vi": "kỳ nghỉ phép",
+            "paraphrase_note": "Hay gặp trong sổ tay nhân viên (annual leave = paid vacation).",
+            "toeic_frequency": "high"
+          }
+        ],
+        "word_family": [
+          {
+            "word": "vacationer",
+            "pos": "n",
+            "meaning_vi": "khách đi nghỉ mát"
+          }
+        ],
+        "collocations": [
+          "paid vacation (kỳ nghỉ phép có lương)",
+          "vacation package (gói du lịch nghỉ dưỡng)"
+        ],
+        "example_en": "Employees must submit their vacation requests to their supervisors at least two weeks in advance.",
+        "example_vi": "Nhân viên phải nộp đơn xin nghỉ phép cho người giám sát ít nhất hai tuần trước đó."
+      },
+      {
+        "index": 22,
+        "word_raw": "complimentary",
+        "meaning_pdf": "miễn phí",
+        "word": "complimentary",
+        "ipa_us": "/ˌkɑːm.pləˈmen.t̬ər.i/",
+        "ipa_uk": "/ˌkɒm.plɪˈmen.tər.i/",
+        "pos": "adj",
+        "meaning_vi": "miễn phí (quà tặng kèm dịch vụ)",
+        "synonyms": [
+          {
+            "word": "free of charge",
+            "pos": "phrase",
+            "ipa": "/friː əv tʃɑːrdʒ/",
+            "meaning_vi": "miễn phí, không tính tiền",
+            "paraphrase_note": "Cặp paraphrase 100% gặp trong đề thi TOEIC (Part 3/4/5/7). Đừng nhầm với 'complementary' (bổ sung)!",
+            "toeic_frequency": "very_high"
+          },
+          {
+            "word": "at no extra cost",
+            "pos": "phrase",
+            "ipa": "/æt noʊ ˈek.strə kɑːst/",
+            "meaning_vi": "không tốn thêm chi phí",
+            "paraphrase_note": "Rất hay xuất hiện trong quảng cáo khách sạn, hội nghị để paraphrase 'complimentary'.",
+            "toeic_frequency": "very_high"
+          }
+        ],
+        "word_family": [
+          {
+            "word": "compliment",
+            "pos": "n",
+            "meaning_vi": "lời khen ngợi"
+          }
+        ],
+        "collocations": [
+          "complimentary breakfast (bữa sáng miễn phí)",
+          "complimentary shuttle service (dịch vụ xe đưa đón miễn phí)"
+        ],
+        "example_en": "All hotel guests enjoy complimentary access to the fitness center and high-speed wireless Internet.",
+        "example_vi": "Tất cả khách lưu trú tại khách sạn đều được sử dụng miễn phí trung tâm thể hình và Internet không dây tốc độ cao."
+      }
+    ]
+  },
+  {
+    "story_number": 18,
+    "page": 24,
+    "title": "Một ngày tồi tệ",
+    "content_raw": "Hôm nay Tin phải go on business1 ở Acex conference center2. Tin book3 vé máy bay khứ hồi trước đó 2 tuần. Đồng thời cũng đã đặt reservation4 khách sạn. Khi Tin ra sân bay thì lại nhận được announcement5 là máy bay bị postpone6 lại hôm sau mới đi, vì lý do bad weather7. Tin rất lo lắng vì sợ trễ công tác. Tin đổi vé máy bay thì nhân viên hướng dẫn Tin proceed to8 cổng số 7 để làm procedure9. Khi tới nơi, nhân viên nói rằng currently10 tất cả các chuyến bay đều đã được đặt vé sạch. Vậy là không còn choice11 nào khác, Tin đành lỡ hội nghị và phải contact12 đối tác xin lỗi. Điều này cũng có nghĩa là những document13 Tin prepare14 sẽ không còn ý nghĩa gì nữa. Tin gọi cho khách sạn xem có lấy lại được tiền không thì result15 cũng không được. Đây là lần thứ 2 consecutive16 Tin đi máy bay hãng này và gặp trouble17 hoài. Tin consider18 về việc có nên bay hãng này nữa hay không.",
+    "content_marked": "Hôm nay Tin phải {{go on business|1}} ở {{Acex conference center|2}}. Tin {{book|3}} vé máy bay khứ hồi trước đó 2 tuần. Đồng thời cũng đã đặt {{reservation|4}} khách sạn. Khi Tin ra sân bay thì lại nhận được {{announcement|5}} là máy bay bị {{postpone|6}} lại hôm sau mới đi, vì lý do {{bad weather|7}}. Tin rất lo lắng vì sợ trễ công tác. Tin đổi vé máy bay thì nhân viên hướng dẫn Tin {{proceed to|8}} cổng số 7 để làm {{procedure|9}}. Khi tới nơi, nhân viên nói rằng {{currently|10}} tất cả các chuyến bay đều đã được đặt vé sạch. Vậy là không còn {{choice|11}} nào khác, Tin đành lỡ hội nghị và phải {{contact|12}} đối tác xin lỗi. Điều này cũng có nghĩa là những {{document|13}} Tin {{prepare|14}} sẽ không còn ý nghĩa gì nữa. Tin gọi cho khách sạn xem có lấy lại được tiền không thì {{result|15}} cũng không được. Đây là lần thứ 2 {{consecutive|16}} Tin đi máy bay hãng này và gặp {{trouble|17}} hoài. Tin {{consider|18}} về việc có nên bay hãng này nữa hay không.",
+    "vocab_count": 18,
+    "vocabs": [
+      {
+        "index": 1,
+        "word_raw": "go on business",
+        "meaning_pdf": "đi công tác",
+        "word": "go on business",
+        "ipa_us": "/ɡoʊ ɑːn ˈbɪz.nəs/",
+        "ipa_uk": "/ɡəʊ ɒn ˈbɪz.nɪs/",
+        "pos": "phrase",
+        "meaning_vi": "đi công tác",
+        "synonyms": [
+          {
+            "word": "travel for work",
+            "pos": "phrase",
+            "ipa": "/ˈtræv.əl fɔːr wɜːrk/",
+            "meaning_vi": "đi lại vì công việc, đi công tác",
+            "paraphrase_note": "Đáp án Part 3/4 thường dùng 'travel for work' để paraphrase cho 'go on a business trip / go on business'.",
+            "toeic_frequency": "very_high"
+          },
+          {
+            "word": "take a business trip",
+            "pos": "phrase",
+            "ipa": "/teɪk ə ˈbɪz.nəs trɪp/",
+            "meaning_vi": "có chuyến đi công tác",
+            "paraphrase_note": "Cụm từ phổ biến nhất trong email xin hoàn công tác phí (expense report) Part 7.",
+            "toeic_frequency": "very_high"
+          }
+        ],
+        "word_family": [
+          {
+            "word": "business",
+            "pos": "n",
+            "meaning_vi": "kinh doanh, công việc, doanh nghiệp"
+          }
+        ],
+        "collocations": [
+          "go on a business trip (đi chuyến công tác)",
+          "business travel expenses (chi phí đi công tác)"
+        ],
+        "example_en": "Ms. Tran will go on business to Singapore next Monday to meet with our regional distributors.",
+        "example_vi": "Cô Trần sẽ đi công tác đến Singapore vào thứ Hai tới để gặp gỡ các nhà phân phối khu vực của chúng tôi."
+      },
+      {
+        "index": 2,
+        "word_raw": "Acex conference center",
+        "meaning_pdf": "trung tâm hội nghị",
+        "word": "conference center",
+        "ipa_us": "/ˈkɑːn.fər.əns ˈsen.t̬ər/",
+        "ipa_uk": "/ˈkɒn.fər.əns ˈsen.tər/",
+        "pos": "n",
+        "meaning_vi": "trung tâm hội nghị",
+        "synonyms": [
+          {
+            "word": "convention center",
+            "pos": "n",
+            "ipa": "/kənˈven.ʃən ˈsen.t̬ər/",
+            "meaning_vi": "trung tâm hội nghị, triển lãm lớn",
+            "paraphrase_note": "Cặp paraphrase cực phổ biến trong Part 3/4/7 về sự kiện doanh nghiệp và triển lãm thương mại.",
+            "toeic_frequency": "very_high"
+          },
+          {
+            "word": "event venue",
+            "pos": "n",
+            "ipa": "/ɪˈvent ˈven.juː/",
+            "meaning_vi": "địa điểm tổ chức sự kiện",
+            "paraphrase_note": "Câu hỏi Part 7 thường dùng 'venue' để hỏi về địa điểm hội nghị.",
+            "toeic_frequency": "very_high"
+          }
+        ],
+        "word_family": [
+          {
+            "word": "conference",
+            "pos": "n",
+            "meaning_vi": "hội nghị"
+          },
+          {
+            "word": "confer",
+            "pos": "v",
+            "meaning_vi": "bàn bạc, trao đổi"
+          }
+        ],
+        "collocations": [
+          "annual trade conference (hội nghị thương mại thường niên)",
+          "conference facilities (cơ sở vật chất phục vụ hội nghị)"
+        ],
+        "example_en": "The international technology summit will be held at the downtown conference center from June 4 to June 6.",
+        "example_vi": "Hội nghị thượng đỉnh công nghệ quốc tế sẽ được tổ chức tại trung tâm hội nghị trung tâm thành phố từ ngày 4 đến ngày 6 tháng 6."
+      },
+      {
+        "index": 3,
+        "word_raw": "book",
+        "meaning_pdf": "đặt vé",
+        "word": "book",
+        "ipa_us": "/bʊk/",
+        "ipa_uk": "/bʊk/",
+        "pos": "v",
+        "meaning_vi": "đặt vé, đặt phòng, đặt chỗ trước",
+        "synonyms": [
+          {
+            "word": "reserve",
+            "pos": "v",
+            "ipa": "/rɪˈzɜːrv/",
+            "meaning_vi": "đặt trước (vé, phòng, bàn)",
+            "paraphrase_note": "Cặp paraphrase bắt buộc phải biết trong TOEIC (book a flight/room <-> reserve a seat/room).",
+            "toeic_frequency": "very_high"
+          },
+          {
+            "word": "schedule",
+            "pos": "v",
+            "ipa": "/ˈskedʒ.uːl/",
+            "meaning_vi": "lên lịch, đặt lịch",
+            "paraphrase_note": "Hay thay thế cho 'book' khi đặt lịch hẹn, đặt phòng họp hoặc đặt dịch vụ.",
+            "toeic_frequency": "very_high"
+          }
+        ],
+        "word_family": [
+          {
+            "word": "booking",
+            "pos": "n",
+            "meaning_vi": "việc đặt chỗ, mã đặt chỗ"
+          },
+          {
+            "word": "overbook",
+            "pos": "v",
+            "meaning_vi": "đặt quá số chỗ (thường gặp trong ngành hàng không/khách sạn)"
+          }
+        ],
+        "collocations": [
+          "book a round-trip flight (đặt vé máy bay khứ hồi)",
+          "fully booked (đã kín chỗ/hết phòng)"
+        ],
+        "example_en": "We recommend that you book your flights early to take advantage of lower airfares.",
+        "example_vi": "Chúng tôi khuyên bạn nên đặt chuyến bay sớm để tận dụng mức giá vé máy bay thấp hơn."
+      },
+      {
+        "index": 4,
+        "word_raw": "reservation",
+        "meaning_pdf": "đặt phòng trước",
+        "word": "reservation",
+        "ipa_us": "/ˌrez.ərˈveɪ.ʃən/",
+        "ipa_uk": "/ˌrez.əˈveɪ.ʃən/",
+        "pos": "n",
+        "meaning_vi": "sự đặt chỗ trước (phòng khách sạn, bàn ăn, vé)",
+        "synonyms": [
+          {
+            "word": "booking",
+            "pos": "n",
+            "ipa": "/ˈbʊk.ɪŋ/",
+            "meaning_vi": "lượt đặt chỗ, đặt phòng",
+            "paraphrase_note": "Paraphrase trực tiếp cho 'reservation' trong email xác nhận khách sạn, hãng bay Part 7.",
+            "toeic_frequency": "very_high"
+          },
+          {
+            "word": "appointment",
+            "pos": "n",
+            "ipa": "/əˈpɔɪnt.mənt/",
+            "meaning_vi": "cuộc hẹn, lịch hẹn",
+            "paraphrase_note": "Đôi khi dùng song song khi nói về việc đặt lịch dịch vụ (salon, khám bệnh, tư vấn).",
+            "toeic_frequency": "very_high"
+          }
+        ],
+        "word_family": [
+          {
+            "word": "reserve",
+            "pos": "v",
+            "meaning_vi": "đặt trước; để dành"
+          },
+          {
+            "word": "reserved",
+            "pos": "adj",
+            "meaning_vi": "đã được đặt trước (reserved seating)"
+          }
+        ],
+        "collocations": [
+          "confirm a hotel reservation (xác nhận đặt phòng khách sạn)",
+          "cancel a reservation (hủy đặt chỗ)"
+        ],
+        "example_en": "Please provide your reservation confirmation number when checking in at the front desk.",
+        "example_vi": "Vui lòng cung cấp mã số xác nhận đặt phòng của bạn khi làm thủ tục nhận phòng tại quầy lễ tân."
+      },
+      {
+        "index": 5,
+        "word_raw": "announcement",
+        "meaning_pdf": "thông báo",
+        "word": "announcement",
+        "ipa_us": "/əˈnaʊns.mənt/",
+        "ipa_uk": "/əˈnaʊns.mənt/",
+        "pos": "n",
+        "meaning_vi": "thông báo, bản tin thông báo",
+        "synonyms": [
+          {
+            "word": "notice",
+            "pos": "n",
+            "ipa": "/ˈnoʊ.tɪs/",
+            "meaning_vi": "thông báo (văn bản/bảng tin)",
+            "paraphrase_note": "Cặp paraphrase cực phổ biến trong Part 4 (recorded announcement) và Part 7 (official notice).",
+            "toeic_frequency": "very_high"
+          },
+          {
+            "word": "statement",
+            "pos": "n",
+            "ipa": "/ˈsteɪt.mənt/",
+            "meaning_vi": "tuyên bố, thông cáo",
+            "paraphrase_note": "Dùng trong ngữ cảnh thông cáo báo chí (press statement = public announcement).",
+            "toeic_frequency": "high"
+          },
+          {
+            "word": "bulletin",
+            "pos": "n",
+            "ipa": "/ˈbʊl.ə.t̬ɪn/",
+            "meaning_vi": "bản tin ngắn, thông báo khẩn",
+            "paraphrase_note": "Xuất hiện trong Part 4 (thông báo sân bay, giao thông hoặc tin tức công ty).",
+            "toeic_frequency": "high"
+          }
+        ],
+        "word_family": [
+          {
+            "word": "announce",
+            "pos": "v",
+            "meaning_vi": "thông báo, công bố"
+          },
+          {
+            "word": "announcer",
+            "pos": "n",
+            "meaning_vi": "phát thanh viên"
+          }
+        ],
+        "collocations": [
+          "make an announcement (đưa ra thông báo)",
+          "public address announcement (thông báo qua loa phát thanh)"
+        ],
+        "example_en": "Passengers are advised to listen carefully for boarding announcements at Gate 12.",
+        "example_vi": "Hành khách được khuyên nên chú ý lắng nghe các thông báo lên máy bay tại Cổng số 12."
+      },
+      {
+        "index": 6,
+        "word_raw": "postpone",
+        "meaning_pdf": "trì hoãn",
+        "word": "postpone",
+        "ipa_us": "/poʊstˈpoʊn/",
+        "ipa_uk": "/pəʊstˈpəʊn/",
+        "pos": "v",
+        "meaning_vi": "trì hoãn, dời lại (sang thời điểm sau)",
+        "synonyms": [
+          {
+            "word": "delay",
+            "pos": "v",
+            "ipa": "/dɪˈleɪ/",
+            "meaning_vi": "làm chậm trễ, trì hoãn",
+            "paraphrase_note": "Cặp paraphrase kinh điển số 1 trong TOEIC (Part 3/4/5/7).",
+            "toeic_frequency": "very_high"
+          },
+          {
+            "word": "reschedule",
+            "pos": "v",
+            "ipa": "/ˌriːˈskedʒ.uːl/",
+            "meaning_vi": "dời lịch, xếp lịch lại",
+            "paraphrase_note": "Rất hay dùng trong đáp án để paraphrase 'postpone until next week'.",
+            "toeic_frequency": "very_high"
+          },
+          {
+            "word": "put off",
+            "pos": "phrase",
+            "ipa": "/pʊt ɑːf/",
+            "meaning_vi": "hoãn lại",
+            "paraphrase_note": "Cụm động từ hay xuất hiện trong hội thoại Part 3 thay cho 'postpone'.",
+            "toeic_frequency": "very_high"
+          }
+        ],
+        "word_family": [
+          {
+            "word": "postponement",
+            "pos": "n",
+            "meaning_vi": "sự trì hoãn"
+          }
+        ],
+        "collocations": [
+          "postpone until further notice (hoãn lại cho đến khi có thông báo mới)",
+          "be postponed due to weather (bị hoãn do thời tiết)"
+        ],
+        "example_en": "Due to technical difficulties, the product launch has been postponed until next Thursday.",
+        "example_vi": "Do sự cố kỹ thuật, buổi ra mắt sản phẩm đã bị hoãn lại cho đến thứ Năm tuần tới."
+      },
+      {
+        "index": 7,
+        "word_raw": "bad weather",
+        "meaning_pdf": "thời tiết xấu",
+        "word": "bad weather",
+        "ipa_us": "/bæd ˈweð.ər/",
+        "ipa_uk": "/bæd ˈweð.ər/",
+        "pos": "phrase",
+        "meaning_vi": "thời tiết xấu",
+        "synonyms": [
+          {
+            "word": "inclement weather",
+            "pos": "phrase",
+            "ipa": "/ɪnˈklem.ənt ˈweð.ər/",
+            "meaning_vi": "thời tiết khắc nghiệt, xấu",
+            "paraphrase_note": "Cụm từ 'tủ' của ETS trong thông báo sân bay, hủy chuyến bay và đóng cửa văn phòng Part 4/7!",
+            "toeic_frequency": "very_high"
+          },
+          {
+            "word": "severe weather conditions",
+            "pos": "phrase",
+            "ipa": "/səˈvɪr ˈweð.ər kənˈdɪʃ.ənz/",
+            "meaning_vi": "điều kiện thời tiết nghiêm trọng",
+            "paraphrase_note": "Hay xuất hiện trong bản tin thời tiết và thông báo hoãn sự kiện ngoài trời.",
+            "toeic_frequency": "very_high"
+          }
+        ],
+        "word_family": [],
+        "collocations": [
+          "inclement weather policy (chính sách nghỉ làm khi thời tiết xấu)",
+          "delayed due to bad weather (bị hoãn do thời tiết xấu)"
+        ],
+        "example_en": "Several outgoing flights were canceled this morning because of bad weather along the east coast.",
+        "example_vi": "Một số chuyến bay khởi hành đã bị hủy sáng nay do thời tiết xấu dọc theo bờ biển phía đông."
+      },
+      {
+        "index": 8,
+        "word_raw": "proceed to",
+        "meaning_pdf": "chuyển đến",
+        "word": "proceed to",
+        "ipa_us": "/prəˈsiːd tuː/",
+        "ipa_uk": "/prəˈsiːd tuː/",
+        "pos": "phrase",
+        "meaning_vi": "di chuyển đến, đi tới (một địa điểm/bước tiếp theo)",
+        "synonyms": [
+          {
+            "word": "go to",
+            "pos": "phrase",
+            "ipa": "/ɡoʊ tuː/",
+            "meaning_vi": "đi đến",
+            "paraphrase_note": "Câu hỏi Part 4 (thông báo sân bay/tòa nhà) thường paraphrase 'proceed to Gate 7' bằng 'go to Gate 7'.",
+            "toeic_frequency": "very_high"
+          },
+          {
+            "word": "head to",
+            "pos": "phrase",
+            "ipa": "/hed tuː/",
+            "meaning_vi": "hướng về, di chuyển tới",
+            "paraphrase_note": "Thường dùng trong hội thoại Part 3 hoặc hướng dẫn tham quan Part 4.",
+            "toeic_frequency": "high"
+          }
+        ],
+        "word_family": [
+          {
+            "word": "proceed",
+            "pos": "v",
+            "meaning_vi": "tiếp tục tiến hành, đi tiếp"
+          },
+          {
+            "word": "proceeds",
+            "pos": "n",
+            "meaning_vi": "tiền thu được (từ sự kiện từ thiện/bán hàng)"
+          }
+        ],
+        "collocations": [
+          "proceed to the boarding gate (di chuyển đến cổng lên máy bay)",
+          "proceed with the project (tiếp tục tiến hành dự án)"
+        ],
+        "example_en": "Passengers on Flight 204 to Tokyo should now proceed to Gate 7 for immediate boarding.",
+        "example_vi": "Hành khách trên Chuyến bay 204 đi Tokyo vui lòng di chuyển đến Cổng số 7 ngay bây giờ để lên máy bay."
+      },
+      {
+        "index": 9,
+        "word_raw": "procedure",
+        "meaning_pdf": "thủ tục",
+        "word": "procedure",
+        "ipa_us": "/prəˈsiː.dʒər/",
+        "ipa_uk": "/prəˈsiː.dʒər/",
+        "pos": "n",
+        "meaning_vi": "thủ tục, quy trình",
+        "synonyms": [
+          {
+            "word": "process",
+            "pos": "n",
+            "ipa": "/ˈprɑː.ses/",
+            "meaning_vi": "quy trình, quá trình",
+            "paraphrase_note": "Cặp paraphrase cực phổ biến trong sổ tay nhân viên và hướng dẫn nghiệp vụ Part 5/6/7.",
+            "toeic_frequency": "very_high"
+          },
+          {
+            "word": "protocol",
+            "pos": "n",
+            "ipa": "/ˈproʊ.t̬ə.kɑːl/",
+            "meaning_vi": "quy định, quy chuẩn (an toàn/bảo mật)",
+            "paraphrase_note": "Hay xuất hiện trong 'safety protocol' <-> 'safety procedure' ở Part 4/7.",
+            "toeic_frequency": "high"
+          },
+          {
+            "word": "guideline",
+            "pos": "n",
+            "ipa": "/ˈɡaɪd.laɪn/",
+            "meaning_vi": "hướng dẫn, chỉ dẫn",
+            "paraphrase_note": "Thường đi cùng 'follow guidelines/procedures' trong Part 5/7.",
+            "toeic_frequency": "very_high"
+          }
+        ],
+        "word_family": [
+          {
+            "word": "procedural",
+            "pos": "adj",
+            "meaning_vi": "thuộc về thủ tục, quy trình"
+          }
+        ],
+        "collocations": [
+          "follow standard procedures (tuân theo các quy trình tiêu chuẩn)",
+          "check-in procedure (thủ tục nhận phòng / làm thủ tục bay)"
+        ],
+        "example_en": "All new staff members must complete a training session on emergency evacuation procedures.",
+        "example_vi": "Tất cả nhân viên mới phải hoàn thành một buổi đào tạo về các quy trình sơ tán khẩn cấp."
+      },
+      {
+        "index": 10,
+        "word_raw": "currently",
+        "meaning_pdf": "hiện tại",
+        "word": "currently",
+        "ipa_us": "/ˈkɜːr.ənt.li/",
+        "ipa_uk": "/ˈkʌr.ənt.li/",
+        "pos": "adv",
+        "meaning_vi": "hiện tại, hiện nay",
+        "synonyms": [
+          {
+            "word": "at present",
+            "pos": "phrase",
+            "ipa": "/æt ˈprez.ənt/",
+            "meaning_vi": "ở thời điểm hiện tại",
+            "paraphrase_note": "Cặp paraphrase kinh điển trong Part 5/6/7, thường đi với thì hiện tại tiếp diễn hoặc hiện tại đơn.",
+            "toeic_frequency": "very_high"
+          },
+          {
+            "word": "at the moment",
+            "pos": "phrase",
+            "ipa": "/æt ðə ˈmoʊ.mənt/",
+            "meaning_vi": "vào lúc này",
+            "paraphrase_note": "Thường dùng trong hội thoại Part 3/4 để paraphrase 'currently unavailable'.",
+            "toeic_frequency": "very_high"
+          }
+        ],
+        "word_family": [
+          {
+            "word": "current",
+            "pos": "adj",
+            "meaning_vi": "hiện tại, hiện hành"
+          }
+        ],
+        "collocations": [
+          "currently out of stock (hiện đang hết hàng)",
+          "currently undergoing maintenance (hiện đang được bảo trì)"
+        ],
+        "example_en": "All flights to Chicago are currently fully booked, so we have placed you on the standby list.",
+        "example_vi": "Tất cả các chuyến bay đến Chicago hiện đã kín chỗ, vì vậy chúng tôi đã đưa bạn vào danh sách chờ."
+      },
+      {
+        "index": 11,
+        "word_raw": "choice",
+        "meaning_pdf": "sự lựa chọn",
+        "word": "choice",
+        "ipa_us": "/tʃɔɪs/",
+        "ipa_uk": "/tʃɔɪs/",
+        "pos": "n",
+        "meaning_vi": "sự lựa chọn",
+        "synonyms": [
+          {
+            "word": "option",
+            "pos": "n",
+            "ipa": "/ˈɑːp.ʃən/",
+            "meaning_vi": "phương án, lựa chọn",
+            "paraphrase_note": "Cặp paraphrase tần suất cực cao trong TOEIC (have no choice <-> have no other option).",
+            "toeic_frequency": "very_high"
+          },
+          {
+            "word": "alternative",
+            "pos": "n",
+            "ipa": "/ɑːlˈtɜːr.nə.t̬ɪv/",
+            "meaning_vi": "lựa chọn thay thế",
+            "paraphrase_note": "Rất hay xuất hiện trong Part 3/4/7 khi giải quyết sự cố (alternative arrangement).",
+            "toeic_frequency": "very_high"
+          },
+          {
+            "word": "selection",
+            "pos": "n",
+            "ipa": "/səˈlek.ʃən/",
+            "meaning_vi": "sự lựa chọn, bộ sưu tập sản phẩm",
+            "paraphrase_note": "Dùng trong bán lẻ và nhà hàng (a wide choice/selection of items).",
+            "toeic_frequency": "very_high"
+          }
+        ],
+        "word_family": [
+          {
+            "word": "choose",
+            "pos": "v",
+            "meaning_vi": "chọn lựa"
+          }
+        ],
+        "collocations": [
+          "have no choice but to (không còn lựa chọn nào khác ngoài việc)",
+          "a wide choice of (nhiều sự lựa chọn về)"
+        ],
+        "example_en": "Because the main bridge was closed for repairs, commuters had no choice but to take the ferry.",
+        "example_vi": "Vì cây cầu chính bị đóng để sửa chữa, người đi làm không còn lựa chọn nào khác ngoài việc đi phà."
+      },
+      {
+        "index": 12,
+        "word_raw": "contact",
+        "meaning_pdf": "liên hệ",
+        "word": "contact",
+        "ipa_us": "/ˈkɑːn.tækt/",
+        "ipa_uk": "/ˈkɒn.tækt/",
+        "pos": "v",
+        "meaning_vi": "liên hệ, liên lạc",
+        "synonyms": [
+          {
+            "word": "reach out to",
+            "pos": "phrase",
+            "ipa": "/riːtʃ aʊt tuː/",
+            "meaning_vi": "liên hệ với",
+            "paraphrase_note": "Rất phổ biến trong email công sở hiện đại Part 6/7 (ETS 2024-2026).",
+            "toeic_frequency": "very_high"
+          },
+          {
+            "word": "get in touch with",
+            "pos": "phrase",
+            "ipa": "/ɡet ɪn tʌtʃ wɪð/",
+            "meaning_vi": "giữ liên lạc, liên hệ với",
+            "paraphrase_note": "Cụm paraphrase kinh điển trong Part 3/4/7 cho động từ 'contact'.",
+            "toeic_frequency": "very_high"
+          },
+          {
+            "word": "notify",
+            "pos": "v",
+            "ipa": "/ˈnoʊ.t̬ə.faɪ/",
+            "meaning_vi": "thông báo cho",
+            "paraphrase_note": "Thường thay thế 'contact' khi cần báo tin khẩn hoặc thay đổi lịch trình.",
+            "toeic_frequency": "very_high"
+          }
+        ],
+        "word_family": [
+          {
+            "word": "contact",
+            "pos": "n",
+            "meaning_vi": "người liên hệ, thông tin liên lạc (contact details)"
+          }
+        ],
+        "collocations": [
+          "contact customer support (liên hệ bộ phận hỗ trợ khách hàng)",
+          "contact information (thông tin liên hệ)"
+        ],
+        "example_en": "Should you have any questions regarding your invoice, please do not hesitate to contact our billing office.",
+        "example_vi": "Nếu bạn có bất kỳ câu hỏi nào liên quan đến hóa đơn, xin đừng ngần ngại liên hệ với văn phòng thanh toán của chúng tôi."
+      },
+      {
+        "index": 13,
+        "word_raw": "document",
+        "meaning_pdf": "tài liệu",
+        "word": "document",
+        "ipa_us": "/ˈdɑːk.jə.mənt/",
+        "ipa_uk": "/ˈdɒk.jə.mənt/",
+        "pos": "n",
+        "meaning_vi": "tài liệu, văn bản, hồ sơ",
+        "synonyms": [
+          {
+            "word": "file",
+            "pos": "n",
+            "ipa": "/faɪl/",
+            "meaning_vi": "tệp tin, hồ sơ",
+            "paraphrase_note": "Paraphrase rất phổ biến trong ngữ cảnh gửi email đính kèm ở Part 3/7.",
+            "toeic_frequency": "very_high"
+          },
+          {
+            "word": "paperwork",
+            "pos": "n",
+            "ipa": "/ˈpeɪ.pər.wɜːrk/",
+            "meaning_vi": "giấy tờ, thủ tục hồ sơ",
+            "paraphrase_note": "Rất hay dùng trong Part 3/4 khi nói về thủ tục hành chính hoặc ký hợp đồng.",
+            "toeic_frequency": "very_high"
+          },
+          {
+            "word": "record",
+            "pos": "n",
+            "ipa": "/ˈrek.ərd/",
+            "meaning_vi": "hồ sơ lưu trữ, biên bản",
+            "paraphrase_note": "Thường dùng thay cho 'document' trong kế toán, nhân sự và y tế.",
+            "toeic_frequency": "high"
+          }
+        ],
+        "word_family": [
+          {
+            "word": "document",
+            "pos": "v",
+            "meaning_vi": "ghi chép lại, lập hồ sơ chứng minh"
+          },
+          {
+            "word": "documentation",
+            "pos": "n",
+            "meaning_vi": "bộ tài liệu hướng dẫn, giấy tờ chứng minh"
+          }
+        ],
+        "collocations": [
+          "confidential document (tài liệu mật)",
+          "supporting documents (giấy tờ chứng minh/hồ sơ kèm theo)"
+        ],
+        "example_en": "Please review the attached contract documents and return a signed copy by the end of the day.",
+        "example_vi": "Vui lòng xem xét các tài liệu hợp đồng đính kèm và gửi lại bản đã ký trước cuối ngày."
+      },
+      {
+        "index": 14,
+        "word_raw": "prepare",
+        "meaning_pdf": "chuẩn bị",
+        "word": "prepare",
+        "ipa_us": "/prɪˈper/",
+        "ipa_uk": "/prɪˈpeər/",
+        "pos": "v",
+        "meaning_vi": "chuẩn bị, soạn thảo",
+        "synonyms": [
+          {
+            "word": "draft",
+            "pos": "v",
+            "ipa": "/dræft/",
+            "meaning_vi": "soạn thảo (báo cáo, hợp đồng)",
+            "paraphrase_note": "Thường paraphrase cho 'prepare a report/proposal' trong Part 3/7.",
+            "toeic_frequency": "very_high"
+          },
+          {
+            "word": "arrange",
+            "pos": "v",
+            "ipa": "/əˈreɪndʒ/",
+            "meaning_vi": "sắp xếp, chuẩn bị",
+            "paraphrase_note": "Hay dùng khi chuẩn bị phòng họp, tiệc nhẹ hoặc lịch trình công tác.",
+            "toeic_frequency": "very_high"
+          },
+          {
+            "word": "compile",
+            "pos": "v",
+            "ipa": "/kəmˈpaɪl/",
+            "meaning_vi": "biên soạn, tổng hợp (dữ liệu)",
+            "paraphrase_note": "Xuất hiện nhiều trong Part 5/7 khi nói về chuẩn bị báo cáo tài chính/khảo sát.",
+            "toeic_frequency": "high"
+          }
+        ],
+        "word_family": [
+          {
+            "word": "preparation",
+            "pos": "n",
+            "meaning_vi": "sự chuẩn bị"
+          },
+          {
+            "word": "prepared",
+            "pos": "adj",
+            "meaning_vi": "đã sẵn sàng, được chuẩn bị kỹ"
+          }
+        ],
+        "collocations": [
+          "prepare a presentation (chuẩn bị bài thuyết trình)",
+          "in preparation for (để chuẩn bị cho)"
+        ],
+        "example_en": "The finance team is working late to prepare the annual budget report for tomorrow's board meeting.",
+        "example_vi": "Đội ngũ tài chính đang làm việc muộn để chuẩn bị báo cáo ngân sách thường niên cho cuộc họp hội đồng quản trị ngày mai."
+      },
+      {
+        "index": 15,
+        "word_raw": "result",
+        "meaning_pdf": "kết quả",
+        "word": "result",
+        "ipa_us": "/rɪˈzʌlt/",
+        "ipa_uk": "/rɪˈzʌlt/",
+        "pos": "n",
+        "meaning_vi": "kết quả",
+        "synonyms": [
+          {
+            "word": "outcome",
+            "pos": "n",
+            "ipa": "/ˈaʊt.kʌm/",
+            "meaning_vi": "kết quả, kết cục",
+            "paraphrase_note": "Cặp paraphrase cực phổ biến trong Part 5/6/7 (survey results <-> survey outcomes).",
+            "toeic_frequency": "very_high"
+          },
+          {
+            "word": "finding",
+            "pos": "n",
+            "ipa": "/ˈfaɪn.dɪŋ/",
+            "meaning_vi": "kết quả tìm ra (nghiên cứu, khảo sát)",
+            "paraphrase_note": "Hay xuất hiện ở số nhiều 'findings' trong báo cáo thị trường Part 7.",
+            "toeic_frequency": "high"
+          }
+        ],
+        "word_family": [
+          {
+            "word": "result",
+            "pos": "v",
+            "meaning_vi": "dẫn đến (result in), bắt nguồn từ (result from)"
+          },
+          {
+            "word": "resulting",
+            "pos": "adj",
+            "meaning_vi": "xảy ra như một kết quả"
+          }
+        ],
+        "collocations": [
+          "as a result of (như là kết quả của / do)",
+          "survey results (kết quả khảo sát)"
+        ],
+        "example_en": "As a result of the new marketing strategy, quarterly revenue grew by twenty-two percent.",
+        "example_vi": "Nhờ kết quả của chiến lược tiếp thị mới, doanh thu hàng quý đã tăng trưởng 22%."
+      },
+      {
+        "index": 16,
+        "word_raw": "consecutive",
+        "meaning_pdf": "liên tiếp",
+        "word": "consecutive",
+        "ipa_us": "/kənˈsek.jə.t̬ɪv/",
+        "ipa_uk": "/kənˈsek.jʊ.tɪv/",
+        "pos": "adj",
+        "meaning_vi": "liên tiếp, liên tục không gián đoạn",
+        "synonyms": [
+          {
+            "word": "in a row",
+            "pos": "phrase",
+            "ipa": "/ɪn ə roʊ/",
+            "meaning_vi": "liên tiếp nhau",
+            "paraphrase_note": "Paraphrase kinh điển trong Part 4/7 (for the third consecutive year <-> three years in a row).",
+            "toeic_frequency": "very_high"
+          },
+          {
+            "word": "successive",
+            "pos": "adj",
+            "ipa": "/səkˈses.ɪv/",
+            "meaning_vi": "kế tiếp nhau, liên tiếp",
+            "paraphrase_note": "Thường gặp trong bài báo tài chính Part 7 (successive quarters of growth).",
+            "toeic_frequency": "high"
+          }
+        ],
+        "word_family": [
+          {
+            "word": "consecutively",
+            "pos": "adv",
+            "meaning_vi": "một cách liên tiếp"
+          }
+        ],
+        "collocations": [
+          "for three consecutive years (trong ba năm liên tiếp)",
+          "consecutive days (những ngày liên tiếp)"
+        ],
+        "example_en": "Apex Airways has been named the region's most punctual airline for the fifth consecutive year.",
+        "example_vi": "Apex Airways đã được vinh danh là hãng hàng không đúng giờ nhất khu vực trong năm thứ năm liên tiếp."
+      },
+      {
+        "index": 17,
+        "word_raw": "trouble",
+        "meaning_pdf": "rắc rối",
+        "word": "trouble",
+        "ipa_us": "/ˈtrʌb.əl/",
+        "ipa_uk": "/ˈtrʌb.əl/",
+        "pos": "n",
+        "meaning_vi": "rắc rối, sự cố, khó khăn",
+        "synonyms": [
+          {
+            "word": "issue",
+            "pos": "n",
+            "ipa": "/ˈɪʃ.uː/",
+            "meaning_vi": "vấn đề, sự cố",
+            "paraphrase_note": "Từ paraphrase số 1 trong Part 3/4/7 cho 'trouble/problem' (technical issue).",
+            "toeic_frequency": "very_high"
+          },
+          {
+            "word": "difficulty",
+            "pos": "n",
+            "ipa": "/ˈdɪf.ə.kəl.t̬i/",
+            "meaning_vi": "khó khăn, trục trặc",
+            "paraphrase_note": "Rất hay xuất hiện trong cụm 'experience difficulties' thay cho 'have trouble'.",
+            "toeic_frequency": "very_high"
+          },
+          {
+            "word": "inconvenience",
+            "pos": "n",
+            "ipa": "/ˌɪn.kənˈviːn.jəns/",
+            "meaning_vi": "sự bất tiện, phiền phức",
+            "paraphrase_note": "Xuất hiện trong hầu hết các thư xin lỗi khách hàng (apologize for any inconvenience).",
+            "toeic_frequency": "very_high"
+          }
+        ],
+        "word_family": [
+          {
+            "word": "troubleshoot",
+            "pos": "v",
+            "meaning_vi": "khắc phục sự cố kỹ thuật"
+          },
+          {
+            "word": "troublesome",
+            "pos": "adj",
+            "meaning_vi": "gây phiền toái, rắc rối"
+          }
+        ],
+        "collocations": [
+          "have trouble accessing (gặp khó khăn khi truy cập)",
+          "sorry for the trouble (xin lỗi vì sự bất tiện/rắc rối)"
+        ],
+        "example_en": "If you have any trouble logging into the employee portal, please call the IT help desk.",
+        "example_vi": "Nếu bạn gặp bất kỳ rắc rối nào khi đăng nhập vào cổng thông tin nhân viên, vui lòng gọi cho bộ phận hỗ trợ CNTT."
+      },
+      {
+        "index": 18,
+        "word_raw": "consider",
+        "meaning_pdf": "xem xét",
+        "word": "consider",
+        "ipa_us": "/kənˈsɪd.ər/",
+        "ipa_uk": "/kənˈsɪd.ər/",
+        "pos": "v",
+        "meaning_vi": "cân nhắc, xem xét",
+        "synonyms": [
+          {
+            "word": "evaluate",
+            "pos": "v",
+            "ipa": "/ɪˈvæl.ju.eɪt/",
+            "meaning_vi": "đánh giá, xem xét kỹ",
+            "paraphrase_note": "Hay thay thế 'consider' trong ngữ cảnh tuyển dụng hoặc lựa chọn nhà cung cấp (Part 7).",
+            "toeic_frequency": "very_high"
+          },
+          {
+            "word": "review",
+            "pos": "v",
+            "ipa": "/rɪˈvjuː/",
+            "meaning_vi": "xem xét lại, rà soát",
+            "paraphrase_note": "Cực hay xuất hiện trong Part 3/7 (consider a proposal <-> review a proposal).",
+            "toeic_frequency": "very_high"
+          },
+          {
+            "word": "think about",
+            "pos": "phrase",
+            "ipa": "/θɪŋk əˈbaʊt/",
+            "meaning_vi": "nghĩ về, cân nhắc",
+            "paraphrase_note": "Dùng trong hội thoại Part 3 khi nhân vật cân nhắc phương án mới.",
+            "toeic_frequency": "high"
+          }
+        ],
+        "word_family": [
+          {
+            "word": "consideration",
+            "pos": "n",
+            "meaning_vi": "sự cân nhắc, xem xét (take into consideration)"
+          },
+          {
+            "word": "considerable",
+            "pos": "adj",
+            "meaning_vi": "đáng kể, lớn lao (rất hay ra Part 5!)"
+          },
+          {
+            "word": "considerably",
+            "pos": "adv",
+            "meaning_vi": "một cách đáng kể"
+          }
+        ],
+        "collocations": [
+          "take into consideration (đưa vào xem xét/cân nhắc)",
+          "carefully consider (cân nhắc kỹ lưỡng)"
+        ],
+        "example_en": "Management is currently considering a proposal to allow flexible working hours for all departments.",
+        "example_vi": "Ban lãnh đạo hiện đang xem xét đề xuất cho phép giờ làm việc linh hoạt cho tất cả các phòng ban."
+      }
+    ]
+  },
+  {
+    "story_number": 19,
+    "page": 25,
+    "title": "thư mời dự họp",
+    "content_raw": "Anh ngữ Benzen announce1 tất cả các khách hàng và nhân viên company2 về việc quan trọng sau đây. Over3 5 năm hoạt động và develop4, BenzenEnglish chính thức establish5 và được locate6 tại Thủ Đức. Lễ khai trương sẽ được take place7 vào đầu tuần sau. Riêng cuối tuần này, các division8 sẽ có 1 cuộc meeting9 để nắm bắt rõ về vấn đề này. Mong các bạn keep an appointment10. Không vắng under any circumstances11. Để đảm bảo cuộc họp brief12 và productive13, vui lòng đọc kỹ detail14 được attach15 trong email này. Cuộc họp được expected16 trong thời gian kéo dài 30 phút thay vì 1 tiếng as planned17. Presence18 của bạn là rất quan trọng, tuy nhiên, cũng nhớ rằng, trong cuộc họp có nhiều thông tin confidential19 nên vui lòng không disclose20 ra ngoài. Anh Tin sẽ in charge of21 cuộc họp này nên có gì cần cứ liên hệ anh ấy. Về phía khách hàng, as part of22 việc tri ân, Benzen sẽ có những gift23 xinh xắn vào ngày hôm đó cho các bạn.",
+    "content_marked": "Anh ngữ Benzen {{announce|1}} tất cả các khách hàng và nhân viên {{company|2}} về việc quan trọng sau đây. {{Over|3}} 5 năm hoạt động và {{develop|4}}, BenzenEnglish chính thức {{establish|5}} và được {{locate|6}} tại Thủ Đức. Lễ khai trương sẽ được {{take place|7}} vào đầu tuần sau. Riêng cuối tuần này, các {{division|8}} sẽ có 1 cuộc {{meeting|9}} để nắm bắt rõ về vấn đề này. Mong các bạn {{keep an appointment|10}}. Không vắng {{under any circumstances|11}}. Để đảm bảo cuộc họp {{brief|12}} và {{productive|13}}, vui lòng đọc kỹ {{detail|14}} được {{attach|15}} trong email này. Cuộc họp được {{expected|16}} trong thời gian kéo dài 30 phút thay vì 1 tiếng {{as planned|17}}. {{Presence|18}} của bạn là rất quan trọng, tuy nhiên, cũng nhớ rằng, trong cuộc họp có nhiều thông tin {{confidential|19}} nên vui lòng không {{disclose|20}} ra ngoài. Anh Tin sẽ {{in charge of|21}} cuộc họp này nên có gì cần cứ liên hệ anh ấy. Về phía khách hàng, {{as part of|22}} việc tri ân, Benzen sẽ có những {{gift|23}} xinh xắn vào ngày hôm đó cho các bạn.",
+    "vocab_count": 23,
+    "vocabs": [
+      {
+        "index": 1,
+        "word_raw": "announce",
+        "meaning_pdf": "thông báo",
+        "word": "announce",
+        "ipa_us": "/əˈnaʊns/",
+        "ipa_uk": "/əˈnaʊns/",
+        "pos": "v",
+        "meaning_vi": "thông báo, công bố chính thức",
+        "synonyms": [
+          {
+            "word": "declare",
+            "pos": "v",
+            "ipa": "/dɪˈkler/",
+            "meaning_vi": "tuyên bố, công bố",
+            "paraphrase_note": "Thường dùng trong thông cáo báo chí hoặc tuyên bố chính thức của công ty Part 7.",
+            "toeic_frequency": "high"
+          },
+          {
+            "word": "inform",
+            "pos": "v",
+            "ipa": "/ɪnˈfɔːrm/",
+            "meaning_vi": "thông báo cho (ai đó)",
+            "paraphrase_note": "Rất hay paraphrase cho 'announce' trong câu hỏi mục đích email (Part 7: 'To inform staff of...').",
+            "toeic_frequency": "very_high"
+          },
+          {
+            "word": "unveil",
+            "pos": "v",
+            "ipa": "/ʌnˈveɪl/",
+            "meaning_vi": "ra mắt, công bố (sản phẩm/kế hoạch mới)",
+            "paraphrase_note": "Xuất hiện thường xuyên trong tin tức doanh nghiệp Part 4/7 về sản phẩm mới.",
+            "toeic_frequency": "high"
+          }
+        ],
+        "word_family": [
+          {
+            "word": "announcement",
+            "pos": "n",
+            "meaning_vi": "thông báo, bản tin"
+          },
+          {
+            "word": "announcer",
+            "pos": "n",
+            "meaning_vi": "phát thanh viên"
+          }
+        ],
+        "collocations": [
+          "officially announce (chính thức thông báo)",
+          "pleased to announce (vui mừng thông báo)"
+        ],
+        "example_en": "We are pleased to announce the opening of our newest branch in the downtown financial district.",
+        "example_vi": "Chúng tôi vui mừng thông báo việc khai trương chi nhánh mới nhất tại khu tài chính trung tâm thành phố."
+      },
+      {
+        "index": 2,
+        "word_raw": "company",
+        "meaning_pdf": "công ty",
+        "word": "company",
+        "ipa_us": "/ˈkʌm.pə.ni/",
+        "ipa_uk": "/ˈkʌm.pə.ni/",
+        "pos": "n",
+        "meaning_vi": "công ty, doanh nghiệp",
+        "synonyms": [
+          {
+            "word": "firm",
+            "pos": "n",
+            "ipa": "/fɜːrm/",
+            "meaning_vi": "công ty (thường dùng cho luật, kiến trúc, tư vấn, kế toán)",
+            "paraphrase_note": "Từ paraphrase số 1 cho 'company' trong mọi phần thi TOEIC.",
+            "toeic_frequency": "very_high"
+          },
+          {
+            "word": "corporation",
+            "pos": "n",
+            "ipa": "/ˌkɔːr.pəˈreɪ.ʃən/",
+            "meaning_vi": "tập đoàn, công ty lớn",
+            "paraphrase_note": "Thường dùng trong báo cáo kinh doanh và bài báo tài chính Part 7.",
+            "toeic_frequency": "very_high"
+          },
+          {
+            "word": "enterprise",
+            "pos": "n",
+            "ipa": "/ˈen.t̬ər.praɪz/",
+            "meaning_vi": "doanh nghiệp",
+            "paraphrase_note": "Hay gặp trong cụm 'small and medium enterprises' hoặc 'business enterprise'.",
+            "toeic_frequency": "high"
+          }
+        ],
+        "word_family": [
+          {
+            "word": "accompany",
+            "pos": "v",
+            "meaning_vi": "đi cùng, kèm theo"
+          }
+        ],
+        "collocations": [
+          "company policy (chính sách công ty)",
+          "parent company (công ty mẹ)"
+        ],
+        "example_en": "The software company plans to expand its operations into Southeast Asia later this year.",
+        "example_vi": "Công ty phần mềm dự định mở rộng hoạt động sang Đông Nam Á vào cuối năm nay."
+      },
+      {
+        "index": 3,
+        "word_raw": "Over",
+        "meaning_pdf": "hơn",
+        "word": "over",
+        "ipa_us": "/ˈoʊ.vər/",
+        "ipa_uk": "/ˈəʊ.vər/",
+        "pos": "prep",
+        "meaning_vi": "hơn, nhiều hơn (con số, thời gian)",
+        "synonyms": [
+          {
+            "word": "more than",
+            "pos": "phrase",
+            "ipa": "/mɔːr ðæn/",
+            "meaning_vi": "nhiều hơn",
+            "paraphrase_note": "Cặp paraphrase cực phổ biến trong câu hỏi số liệu Part 3/4/7 (over 5 years <-> more than 5 years).",
+            "toeic_frequency": "very_high"
+          },
+          {
+            "word": "in excess of",
+            "pos": "phrase",
+            "ipa": "/ɪn ɪkˈses əv/",
+            "meaning_vi": "vượt quá",
+            "paraphrase_note": "Cách diễn đạt trang trọng hay ra trong Part 5/7 về ngân sách hoặc số lượng.",
+            "toeic_frequency": "high"
+          }
+        ],
+        "word_family": [],
+        "collocations": [
+          "over the past five years (trong hơn năm năm qua)",
+          "over budget (vượt quá ngân sách)"
+        ],
+        "example_en": "With over fifteen years of experience in logistics, Mr. Kim is well qualified to lead the operations team.",
+        "example_vi": "Với hơn mười lăm năm kinh nghiệm trong lĩnh vực hậu cần, ông Kim hoàn toàn đủ năng lực dẫn dắt đội ngũ vận hành."
+      },
+      {
+        "index": 4,
+        "word_raw": "develop",
+        "meaning_pdf": "phát triển",
+        "word": "develop",
+        "ipa_us": "/dɪˈvel.əp/",
+        "ipa_uk": "/dɪˈvel.əp/",
+        "pos": "v",
+        "meaning_vi": "phát triển, xây dựng (sản phẩm, chiến lược)",
+        "synonyms": [
+          {
+            "word": "expand",
+            "pos": "v",
+            "ipa": "/ɪkˈspænd/",
+            "meaning_vi": "mở rộng, phát triển",
+            "paraphrase_note": "Hay thay thế 'develop' khi nói về quy mô kinh doanh hoặc thị trường (Part 4/7).",
+            "toeic_frequency": "very_high"
+          },
+          {
+            "word": "create",
+            "pos": "v",
+            "ipa": "/kriˈeɪt/",
+            "meaning_vi": "tạo ra, phát triển",
+            "paraphrase_note": "Paraphrase phổ biến cho 'develop a new app/program/strategy'.",
+            "toeic_frequency": "very_high"
+          }
+        ],
+        "word_family": [
+          {
+            "word": "development",
+            "pos": "n",
+            "meaning_vi": "sự phát triển"
+          },
+          {
+            "word": "developer",
+            "pos": "n",
+            "meaning_vi": "nhà phát triển (phần mềm, bất động sản)"
+          },
+          {
+            "word": "developing",
+            "pos": "adj",
+            "meaning_vi": "đang phát triển"
+          }
+        ],
+        "collocations": [
+          "research and development (nghiên cứu và phát triển - R&D)",
+          "develop a marketing strategy (xây dựng chiến lược tiếp thị)"
+        ],
+        "example_en": "Our engineers are working to develop an eco-friendly packaging material that reduces shipping waste.",
+        "example_vi": "Các kỹ sư của chúng tôi đang nỗ lực phát triển một loại vật liệu đóng gói thân thiện với môi trường giúp giảm rác thải vận chuyển."
+      },
+      {
+        "index": 5,
+        "word_raw": "establish",
+        "meaning_pdf": "thành lập, thiết lập",
+        "word": "establish",
+        "ipa_us": "/ɪˈstæb.lɪʃ/",
+        "ipa_uk": "/ɪˈstæb.lɪʃ/",
+        "pos": "v",
+        "meaning_vi": "thành lập, thiết lập",
+        "synonyms": [
+          {
+            "word": "found",
+            "pos": "v",
+            "ipa": "/faʊnd/",
+            "meaning_vi": "sáng lập, thành lập",
+            "paraphrase_note": "Cặp paraphrase kinh điển cho năm thành lập công ty trong Part 4/7 (established in 2010 <-> founded in 2010).",
+            "toeic_frequency": "very_high"
+          },
+          {
+            "word": "set up",
+            "pos": "phrase",
+            "ipa": "/set ʌp/",
+            "meaning_vi": "thiết lập, lập nên",
+            "paraphrase_note": "Thường dùng trong hội thoại Part 3 thay cho 'establish a branch/committee'.",
+            "toeic_frequency": "very_high"
+          }
+        ],
+        "word_family": [
+          {
+            "word": "establishment",
+            "pos": "n",
+            "meaning_vi": "sự thành lập; cơ sở kinh doanh"
+          },
+          {
+            "word": "established",
+            "pos": "adj",
+            "meaning_vi": "có uy tín lâu năm, đã được thiết lập (well-established)"
+          }
+        ],
+        "collocations": [
+          "establish a new branch (thành lập chi nhánh mới)",
+          "establish a strong reputation (xây dựng danh tiếng vững chắc)"
+        ],
+        "example_en": "Founded in 1998, the agency has established a strong reputation for innovative advertising campaigns.",
+        "example_vi": "Được thành lập vào năm 1998, công ty đã xây dựng được danh tiếng vững chắc về các chiến dịch quảng cáo sáng tạo."
+      },
+      {
+        "index": 6,
+        "word_raw": "locate",
+        "meaning_pdf": "toạ lạc",
+        "word": "locate",
+        "ipa_us": "/ˈloʊ.keɪt/",
+        "ipa_uk": "/ləʊˈkeɪt/",
+        "pos": "v",
+        "meaning_vi": "tọa lạc (dạng bị động: be located); định vị, tìm thấy",
+        "synonyms": [
+          {
+            "word": "situate",
+            "pos": "v",
+            "ipa": "/ˈsɪtʃ.u.eɪt/",
+            "meaning_vi": "tọa lạc tại (be situated in)",
+            "paraphrase_note": "Cặp paraphrase cực phổ biến trong quảng cáo bất động sản, khách sạn Part 7 (conveniently located <-> conveniently situated).",
+            "toeic_frequency": "very_high"
+          },
+          {
+            "word": "find",
+            "pos": "v",
+            "ipa": "/faɪnd/",
+            "meaning_vi": "tìm thấy (khi dùng ở dạng chủ động)",
+            "paraphrase_note": "Trong Part 3/7, 'locate a file/shipment' = 'find a file/shipment'.",
+            "toeic_frequency": "very_high"
+          }
+        ],
+        "word_family": [
+          {
+            "word": "location",
+            "pos": "n",
+            "meaning_vi": "vị trí, địa điểm"
+          },
+          {
+            "word": "relocate",
+            "pos": "v",
+            "meaning_vi": "chuyển địa điểm, dời trụ sở"
+          }
+        ],
+        "collocations": [
+          "conveniently located near (tọa lạc thuận tiện gần)",
+          "locate a missing shipment (tìm kiếm lô hàng bị thất lạc)"
+        ],
+        "example_en": "Our new headquarters is conveniently located just two blocks from the central subway station.",
+        "example_vi": "Trụ sở mới của chúng tôi tọa lạc thuận tiện chỉ cách ga tàu điện ngầm trung tâm hai dãy nhà."
+      },
+      {
+        "index": 7,
+        "word_raw": "take place",
+        "meaning_pdf": "diễn ra",
+        "word": "take place",
+        "ipa_us": "/teɪk pleɪs/",
+        "ipa_uk": "/teɪk pleɪs/",
+        "pos": "phrase",
+        "meaning_vi": "diễn ra, được tổ chức",
+        "synonyms": [
+          {
+            "word": "occur",
+            "pos": "v",
+            "ipa": "/əˈkɜːr/",
+            "meaning_vi": "xảy ra, diễn ra",
+            "paraphrase_note": "Paraphrase chuẩn trong Part 5/6/7 (nội động từ, KHÔNG chia bị động).",
+            "toeic_frequency": "very_high"
+          },
+          {
+            "word": "be held",
+            "pos": "phrase",
+            "ipa": "/biː held/",
+            "meaning_vi": "được tổ chức",
+            "paraphrase_note": "Cặp paraphrase phổ biến nhất trong câu hỏi thời gian/địa điểm sự kiện Part 3/4/7.",
+            "toeic_frequency": "very_high"
+          }
+        ],
+        "word_family": [],
+        "collocations": [
+          "take place as scheduled (diễn ra đúng như lịch trình)",
+          "take place in the main auditorium (diễn ra tại khán phòng chính)"
+        ],
+        "example_en": "The grand opening ceremony will take place next Monday at 9:00 A.M. in the main courtyard.",
+        "example_vi": "Lễ khai trương sẽ diễn ra vào thứ Hai tuần tới lúc 9 giờ sáng tại sân chính."
+      },
+      {
+        "index": 8,
+        "word_raw": "division",
+        "meaning_pdf": "phòng ban",
+        "word": "division",
+        "ipa_us": "/dɪˈvɪʒ.ən/",
+        "ipa_uk": "/dɪˈvɪʒ.ən/",
+        "pos": "n",
+        "meaning_vi": "bộ phận, phòng ban, phân khu",
+        "synonyms": [
+          {
+            "word": "department",
+            "pos": "n",
+            "ipa": "/dɪˈpɑːrt.mənt/",
+            "meaning_vi": "phòng ban",
+            "paraphrase_note": "Cặp paraphrase 100% xuất hiện trong cơ cấu tổ chức doanh nghiệp TOEIC (sales division <-> sales department).",
+            "toeic_frequency": "very_high"
+          },
+          {
+            "word": "unit",
+            "pos": "n",
+            "ipa": "/ˈjuː.nɪt/",
+            "meaning_vi": "đơn vị, bộ phận",
+            "paraphrase_note": "Hay gặp trong thông báo tái cơ cấu công ty Part 7 (business unit).",
+            "toeic_frequency": "high"
+          },
+          {
+            "word": "branch",
+            "pos": "n",
+            "ipa": "/bræntʃ/",
+            "meaning_vi": "chi nhánh, phân nhánh",
+            "paraphrase_note": "Đôi khi dùng để chỉ bộ phận khu vực (regional division/branch).",
+            "toeic_frequency": "very_high"
+          }
+        ],
+        "word_family": [
+          {
+            "word": "divide",
+            "pos": "v",
+            "meaning_vi": "chia, phân chia"
+          }
+        ],
+        "collocations": [
+          "head of the marketing division (trưởng bộ phận tiếp thị)",
+          "regional division (bộ phận phụ trách khu vực)"
+        ],
+        "example_en": "Each division manager is required to submit a quarterly performance summary by the end of the month.",
+        "example_vi": "Mỗi trưởng bộ phận được yêu cầu nộp bản tóm tắt hiệu suất hàng quý trước cuối tháng."
+      },
+      {
+        "index": 9,
+        "word_raw": "meeting",
+        "meaning_pdf": "cuộc họp",
+        "word": "meeting",
+        "ipa_us": "/ˈmiː.t̬ɪŋ/",
+        "ipa_uk": "/ˈmiː.tɪŋ/",
+        "pos": "n",
+        "meaning_vi": "cuộc họp, buổi gặp mặt",
+        "synonyms": [
+          {
+            "word": "session",
+            "pos": "n",
+            "ipa": "/ˈseʃ.ən/",
+            "meaning_vi": "phiên họp, buổi họp/đào tạo",
+            "paraphrase_note": "Rất hay thay cho 'meeting' trong Part 3/4/7 (briefing session, planning session).",
+            "toeic_frequency": "very_high"
+          },
+          {
+            "word": "briefing",
+            "pos": "n",
+            "ipa": "/ˈbriː.fɪŋ/",
+            "meaning_vi": "cuộc họp ngắn phổ biến thông tin",
+            "paraphrase_note": "Paraphrase cực chuẩn cho 'short meeting' trong văn phòng.",
+            "toeic_frequency": "very_high"
+          },
+          {
+            "word": "gathering",
+            "pos": "n",
+            "ipa": "/ˈɡæð.ər.ɪŋ/",
+            "meaning_vi": "buổi tụ họp, cuộc họp mặt",
+            "paraphrase_note": "Thường dùng cho các cuộc họp toàn thể hoặc sự kiện giao lưu nhân viên.",
+            "toeic_frequency": "high"
+          }
+        ],
+        "word_family": [
+          {
+            "word": "meet",
+            "pos": "v",
+            "meaning_vi": "gặp gỡ; đáp ứng (meet requirements)"
+          }
+        ],
+        "collocations": [
+          "chair a meeting (chủ trì cuộc họp)",
+          "minutes of the meeting (biên bản cuộc họp)"
+        ],
+        "example_en": "Please review the agenda before attending the weekly staff meeting in Conference Room B.",
+        "example_vi": "Vui lòng xem qua chương trình nghị sự trước khi tham dự cuộc họp nhân viên hàng tuần tại Phòng họp B."
+      },
+      {
+        "index": 10,
+        "word_raw": "keep an appointment",
+        "meaning_pdf": "tham gia họp",
+        "word": "keep an appointment",
+        "ipa_us": "/kiːp ən əˈpɔɪnt.mənt/",
+        "ipa_uk": "/kiːp ən əˈpɔɪnt.mənt/",
+        "pos": "phrase",
+        "meaning_vi": "giữ đúng hẹn, đến dự đúng lịch hẹn",
+        "synonyms": [
+          {
+            "word": "attend as scheduled",
+            "pos": "phrase",
+            "ipa": "/əˈtend æz ˈskedʒ.uːld/",
+            "meaning_vi": "tham dự đúng lịch trình",
+            "paraphrase_note": "Thường dùng trong email nhắc lịch hẹn khách hàng hoặc cuộc họp nội bộ.",
+            "toeic_frequency": "very_high"
+          },
+          {
+            "word": "honor a commitment",
+            "pos": "phrase",
+            "ipa": "/ˈɑː.nər ə kəˈmɪt.mənt/",
+            "meaning_vi": "giữ đúng cam kết/lịch hẹn",
+            "paraphrase_note": "Cách diễn đạt trang trọng trong môi trường kinh doanh.",
+            "toeic_frequency": "high"
+          }
+        ],
+        "word_family": [
+          {
+            "word": "appoint",
+            "pos": "v",
+            "meaning_vi": "bổ nhiệm"
+          },
+          {
+            "word": "appointment",
+            "pos": "n",
+            "meaning_vi": "cuộc hẹn; sự bổ nhiệm"
+          }
+        ],
+        "collocations": [
+          "unable to keep an appointment (không thể đến đúng hẹn)",
+          "schedule an appointment (đặt lịch hẹn)"
+        ],
+        "example_en": "If you are unable to keep your appointment, please notify our clinic at least twenty-four hours in advance.",
+        "example_vi": "Nếu bạn không thể đến đúng lịch hẹn, vui lòng thông báo cho phòng khám của chúng tôi trước ít nhất 24 giờ."
+      },
+      {
+        "index": 11,
+        "word_raw": "under any circumstances",
+        "meaning_pdf": "dưới bất kỳ hoàn cảnh nào",
+        "word": "under any circumstances",
+        "ipa_us": "/ˈʌn.dər ˈen.i ˈsɜːr.kəm.stæn.sɪz/",
+        "ipa_uk": "/ˈʌn.də ˈen.i ˈsɜː.kəm.stɑːn.sɪz/",
+        "pos": "phrase",
+        "meaning_vi": "trong bất kỳ hoàn cảnh nào (thường dùng trong câu phủ định)",
+        "synonyms": [
+          {
+            "word": "never",
+            "pos": "adv",
+            "ipa": "/ˈnev.ər/",
+            "meaning_vi": "không bao giờ",
+            "paraphrase_note": "'Under no circumstances' / 'Not under any circumstances' thường được paraphrase bằng 'strictly prohibited' hoặc 'never'.",
+            "toeic_frequency": "very_high"
+          },
+          {
+            "word": "in any situation",
+            "pos": "phrase",
+            "ipa": "/ɪn ˈen.i ˌsɪtʃ.uˈeɪ.ʃən/",
+            "meaning_vi": "trong bất kỳ tình huống nào",
+            "paraphrase_note": "Hay xuất hiện trong quy định an toàn và bảo mật thông tin Part 7.",
+            "toeic_frequency": "high"
+          }
+        ],
+        "word_family": [
+          {
+            "word": "circumstance",
+            "pos": "n",
+            "meaning_vi": "hoàn cảnh, tình huống"
+          }
+        ],
+        "collocations": [
+          "under no circumstances (tuyệt đối không trong bất kỳ trường hợp nào - đảo ngữ)",
+          "unforeseen circumstances (những tình huống bất ngờ không lường trước)"
+        ],
+        "example_en": "Employees must not share their system passwords with outsiders under any circumstances.",
+        "example_vi": "Nhân viên không được chia sẻ mật khẩu hệ thống của mình với người ngoài trong bất kỳ hoàn cảnh nào."
+      },
+      {
+        "index": 12,
+        "word_raw": "brief",
+        "meaning_pdf": "ngắn gọn, nhanh chóng",
+        "word": "brief",
+        "ipa_us": "/briːf/",
+        "ipa_uk": "/briːf/",
+        "pos": "adj",
+        "meaning_vi": "ngắn gọn, súc tích, ngắn ngủi",
+        "synonyms": [
+          {
+            "word": "short",
+            "pos": "adj",
+            "ipa": "/ʃɔːrt/",
+            "meaning_vi": "ngắn",
+            "paraphrase_note": "Cặp paraphrase cực phổ biến trong Part 3/4/7 (a brief meeting <-> a short meeting).",
+            "toeic_frequency": "very_high"
+          },
+          {
+            "word": "concise",
+            "pos": "adj",
+            "ipa": "/kənˈsaɪs/",
+            "meaning_vi": "súc tích, ngắn gọn mà đầy đủ",
+            "paraphrase_note": "Thường dùng cho báo cáo, tóm tắt hoặc email chuyên nghiệp (Part 5/7).",
+            "toeic_frequency": "high"
+          }
+        ],
+        "word_family": [
+          {
+            "word": "briefly",
+            "pos": "adv",
+            "meaning_vi": "một cách ngắn gọn, vắn tắt"
+          },
+          {
+            "word": "briefing",
+            "pos": "n",
+            "meaning_vi": "buổi họp ngắn phổ biến thông tin"
+          }
+        ],
+        "collocations": [
+          "a brief overview (một cái nhìn tổng quan ngắn gọn)",
+          "a brief delay (sự chậm trễ ngắn)"
+        ],
+        "example_en": "To keep the meeting brief, please send any questions about the financial figures via email beforehand.",
+        "example_vi": "Để giữ cuộc họp ngắn gọn, vui lòng gửi trước mọi câu hỏi về các số liệu tài chính qua email."
+      },
+      {
+        "index": 13,
+        "word_raw": "productive",
+        "meaning_pdf": "hiệu quả",
+        "word": "productive",
+        "ipa_us": "/prəˈdʌk.tɪv/",
+        "ipa_uk": "/prəˈdʌk.tɪv/",
+        "pos": "adj",
+        "meaning_vi": "hiệu quả, năng suất cao",
+        "synonyms": [
+          {
+            "word": "efficient",
+            "pos": "adj",
+            "ipa": "/ɪˈfɪʃ.ənt/",
+            "meaning_vi": "hiệu quả, tối ưu thời gian/chi phí",
+            "paraphrase_note": "Cặp từ cực hay xuất hiện cùng nhau hoặc thay thế nhau trong môi trường công sở Part 5/6/7.",
+            "toeic_frequency": "very_high"
+          },
+          {
+            "word": "fruitful",
+            "pos": "adj",
+            "ipa": "/ˈfruːt.fəl/",
+            "meaning_vi": "mang lại nhiều kết quả tốt đẹp",
+            "paraphrase_note": "Hay dùng cho cuộc họp, buổi đàm phán (a productive/fruitful discussion).",
+            "toeic_frequency": "high"
+          }
+        ],
+        "word_family": [
+          {
+            "word": "productivity",
+            "pos": "n",
+            "meaning_vi": "năng suất lao động (cực hay ra Part 5)"
+          },
+          {
+            "word": "produce",
+            "pos": "v",
+            "meaning_vi": "sản xuất"
+          },
+          {
+            "word": "productively",
+            "pos": "adv",
+            "meaning_vi": "một cách năng suất, hiệu quả"
+          }
+        ],
+        "collocations": [
+          "boost productivity (thúc đẩy năng suất)",
+          "a productive meeting (một cuộc họp hiệu quả)"
+        ],
+        "example_en": "Upgrading our office software has helped staff members become significantly more productive.",
+        "example_vi": "Việc nâng cấp phần mềm văn phòng đã giúp nhân viên làm việc năng suất hơn đáng kể."
+      },
+      {
+        "index": 14,
+        "word_raw": "detail",
+        "meaning_pdf": "chi tiết",
+        "word": "detail",
+        "ipa_us": "/ˈdiː.teɪl/",
+        "ipa_uk": "/ˈdiː.teɪl/",
+        "pos": "n",
+        "meaning_vi": "chi tiết, thông tin cụ thể",
+        "synonyms": [
+          {
+            "word": "particulars",
+            "pos": "n",
+            "ipa": "/pərˈtɪk.jə.lərz/",
+            "meaning_vi": "các thông tin chi tiết",
+            "paraphrase_note": "Thường gặp trong hợp đồng, hồ sơ và thư thương mại trang trọng Part 7.",
+            "toeic_frequency": "high"
+          },
+          {
+            "word": "specifications",
+            "pos": "n",
+            "ipa": "/ˌspes.ə.fəˈkeɪ.ʃənz/",
+            "meaning_vi": "thông số kỹ thuật, chi tiết kỹ thuật",
+            "paraphrase_note": "Rất hay paraphrase cho 'product details' trong đơn hàng và thiết kế Part 3/7.",
+            "toeic_frequency": "very_high"
+          },
+          {
+            "word": "information",
+            "pos": "n",
+            "ipa": "/ˌɪn.fərˈmeɪ.ʃən/",
+            "meaning_vi": "thông tin",
+            "paraphrase_note": "Cặp paraphrase cực phổ biến: 'for further details' <-> 'for more information'.",
+            "toeic_frequency": "very_high"
+          }
+        ],
+        "word_family": [
+          {
+            "word": "detailed",
+            "pos": "adj",
+            "meaning_vi": "chi tiết, cặn kẽ (a detailed report)"
+          }
+        ],
+        "collocations": [
+          "in detail (một cách chi tiết)",
+          "for further details (để biết thêm chi tiết)"
+        ],
+        "example_en": "For further details about the conference schedule, please consult the attached PDF brochure.",
+        "example_vi": "Để biết thêm chi tiết về lịch trình hội nghị, vui lòng tham khảo tệp giới thiệu PDF đính kèm."
+      },
+      {
+        "index": 15,
+        "word_raw": "attach",
+        "meaning_pdf": "đính kèm",
+        "word": "attach",
+        "ipa_us": "/əˈtætʃ/",
+        "ipa_uk": "/əˈtætʃ/",
+        "pos": "v",
+        "meaning_vi": "đính kèm (tệp tin trong email), gắn vào",
+        "synonyms": [
+          {
+            "word": "enclose",
+            "pos": "v",
+            "ipa": "/ɪnˈkloʊz/",
+            "meaning_vi": "gửi kèm (trong phong bì thư hoặc email)",
+            "paraphrase_note": "Cặp paraphrase kinh điển trong Part 5/6/7 (please find attached <-> please find enclosed).",
+            "toeic_frequency": "very_high"
+          },
+          {
+            "word": "include",
+            "pos": "v",
+            "ipa": "/ɪnˈkluːd/",
+            "meaning_vi": "bao gồm, đính kèm theo",
+            "paraphrase_note": "Đáp án Part 7 thường dùng 'included with the email' để paraphrase cho 'attached'.",
+            "toeic_frequency": "very_high"
+          }
+        ],
+        "word_family": [
+          {
+            "word": "attachment",
+            "pos": "n",
+            "meaning_vi": "tệp đính kèm"
+          },
+          {
+            "word": "attached",
+            "pos": "adj",
+            "meaning_vi": "được đính kèm (the attached file)"
+          }
+        ],
+        "collocations": [
+          "attached file / document (tệp/tài liệu đính kèm)",
+          "please see the attached (vui lòng xem tệp đính kèm)"
+        ],
+        "example_en": "I have attached the revised budget spreadsheet for your review prior to tomorrow's meeting.",
+        "example_vi": "Tôi đã đính kèm bảng tính ngân sách sửa đổi để bạn xem trước cuộc họp ngày mai."
+      },
+      {
+        "index": 16,
+        "word_raw": "expected",
+        "meaning_pdf": "mong đợi",
+        "word": "expected",
+        "ipa_us": "/ɪkˈspek.tɪd/",
+        "ipa_uk": "/ɪkˈspek.tɪd/",
+        "pos": "adj",
+        "meaning_vi": "được dự kiến, được mong đợi",
+        "synonyms": [
+          {
+            "word": "anticipated",
+            "pos": "adj",
+            "ipa": "/ænˈtɪs.ə.peɪ.t̬ɪd/",
+            "meaning_vi": "được dự đoán, mong chờ",
+            "paraphrase_note": "Cặp paraphrase cực phổ biến trong Part 5/6/7 (expected arrival <-> anticipated arrival).",
+            "toeic_frequency": "very_high"
+          },
+          {
+            "word": "projected",
+            "pos": "adj",
+            "ipa": "/prəˈdʒek.tɪd/",
+            "meaning_vi": "được dự báo (số liệu, thời gian)",
+            "paraphrase_note": "Hay dùng trong báo cáo tài chính và tiến độ xây dựng Part 7.",
+            "toeic_frequency": "high"
+          }
+        ],
+        "word_family": [
+          {
+            "word": "expect",
+            "pos": "v",
+            "meaning_vi": "kỳ vọng, dự kiến"
+          },
+          {
+            "word": "expectation",
+            "pos": "n",
+            "meaning_vi": "sự mong đợi"
+          },
+          {
+            "word": "unexpected",
+            "pos": "adj",
+            "meaning_vi": "bất ngờ, ngoài dự kiến"
+          }
+        ],
+        "collocations": [
+          "expected to last (dự kiến kéo dài)",
+          "better than expected (tốt hơn dự kiến)"
+        ],
+        "example_en": "The system maintenance is expected to take approximately two hours, starting at midnight.",
+        "example_vi": "Việc bảo trì hệ thống dự kiến sẽ mất khoảng hai giờ, bắt đầu từ nửa đêm."
+      },
+      {
+        "index": 17,
+        "word_raw": "as planned",
+        "meaning_pdf": "như kế hoạch",
+        "word": "as planned",
+        "ipa_us": "/æz plænd/",
+        "ipa_uk": "/æz plænd/",
+        "pos": "phrase",
+        "meaning_vi": "như đã lên kế hoạch, đúng dự định",
+        "synonyms": [
+          {
+            "word": "as scheduled",
+            "pos": "phrase",
+            "ipa": "/æz ˈskedʒ.uːld/",
+            "meaning_vi": "đúng như lịch trình",
+            "paraphrase_note": "Cặp paraphrase cực phổ biến trong thông báo sự kiện và tiến độ dự án Part 4/6/7.",
+            "toeic_frequency": "very_high"
+          },
+          {
+            "word": "according to plan",
+            "pos": "phrase",
+            "ipa": "/əˈkɔːr.dɪŋ tuː plæn/",
+            "meaning_vi": "theo đúng kế hoạch",
+            "paraphrase_note": "Xuất hiện nhiều trong hội thoại Part 3 khi cập nhật tình hình dự án.",
+            "toeic_frequency": "high"
+          }
+        ],
+        "word_family": [
+          {
+            "word": "plan",
+            "pos": "n",
+            "meaning_vi": "kế hoạch"
+          },
+          {
+            "word": "planner",
+            "pos": "n",
+            "meaning_vi": "người lập kế hoạch (event planner)"
+          }
+        ],
+        "collocations": [
+          "proceed as planned (tiến hành đúng như kế hoạch)",
+          "go according to plan (diễn ra đúng kế hoạch)"
+        ],
+        "example_en": "Despite the light rain this morning, the outdoor charity run will proceed as planned.",
+        "example_vi": "Bất chấp cơn mưa nhẹ sáng nay, giải chạy từ thiện ngoài trời vẫn sẽ diễn ra đúng như kế hoạch."
+      },
+      {
+        "index": 18,
+        "word_raw": "Presence",
+        "meaning_pdf": "sự có mặt, sự hiện diện",
+        "word": "presence",
+        "ipa_us": "/ˈprez.əns/",
+        "ipa_uk": "/ˈprez.əns/",
+        "pos": "n",
+        "meaning_vi": "sự có mặt, sự hiện diện",
+        "synonyms": [
+          {
+            "word": "attendance",
+            "pos": "n",
+            "ipa": "/əˈten.dəns/",
+            "meaning_vi": "sự tham dự, có mặt",
+            "paraphrase_note": "Cặp paraphrase cực mạnh trong thư mời họp/sự kiện Part 7 (your presence is required <-> attendance is mandatory).",
+            "toeic_frequency": "very_high"
+          },
+          {
+            "word": "participation",
+            "pos": "n",
+            "ipa": "/pɑːrˌtɪs.əˈpeɪ.ʃən/",
+            "meaning_vi": "sự tham gia",
+            "paraphrase_note": "Thường dùng thay thế trong email cảm ơn hoặc mời tham gia hội thảo.",
+            "toeic_frequency": "very_high"
+          }
+        ],
+        "word_family": [
+          {
+            "word": "present",
+            "pos": "adj",
+            "meaning_vi": "có mặt, hiện diện"
+          }
+        ],
+        "collocations": [
+          "your presence is requested (trân trọng kính mời sự hiện diện của bạn)",
+          "online presence (sự hiện diện trực tuyến của thương hiệu)"
+        ],
+        "example_en": "Your presence at the strategic planning meeting is essential, as we will finalize next year's goals.",
+        "example_vi": "Sự hiện diện của bạn tại cuộc họp lập kế hoạch chiến lược là rất cần thiết, vì chúng ta sẽ chốt các mục tiêu năm tới."
+      },
+      {
+        "index": 19,
+        "word_raw": "confidential",
+        "meaning_pdf": "bí mật",
+        "word": "confidential",
+        "ipa_us": "/ˌkɑːn.fəˈden.ʃəl/",
+        "ipa_uk": "/ˌkɒn.fɪˈden.ʃəl/",
+        "pos": "adj",
+        "meaning_vi": "bảo mật, bí mật (nội bộ)",
+        "synonyms": [
+          {
+            "word": "private",
+            "pos": "adj",
+            "ipa": "/ˈpraɪ.vət/",
+            "meaning_vi": "riêng tư, kín",
+            "paraphrase_note": "Đáp án Part 3/7 thường dùng 'private' hoặc 'internal only' để paraphrase 'confidential'.",
+            "toeic_frequency": "very_high"
+          },
+          {
+            "word": "classified",
+            "pos": "adj",
+            "ipa": "/ˈklæs.ə.faɪd/",
+            "meaning_vi": "tuyệt mật, được phân loại bảo mật",
+            "paraphrase_note": "Thỉnh thoảng xuất hiện trong ngữ cảnh tài liệu bảo mật cấp cao.",
+            "toeic_frequency": "high"
+          },
+          {
+            "word": "sensitive",
+            "pos": "adj",
+            "ipa": "/ˈsen.sə.t̬ɪv/",
+            "meaning_vi": "nhạy cảm (dữ liệu, thông tin)",
+            "paraphrase_note": "Cụm 'sensitive data/information' rất hay xuất hiện trong chính sách IT Part 7.",
+            "toeic_frequency": "very_high"
+          }
+        ],
+        "word_family": [
+          {
+            "word": "confidentiality",
+            "pos": "n",
+            "meaning_vi": "tính bảo mật (confidentiality agreement)"
+          },
+          {
+            "word": "confidentially",
+            "pos": "adv",
+            "meaning_vi": "một cách bí mật, kín đáo"
+          }
+        ],
+        "collocations": [
+          "strictly confidential (tuyệt mật)",
+          "confidentiality agreement (thỏa thuận bảo mật - NDA)"
+        ],
+        "example_en": "All personnel files contain confidential information and must be stored in locked cabinets.",
+        "example_vi": "Tất cả hồ sơ nhân sự đều chứa thông tin bảo mật và phải được lưu trữ trong tủ có khóa."
+      },
+      {
+        "index": 20,
+        "word_raw": "disclose",
+        "meaning_pdf": "tiết lộ",
+        "word": "disclose",
+        "ipa_us": "/dɪˈskloʊz/",
+        "ipa_uk": "/dɪˈskləʊz/",
+        "pos": "v",
+        "meaning_vi": "tiết lộ, công khai (thông tin)",
+        "synonyms": [
+          {
+            "word": "reveal",
+            "pos": "v",
+            "ipa": "/rɪˈviːl/",
+            "meaning_vi": "tiết lộ, để lộ",
+            "paraphrase_note": "Cặp paraphrase kinh điển trong TOEIC Part 5/6/7 (disclose confidential info <-> reveal private details).",
+            "toeic_frequency": "very_high"
+          },
+          {
+            "word": "release",
+            "pos": "v",
+            "ipa": "/rɪˈliːs/",
+            "meaning_vi": "công bố, phát hành (thông tin/dữ liệu)",
+            "paraphrase_note": "Hay dùng cho việc công bố số liệu tài chính hoặc thông tin khách hàng.",
+            "toeic_frequency": "very_high"
+          }
+        ],
+        "word_family": [
+          {
+            "word": "disclosure",
+            "pos": "n",
+            "meaning_vi": "sự tiết lộ (non-disclosure agreement)"
+          }
+        ],
+        "collocations": [
+          "disclose confidential information (tiết lộ thông tin mật)",
+          "non-disclosure agreement (thỏa thuận không tiết lộ thông tin)"
+        ],
+        "example_en": "Contractors are legally prohibited from disclosing any proprietary designs to third parties.",
+        "example_vi": "Các nhà thầu bị pháp luật nghiêm cấm tiết lộ bất kỳ thiết kế độc quyền nào cho bên thứ ba."
+      },
+      {
+        "index": 21,
+        "word_raw": "in charge of",
+        "meaning_pdf": "chịu trách nhiệm",
+        "word": "in charge of",
+        "ipa_us": "/ɪn tʃɑːrdʒ əv/",
+        "ipa_uk": "/ɪn tʃɑːdʒ əv/",
+        "pos": "phrase",
+        "meaning_vi": "phụ trách, chịu trách nhiệm về",
+        "synonyms": [
+          {
+            "word": "responsible for",
+            "pos": "phrase",
+            "ipa": "/rɪˈspɑːn.sə.bəl fɔːr/",
+            "meaning_vi": "chịu trách nhiệm về",
+            "paraphrase_note": "Cặp paraphrase 100% xuất hiện trong tin tuyển dụng và giới thiệu nhân sự Part 3/4/7.",
+            "toeic_frequency": "very_high"
+          },
+          {
+            "word": "oversee",
+            "pos": "v",
+            "ipa": "/ˌoʊ.vərˈsiː/",
+            "meaning_vi": "giám sát, phụ trách",
+            "paraphrase_note": "Động từ rất hay thay cho 'be in charge of a project/department'.",
+            "toeic_frequency": "very_high"
+          }
+        ],
+        "word_family": [
+          {
+            "word": "charge",
+            "pos": "n",
+            "meaning_vi": "trách nhiệm; mức phí"
+          }
+        ],
+        "collocations": [
+          "person in charge (người phụ trách)",
+          "be in charge of organizing (chịu trách nhiệm tổ chức)"
+        ],
+        "example_en": "Ms. Davis is in charge of coordinating the logistics for our upcoming international trade show.",
+        "example_vi": "Cô Davis chịu trách nhiệm điều phối công tác hậu cần cho hội chợ thương mại quốc tế sắp tới của chúng tôi."
+      },
+      {
+        "index": 22,
+        "word_raw": "as part of",
+        "meaning_pdf": "như phần của",
+        "word": "as part of",
+        "ipa_us": "/æz pɑːrt əv/",
+        "ipa_uk": "/æz pɑːt əv/",
+        "pos": "phrase",
+        "meaning_vi": "như một phần của, nằm trong khuôn khổ của",
+        "synonyms": [
+          {
+            "word": "as a component of",
+            "pos": "phrase",
+            "ipa": "/æz ə kəmˈpoʊ.nənt əv/",
+            "meaning_vi": "như một thành phần của",
+            "paraphrase_note": "Cách diễn đạt trang trọng trong báo cáo và tài liệu dự án Part 7.",
+            "toeic_frequency": "high"
+          },
+          {
+            "word": "included in",
+            "pos": "phrase",
+            "ipa": "/ɪnˈkluː.dɪd ɪn/",
+            "meaning_vi": "được bao gồm trong",
+            "paraphrase_note": "Thường dùng để paraphrase 'as part of our loyalty program' trong Part 7.",
+            "toeic_frequency": "very_high"
+          }
+        ],
+        "word_family": [
+          {
+            "word": "part",
+            "pos": "n",
+            "meaning_vi": "phần, bộ phận"
+          },
+          {
+            "word": "partial",
+            "pos": "adj",
+            "meaning_vi": "một phần (partial refund)"
+          }
+        ],
+        "collocations": [
+          "as part of our commitment to (như một phần trong cam kết của chúng tôi đối với)",
+          "as part of the onboarding process (như một phần của quy trình hội nhập nhân viên mới)"
+        ],
+        "example_en": "As part of our customer appreciation week, every shopper will receive a complimentary tote bag.",
+        "example_vi": "Nằm trong khuôn khổ tuần lễ tri ân khách hàng, mỗi người mua sắm sẽ nhận được một chiếc túi vải miễn phí."
+      },
+      {
+        "index": 23,
+        "word_raw": "gift",
+        "meaning_pdf": "quà tặng",
+        "word": "gift",
+        "ipa_us": "/ɡɪft/",
+        "ipa_uk": "/ɡɪft/",
+        "pos": "n",
+        "meaning_vi": "quà tặng, món quà",
+        "synonyms": [
+          {
+            "word": "present",
+            "pos": "n",
+            "ipa": "/ˈprez.ənt/",
+            "meaning_vi": "món quà",
+            "paraphrase_note": "Từ đồng nghĩa trực tiếp hay gặp trong Part 3/4 về tiệc chia tay, kỷ niệm.",
+            "toeic_frequency": "very_high"
+          },
+          {
+            "word": "token of appreciation",
+            "pos": "phrase",
+            "ipa": "/ˈtoʊ.kən əv əˌpriː.ʃiˈeɪ.ʃən/",
+            "meaning_vi": "món quà nhỏ bày tỏ lòng tri ân",
+            "paraphrase_note": "Cụm từ cực hay xuất hiện trong thư cảm ơn khách hàng và nhân viên Part 7.",
+            "toeic_frequency": "high"
+          },
+          {
+            "word": "giveaway",
+            "pos": "n",
+            "ipa": "/ˈɡɪv.ə.weɪ/",
+            "meaning_vi": "quà tặng khuyến mãi",
+            "paraphrase_note": "Hay gặp trong quảng cáo sự kiện khai trương, hội chợ Part 4/7.",
+            "toeic_frequency": "high"
+          }
+        ],
+        "word_family": [
+          {
+            "word": "gifted",
+            "pos": "adj",
+            "meaning_vi": "có năng khiếu, tài năng"
+          }
+        ],
+        "collocations": [
+          "gift card / gift certificate (thẻ/phiếu quà tặng)",
+          "promotional gift (quà tặng quảng bá)"
+        ],
+        "example_en": "Each attendee at the grand opening will receive a small gift bag containing product samples.",
+        "example_vi": "Mỗi người tham dự lễ khai trương sẽ nhận được một túi quà nhỏ chứa các mẫu sản phẩm dùng thử."
+      }
+    ]
+  },
+  {
+    "story_number": 20,
+    "page": 26,
+    "title": "Bộ từ vựng TOEIC độc quyền",
+    "content_raw": "BenzenEnglish vừa tung ra bộ tài liệu học TOEIC kiểu mới, được compose1 công phu, exclusive2 và unique3 trên market4 hiện nay. Bộ truyện được launch5 ra prior to6 2 tuần as anticipated7. Người học có thể figure out8 sự khác biệt obviously9 so với các competitor10. Chính người sáng lập trung tâm đã giành thời gian contribute11 khả năng của mình để sáng tạo nên, đồng thời customize12 lại cho phù hợp với cách học và ability13 của học sinh Việt Nam. Bộ truyện tỉnh lượt phần phiên âm để avoid14 sự phức tạp, các bạn có thể tìm thấy nguồn tra ở phần hướng dẫn. 20 câu chuyện chứa variety15, relatively16 sufficient17 những từ vựng essential18 cho cấp độ 550 TOEIC. Rất hi vọng bộ truyện này sẽ giúp các bạn học từ vựng TOEIC nhanh chóng, dễ thuộc và đạt được kết quả thật tốt.",
+    "content_marked": "BenzenEnglish vừa tung ra bộ tài liệu học TOEIC kiểu mới, được {{compose|1}} công phu, {{exclusive|2}} và {{unique|3}} trên {{market|4}} hiện nay. Bộ truyện được {{launch|5}} ra {{prior to|6}} 2 tuần {{as anticipated|7}}. Người học có thể {{figure out|8}} sự khác biệt {{obviously|9}} so với các {{competitor|10}}. Chính người sáng lập trung tâm đã giành thời {{gian contribute|11}} khả năng của mình để sáng tạo nên, đồng thời {{customize|12}} lại cho phù hợp với cách học và {{ability|13}} của học sinh Việt Nam. Bộ truyện tỉnh lượt phần phiên âm để {{avoid|14}} sự phức tạp, các bạn có thể tìm thấy nguồn tra ở phần hướng dẫn. 20 câu chuyện chứa {{variety|15}}, {{relatively|16}} {{sufficient|17}} những từ vựng {{essential|18}} cho cấp độ 550 TOEIC. Rất hi vọng bộ truyện này sẽ giúp các bạn học từ vựng TOEIC nhanh chóng, dễ thuộc và đạt được kết quả thật tốt.",
+    "vocab_count": 18,
+    "vocabs": [
+      {
+        "index": 1,
+        "word_raw": "compose",
+        "meaning_pdf": "biên soạn",
+        "word": "compose",
+        "ipa_us": "/kəmˈpoʊz/",
+        "ipa_uk": "/kəmˈpəʊz/",
+        "pos": "v",
+        "meaning_vi": "biên soạn, soạn thảo, sáng tác; cấu thành",
+        "synonyms": [
+          {
+            "word": "compile",
+            "pos": "v",
+            "ipa": "/kəmˈpaɪl/",
+            "meaning_vi": "biên soạn, tổng hợp",
+            "paraphrase_note": "Rất hay paraphrase cho 'compose' trong ngữ cảnh biên soạn tài liệu, sách hướng dẫn Part 7.",
+            "toeic_frequency": "high"
+          },
+          {
+            "word": "write",
+            "pos": "v",
+            "ipa": "/raɪt/",
+            "meaning_vi": "viết, soạn",
+            "paraphrase_note": "Đáp án Part 3/7 thường dùng 'write an email/report' để paraphrase cho 'compose'.",
+            "toeic_frequency": "very_high"
+          },
+          {
+            "word": "consist of",
+            "pos": "phrase",
+            "ipa": "/kənˈsɪst əv/",
+            "meaning_vi": "bao gồm, được cấu thành từ (khi dùng bị động 'be composed of')",
+            "paraphrase_note": "Cấu trúc 'be composed of' rất hay ra trong Part 5 và paraphrase bằng 'consist of'.",
+            "toeic_frequency": "very_high"
+          }
+        ],
+        "word_family": [
+          {
+            "word": "composition",
+            "pos": "n",
+            "meaning_vi": "bài viết, thành phần cấu tạo"
+          },
+          {
+            "word": "composer",
+            "pos": "n",
+            "meaning_vi": "nhà soạn nhạc"
+          }
+        ],
+        "collocations": [
+          "be composed of (được cấu thành từ)",
+          "compose a formal letter (soạn một bức thư trang trọng)"
+        ],
+        "example_en": "The training manual was composed by senior specialists to address common technical issues.",
+        "example_vi": "Cuốn cẩm nang đào tạo được biên soạn bởi các chuyên gia cao cấp nhằm giải quyết các sự cố kỹ thuật phổ biến."
+      },
+      {
+        "index": 2,
+        "word_raw": "exclusive",
+        "meaning_pdf": "độc quyền",
+        "word": "exclusive",
+        "ipa_us": "/ɪkˈskluː.sɪv/",
+        "ipa_uk": "/ɪkˈskluː.sɪv/",
+        "pos": "adj",
+        "meaning_vi": "độc quyền, dành riêng cho",
+        "synonyms": [
+          {
+            "word": "sole",
+            "pos": "adj",
+            "ipa": "/soʊl/",
+            "meaning_vi": "duy nhất, độc quyền",
+            "paraphrase_note": "Thường gặp trong hợp đồng phân phối Part 7 (exclusive distributor <-> sole distributor).",
+            "toeic_frequency": "high"
+          },
+          {
+            "word": "members-only",
+            "pos": "adj",
+            "ipa": "/ˌmem.bərzˈoʊn.li/",
+            "meaning_vi": "chỉ dành riêng cho thành viên",
+            "paraphrase_note": "Hay paraphrase cho 'exclusive offer/access' trong quảng cáo và email thành viên Part 7.",
+            "toeic_frequency": "high"
+          },
+          {
+            "word": "proprietary",
+            "pos": "adj",
+            "ipa": "/prəˈpraɪ.ə.ter.i/",
+            "meaning_vi": "độc quyền sở hữu (công nghệ, phần mềm)",
+            "paraphrase_note": "Xuất hiện trong bài báo công nghệ và thỏa thuận bảo mật Part 7.",
+            "toeic_frequency": "high"
+          }
+        ],
+        "word_family": [
+          {
+            "word": "exclusively",
+            "pos": "adv",
+            "meaning_vi": "độc quyền, chỉ dành riêng cho (hay ra Part 5)"
+          },
+          {
+            "word": "exclusivity",
+            "pos": "n",
+            "meaning_vi": "tính độc quyền"
+          }
+        ],
+        "collocations": [
+          "exclusive rights (quyền độc quyền)",
+          "exclusive discount for members (ưu đãi độc quyền cho thành viên)"
+        ],
+        "example_en": "Premium subscribers gain exclusive access to industry research reports and live webinars.",
+        "example_vi": "Những người đăng ký gói cao cấp có quyền truy cập độc quyền vào các báo cáo nghiên cứu ngành và hội thảo trực tuyến."
+      },
+      {
+        "index": 3,
+        "word_raw": "unique",
+        "meaning_pdf": "duy nhất",
+        "word": "unique",
+        "ipa_us": "/juːˈniːk/",
+        "ipa_uk": "/juːˈniːk/",
+        "pos": "adj",
+        "meaning_vi": "độc đáo, duy nhất, có một không hai",
+        "synonyms": [
+          {
+            "word": "distinctive",
+            "pos": "adj",
+            "ipa": "/dɪˈstɪŋk.tɪv/",
+            "meaning_vi": "đặc trưng, nổi bật riêng biệt",
+            "paraphrase_note": "Cặp paraphrase cực phổ biến trong quảng cáo sản phẩm và xây dựng thương hiệu Part 6/7.",
+            "toeic_frequency": "very_high"
+          },
+          {
+            "word": "one-of-a-kind",
+            "pos": "adj",
+            "ipa": "/ˌwʌn.əv.əˈkaɪnd/",
+            "meaning_vi": "có một không hai",
+            "paraphrase_note": "Thường dùng trong quảng cáo triển lãm nghệ thuật, thủ công hoặc sản phẩm cao cấp Part 7.",
+            "toeic_frequency": "high"
+          }
+        ],
+        "word_family": [
+          {
+            "word": "uniquely",
+            "pos": "adv",
+            "meaning_vi": "một cách độc đáo, duy nhất"
+          },
+          {
+            "word": "uniqueness",
+            "pos": "n",
+            "meaning_vi": "tính độc đáo"
+          }
+        ],
+        "collocations": [
+          "unique selling point (điểm bán hàng độc đáo)",
+          "unique opportunity (cơ hội có một không hai)"
+        ],
+        "example_en": "Our boutique hotel offers a unique blend of historic architecture and modern luxury.",
+        "example_vi": "Khách sạn boutique của chúng tôi mang đến sự kết hợp độc đáo giữa kiến trúc lịch sử và sự sang trọng hiện đại."
+      },
+      {
+        "index": 4,
+        "word_raw": "market",
+        "meaning_pdf": "thị trường",
+        "word": "market",
+        "ipa_us": "/ˈmɑːr.kɪt/",
+        "ipa_uk": "/ˈmɑː.kɪt/",
+        "pos": "n",
+        "meaning_vi": "thị trường",
+        "synonyms": [
+          {
+            "word": "industry",
+            "pos": "n",
+            "ipa": "/ˈɪn.də.stri/",
+            "meaning_vi": "ngành công nghiệp, lĩnh vực",
+            "paraphrase_note": "Thường thay thế nhau trong bài báo kinh doanh Part 7 (leader in the market <-> industry leader).",
+            "toeic_frequency": "very_high"
+          },
+          {
+            "word": "sector",
+            "pos": "n",
+            "ipa": "/ˈsek.tər/",
+            "meaning_vi": "khu vực, phân khúc thị trường",
+            "paraphrase_note": "Hay xuất hiện trong phân tích thị trường (retail sector, tech sector).",
+            "toeic_frequency": "high"
+          }
+        ],
+        "word_family": [
+          {
+            "word": "market",
+            "pos": "v",
+            "meaning_vi": "tiếp thị, quảng bá ra thị trường"
+          },
+          {
+            "word": "marketing",
+            "pos": "n",
+            "meaning_vi": "hoạt động tiếp thị"
+          },
+          {
+            "word": "marketable",
+            "pos": "adj",
+            "meaning_vi": "có giá trị thương mại, dễ bán"
+          }
+        ],
+        "collocations": [
+          "market research (nghiên cứu thị trường)",
+          "target market (thị trường mục tiêu)"
+        ],
+        "example_en": "Before entering the European market, the company conducted extensive consumer research.",
+        "example_vi": "Trước khi gia nhập thị trường châu Âu, công ty đã tiến hành nghiên cứu người tiêu dùng sâu rộng."
+      },
+      {
+        "index": 5,
+        "word_raw": "launch",
+        "meaning_pdf": "tung ra",
+        "word": "launch",
+        "ipa_us": "/lɔːntʃ/",
+        "ipa_uk": "/lɔːntʃ/",
+        "pos": "v",
+        "meaning_vi": "tung ra, ra mắt, khởi động (sản phẩm, chiến dịch)",
+        "synonyms": [
+          {
+            "word": "introduce",
+            "pos": "v",
+            "ipa": "/ˌɪn.trəˈduːs/",
+            "meaning_vi": "giới thiệu, đưa ra thị trường",
+            "paraphrase_note": "Cặp paraphrase kinh điển số 1 cho sản phẩm mới trong TOEIC Part 3/4/7.",
+            "toeic_frequency": "very_high"
+          },
+          {
+            "word": "release",
+            "pos": "v",
+            "ipa": "/rɪˈliːs/",
+            "meaning_vi": "phát hành, tung ra",
+            "paraphrase_note": "Cực hay dùng cho phần mềm, sách, điện thoại hoặc bộ sưu tập mới.",
+            "toeic_frequency": "very_high"
+          },
+          {
+            "word": "roll out",
+            "pos": "phrase",
+            "ipa": "/roʊl aʊt/",
+            "meaning_vi": "triển khai rộng rãi, tung ra",
+            "paraphrase_note": "Rất phổ biến trong đề TOEIC mới (2024-2026) khi triển khai hệ thống hoặc dịch vụ mới.",
+            "toeic_frequency": "high"
+          }
+        ],
+        "word_family": [
+          {
+            "word": "launch",
+            "pos": "n",
+            "meaning_vi": "buổi ra mắt, sự tung ra thị trường (product launch)"
+          }
+        ],
+        "collocations": [
+          "launch a new product line (tung ra dòng sản phẩm mới)",
+          "launch a marketing campaign (khởi động chiến dịch tiếp thị)"
+        ],
+        "example_en": "TechNova plans to launch its next-generation wireless earbuds ahead of the holiday shopping season.",
+        "example_vi": "TechNova dự định tung ra dòng tai nghe không dây thế hệ mới trước mùa mua sắm lễ hội."
+      },
+      {
+        "index": 6,
+        "word_raw": "prior to",
+        "meaning_pdf": "trước",
+        "word": "prior to",
+        "ipa_us": "/ˈpraɪ.ər tuː/",
+        "ipa_uk": "/ˈpraɪ.ər tuː/",
+        "pos": "prep",
+        "meaning_vi": "trước (một mốc thời gian hoặc sự kiện)",
+        "synonyms": [
+          {
+            "word": "before",
+            "pos": "prep",
+            "ipa": "/bɪˈfɔːr/",
+            "meaning_vi": "trước",
+            "paraphrase_note": "Cặp paraphrase tần suất cực cao trong cả phần Nghe và Đọc TOEIC.",
+            "toeic_frequency": "very_high"
+          },
+          {
+            "word": "earlier than",
+            "pos": "phrase",
+            "ipa": "/ˈɜːr.li.ər ðæn/",
+            "meaning_vi": "sớm hơn so với",
+            "paraphrase_note": "Dùng trong ngữ cảnh hoàn thành hoặc ra mắt sớm hơn dự kiến (prior to schedule).",
+            "toeic_frequency": "high"
+          }
+        ],
+        "word_family": [
+          {
+            "word": "prior",
+            "pos": "adj",
+            "meaning_vi": "trước đó"
+          },
+          {
+            "word": "priority",
+            "pos": "n",
+            "meaning_vi": "sự ưu tiên"
+          }
+        ],
+        "collocations": [
+          "prior to the launch date (trước ngày ra mắt)",
+          "prior approval (sự phê duyệt trước)"
+        ],
+        "example_en": "The revised catalog was distributed to regional dealers two weeks prior to the trade fair.",
+        "example_vi": "Cuốn danh mục sản phẩm sửa đổi đã được phân phát cho các đại lý khu vực hai tuần trước hội chợ thương mại."
+      },
+      {
+        "index": 7,
+        "word_raw": "as anticipated",
+        "meaning_pdf": "được mong đợi, dự đoán",
+        "word": "as anticipated",
+        "ipa_us": "/æz ænˈtɪs.ə.peɪ.t̬ɪd/",
+        "ipa_uk": "/æz ænˈtɪs.ɪ.peɪ.tɪd/",
+        "pos": "phrase",
+        "meaning_vi": "như đã dự đoán, như kỳ vọng",
+        "synonyms": [
+          {
+            "word": "as expected",
+            "pos": "phrase",
+            "ipa": "/æz ɪkˈspek.tɪd/",
+            "meaning_vi": "như dự kiến, như mong đợi",
+            "paraphrase_note": "Cặp paraphrase 100% gặp trong Part 5/6/7 (rút gọn mệnh đề trạng ngữ với 'as + V-ed').",
+            "toeic_frequency": "very_high"
+          },
+          {
+            "word": "as forecasted",
+            "pos": "phrase",
+            "ipa": "/æz ˈfɔːr.kæs.tɪd/",
+            "meaning_vi": "như đã dự báo",
+            "paraphrase_note": "Thường xuất hiện trong báo cáo tài chính và phân tích thị trường Part 7.",
+            "toeic_frequency": "high"
+          }
+        ],
+        "word_family": [
+          {
+            "word": "anticipate",
+            "pos": "v",
+            "meaning_vi": "dự đoán, lường trước"
+          },
+          {
+            "word": "anticipation",
+            "pos": "n",
+            "meaning_vi": "sự mong chờ, dự liệu (in anticipation of)"
+          }
+        ],
+        "collocations": [
+          "sooner than anticipated (sớm hơn dự kiến)",
+          "in anticipation of (để đón đầu / dự liệu cho)"
+        ],
+        "example_en": "Demand for the electric sedan has grown even faster than anticipated since its debut in March.",
+        "example_vi": "Nhu cầu đối với mẫu xe sedan chạy điện đã tăng trưởng thậm chí còn nhanh hơn dự kiến kể từ khi ra mắt vào tháng Ba."
+      },
+      {
+        "index": 8,
+        "word_raw": "figure out",
+        "meaning_pdf": "tìm ra",
+        "word": "figure out",
+        "ipa_us": "/ˈfɪɡ.jər aʊt/",
+        "ipa_uk": "/ˈfɪɡ.ər aʊt/",
+        "pos": "phrase",
+        "meaning_vi": "tìm ra, hiểu ra, giải quyết được",
+        "synonyms": [
+          {
+            "word": "determine",
+            "pos": "v",
+            "ipa": "/dɪˈtɜːr.mɪn/",
+            "meaning_vi": "xác định, tìm ra",
+            "paraphrase_note": "Paraphrase trang trọng cực phổ biến cho 'figure out' trong Part 3/4/7.",
+            "toeic_frequency": "very_high"
+          },
+          {
+            "word": "identify",
+            "pos": "v",
+            "ipa": "/aɪˈden.t̬ə.faɪ/",
+            "meaning_vi": "nhận diện, tìm ra nguyên nhân",
+            "paraphrase_note": "Hay dùng khi tìm ra nguyên nhân sự cố kỹ thuật hoặc sự khác biệt sản phẩm.",
+            "toeic_frequency": "very_high"
+          },
+          {
+            "word": "resolve",
+            "pos": "v",
+            "ipa": "/rɪˈzɑːlv/",
+            "meaning_vi": "giải quyết (vấn đề)",
+            "paraphrase_note": "Thường thay thế 'figure out a problem' trong hội thoại công sở Part 3.",
+            "toeic_frequency": "very_high"
+          }
+        ],
+        "word_family": [],
+        "collocations": [
+          "figure out the cause of (tìm ra nguyên nhân của)",
+          "figure out a solution (tìm ra giải pháp)"
+        ],
+        "example_en": "Our IT technicians are still trying to figure out why the server crashed during the software update.",
+        "example_vi": "Các kỹ thuật viên CNTT của chúng tôi vẫn đang cố gắng tìm ra lý do tại sao máy chủ bị sập trong quá trình cập nhật phần mềm."
+      },
+      {
+        "index": 9,
+        "word_raw": "obviously",
+        "meaning_pdf": "rõ ràng",
+        "word": "obviously",
+        "ipa_us": "/ˈɑːb.vi.əs.li/",
+        "ipa_uk": "/ˈɒb.vi.əs.li/",
+        "pos": "adv",
+        "meaning_vi": "một cách rõ ràng, hiển nhiên",
+        "synonyms": [
+          {
+            "word": "clearly",
+            "pos": "adv",
+            "ipa": "/ˈklɪr.li/",
+            "meaning_vi": "một cách rõ ràng",
+            "paraphrase_note": "Từ paraphrase phổ biến nhất cho 'obviously' trong Part 5/6/7.",
+            "toeic_frequency": "very_high"
+          },
+          {
+            "word": "evidently",
+            "pos": "adv",
+            "ipa": "/ˈev.ə.dənt.li/",
+            "meaning_vi": "rõ ràng là, hiển nhiên là",
+            "paraphrase_note": "Hay xuất hiện trong bài báo kinh doanh và đánh giá sản phẩm Part 7.",
+            "toeic_frequency": "high"
+          }
+        ],
+        "word_family": [
+          {
+            "word": "obvious",
+            "pos": "adj",
+            "meaning_vi": "rõ ràng, hiển nhiên"
+          }
+        ],
+        "collocations": [
+          "obviously beneficial (rõ ràng có lợi)",
+          "an obvious advantage (một lợi thế rõ rệt)"
+        ],
+        "example_en": "The upgraded user interface is obviously much faster and easier to navigate than the previous version.",
+        "example_vi": "Giao diện người dùng được nâng cấp rõ ràng nhanh hơn và dễ điều hướng hơn nhiều so với phiên bản trước."
+      },
+      {
+        "index": 10,
+        "word_raw": "competitor",
+        "meaning_pdf": "đối thủ",
+        "word": "competitor",
+        "ipa_us": "/kəmˈpet̬.ə.t̬ər/",
+        "ipa_uk": "/kəmˈpet.ɪ.tər/",
+        "pos": "n",
+        "meaning_vi": "đối thủ cạnh tranh",
+        "synonyms": [
+          {
+            "word": "rival",
+            "pos": "n",
+            "ipa": "/ˈraɪ.vəl/",
+            "meaning_vi": "đối thủ cạnh tranh",
+            "paraphrase_note": "Cặp paraphrase cực mạnh trong các bài báo doanh nghiệp Part 7 (main competitor <-> chief rival).",
+            "toeic_frequency": "very_high"
+          },
+          {
+            "word": "competing firm",
+            "pos": "phrase",
+            "ipa": "/kəmˈpiː.t̬ɪŋ fɜːrm/",
+            "meaning_vi": "công ty cạnh tranh",
+            "paraphrase_note": "Hay dùng trong câu hỏi Part 7 để tránh lặp từ 'competitor'.",
+            "toeic_frequency": "high"
+          }
+        ],
+        "word_family": [
+          {
+            "word": "compete",
+            "pos": "v",
+            "meaning_vi": "cạnh tranh"
+          },
+          {
+            "word": "competition",
+            "pos": "n",
+            "meaning_vi": "sự cạnh tranh; cuộc thi"
+          },
+          {
+            "word": "competitive",
+            "pos": "adj",
+            "meaning_vi": "có tính cạnh tranh (competitive pricing - rất hay ra Part 5)"
+          }
+        ],
+        "collocations": [
+          "outperform competitors (vượt trội hơn các đối thủ cạnh tranh)",
+          "stay ahead of the competition (đi trước đối thủ cạnh tranh)"
+        ],
+        "example_en": "By offering free same-day delivery, the online retailer gained a decisive edge over its competitors.",
+        "example_vi": "Bằng việc cung cấp dịch vụ giao hàng miễn phí trong ngày, nhà bán lẻ trực tuyến đã giành được lợi thế quyết định trước các đối thủ cạnh tranh."
+      },
+      {
+        "index": 11,
+        "word_raw": "gian contribute",
+        "meaning_pdf": "đóng góp",
+        "word": "contribute",
+        "ipa_us": "/kənˈtrɪb.juːt/",
+        "ipa_uk": "/kənˈtrɪb.juːt/",
+        "pos": "v",
+        "meaning_vi": "đóng góp, góp phần vào",
+        "synonyms": [
+          {
+            "word": "donate",
+            "pos": "v",
+            "ipa": "/ˈdoʊ.neɪt/",
+            "meaning_vi": "quyên góp, tài trợ",
+            "paraphrase_note": "Khi nói về sự kiện từ thiện (Part 4/7), 'contribute funds' = 'donate money'.",
+            "toeic_frequency": "very_high"
+          },
+          {
+            "word": "add to",
+            "pos": "phrase",
+            "ipa": "/æd tuː/",
+            "meaning_vi": "góp phần làm tăng thêm",
+            "paraphrase_note": "Hay dùng trong báo cáo phân tích nguyên nhân (contribute to higher sales).",
+            "toeic_frequency": "high"
+          }
+        ],
+        "word_family": [
+          {
+            "word": "contribution",
+            "pos": "n",
+            "meaning_vi": "sự đóng góp (make a contribution to)"
+          },
+          {
+            "word": "contributor",
+            "pos": "n",
+            "meaning_vi": "người đóng góp, cộng tác viên"
+          }
+        ],
+        "collocations": [
+          "contribute to the success of (góp phần vào sự thành công của)",
+          "valuable contribution (sự đóng góp quý giá)"
+        ],
+        "example_en": "Strong customer loyalty and efficient supply chains have contributed significantly to our record profits.",
+        "example_vi": "Sự trung thành cao của khách hàng và chuỗi cung ứng hiệu quả đã góp phần đáng kể vào mức lợi nhuận kỷ lục của chúng tôi."
+      },
+      {
+        "index": 12,
+        "word_raw": "customize",
+        "meaning_pdf": "điều chỉnh lại cho phù hợp",
+        "word": "customize",
+        "ipa_us": "/ˈkʌs.tə.maɪz/",
+        "ipa_uk": "/ˈkʌs.tə.maɪz/",
+        "pos": "v",
+        "meaning_vi": "tùy chỉnh, điều chỉnh theo yêu cầu riêng",
+        "synonyms": [
+          {
+            "word": "tailor",
+            "pos": "v",
+            "ipa": "/ˈteɪ.lər/",
+            "meaning_vi": "thiết kế riêng, điều chỉnh cho phù hợp",
+            "paraphrase_note": "Cặp paraphrase cực sang của ETS trong Part 5/6/7 (customize a plan <-> tailor a plan to client needs).",
+            "toeic_frequency": "very_high"
+          },
+          {
+            "word": "personalize",
+            "pos": "v",
+            "ipa": "/ˈpɜːr.sən.əl.aɪz/",
+            "meaning_vi": "cá nhân hóa",
+            "paraphrase_note": "Thường gặp trong quảng cáo dịch vụ, quà tặng doanh nghiệp và phần mềm Part 7.",
+            "toeic_frequency": "high"
+          },
+          {
+            "word": "modify",
+            "pos": "v",
+            "ipa": "/ˈmɑː.də.faɪ/",
+            "meaning_vi": "chỉnh sửa, thay đổi cho phù hợp",
+            "paraphrase_note": "Hay dùng trong ngữ cảnh kỹ thuật hoặc thiết kế sản phẩm.",
+            "toeic_frequency": "very_high"
+          }
+        ],
+        "word_family": [
+          {
+            "word": "customized",
+            "pos": "adj",
+            "meaning_vi": "được tùy chỉnh theo yêu cầu (customized solutions)"
+          },
+          {
+            "word": "customization",
+            "pos": "n",
+            "meaning_vi": "sự tùy chỉnh"
+          }
+        ],
+        "collocations": [
+          "customize a training program (tùy chỉnh chương trình đào tạo)",
+          "tailored / customized solutions (các giải pháp được thiết kế riêng)"
+        ],
+        "example_en": "Our agency can customize software packages to meet the specific workflow requirements of each client.",
+        "example_vi": "Công ty chúng tôi có thể tùy chỉnh các gói phần mềm để đáp ứng các yêu cầu quy trình làm việc cụ thể của từng khách hàng."
+      },
+      {
+        "index": 13,
+        "word_raw": "ability",
+        "meaning_pdf": "khả năng",
+        "word": "ability",
+        "ipa_us": "/əˈbɪl.ə.t̬i/",
+        "ipa_uk": "/əˈbɪl.ə.ti/",
+        "pos": "n",
+        "meaning_vi": "khả năng, năng lực",
+        "synonyms": [
+          {
+            "word": "capability",
+            "pos": "n",
+            "ipa": "/ˌkeɪ.pəˈbɪl.ə.t̬i/",
+            "meaning_vi": "năng lực, khả năng thực hiện",
+            "paraphrase_note": "Cặp paraphrase phổ biến trong mô tả công việc (job posting) và đánh giá nhân sự Part 7.",
+            "toeic_frequency": "very_high"
+          },
+          {
+            "word": "skill",
+            "pos": "n",
+            "ipa": "/skɪl/",
+            "meaning_vi": "kỹ năng",
+            "paraphrase_note": "Thường thay thế 'ability' khi liệt kê yêu cầu ứng viên (ability to multitask <-> multitasking skills).",
+            "toeic_frequency": "very_high"
+          },
+          {
+            "word": "competence",
+            "pos": "n",
+            "ipa": "/ˈkɑːm.pə.t̬əns/",
+            "meaning_vi": "năng lực chuyên môn",
+            "paraphrase_note": "Xuất hiện trong đánh giá năng lực nhân viên và hồ sơ tuyển dụng Part 7.",
+            "toeic_frequency": "high"
+          }
+        ],
+        "word_family": [
+          {
+            "word": "able",
+            "pos": "adj",
+            "meaning_vi": "có khả năng (be able to)"
+          },
+          {
+            "word": "enable",
+            "pos": "v",
+            "meaning_vi": "cho phép, tạo điều kiện cho (enable sb to do sth)"
+          }
+        ],
+        "collocations": [
+          "ability to work under pressure (khả năng làm việc dưới áp lực)",
+          "proven ability (năng lực đã được chứng minh)"
+        ],
+        "example_en": "Applicants must demonstrate a strong ability to manage multiple deadlines simultaneously.",
+        "example_vi": "Các ứng viên phải chứng minh khả năng quản lý tốt nhiều thời hạn công việc cùng một lúc."
+      },
+      {
+        "index": 14,
+        "word_raw": "avoid",
+        "meaning_pdf": "tránh",
+        "word": "avoid",
+        "ipa_us": "/əˈvɔɪd/",
+        "ipa_uk": "/əˈvɔɪd/",
+        "pos": "v",
+        "meaning_vi": "tránh, ngăn ngừa",
+        "synonyms": [
+          {
+            "word": "prevent",
+            "pos": "v",
+            "ipa": "/prɪˈvent/",
+            "meaning_vi": "ngăn chặn, phòng tránh",
+            "paraphrase_note": "Rất hay paraphrase cho 'avoid' trong thông báo an toàn và quy trình làm việc (avoid delays <-> prevent delays).",
+            "toeic_frequency": "very_high"
+          },
+          {
+            "word": "minimize",
+            "pos": "v",
+            "ipa": "/ˈmɪn.ə.maɪz/",
+            "meaning_vi": "giảm thiểu tối đa",
+            "paraphrase_note": "Thường dùng trong ngữ cảnh tránh rủi ro, sai sót hoặc gián đoạn (minimize disruptions).",
+            "toeic_frequency": "very_high"
+          }
+        ],
+        "word_family": [
+          {
+            "word": "avoidance",
+            "pos": "n",
+            "meaning_vi": "sự né tránh"
+          },
+          {
+            "word": "unavoidable",
+            "pos": "adj",
+            "meaning_vi": "không thể tránh khỏi (unavoidable delay)"
+          }
+        ],
+        "collocations": [
+          "avoid unnecessary delays (tránh sự chậm trễ không cần thiết)",
+          "avoid making errors (tránh mắc sai sót)"
+        ],
+        "example_en": "To avoid late fees, please ensure that your monthly payment is processed before the fifth of each month.",
+        "example_vi": "Để tránh phí trễ hạn, vui lòng đảm bảo khoản thanh toán hàng tháng của bạn được xử lý trước ngày mùng năm hàng tháng."
+      },
+      {
+        "index": 15,
+        "word_raw": "variety",
+        "meaning_pdf": "sự đa dạng",
+        "word": "variety",
+        "ipa_us": "/vəˈraɪ.ə.t̬i/",
+        "ipa_uk": "/vəˈraɪ.ə.ti/",
+        "pos": "n",
+        "meaning_vi": "sự đa dạng, nhiều loại khác nhau",
+        "synonyms": [
+          {
+            "word": "range",
+            "pos": "n",
+            "ipa": "/reɪndʒ/",
+            "meaning_vi": "loạt, phạm vi đa dạng (a wide range of)",
+            "paraphrase_note": "Cặp paraphrase kinh điển 100% gặp trong TOEIC: 'a wide variety of' <-> 'a wide range of'.",
+            "toeic_frequency": "very_high"
+          },
+          {
+            "word": "selection",
+            "pos": "n",
+            "ipa": "/səˈlek.ʃən/",
+            "meaning_vi": "sự lựa chọn phong phú, bộ sưu tập",
+            "paraphrase_note": "Rất hay dùng cho nhà hàng, cửa hàng bán lẻ (a broad selection of products).",
+            "toeic_frequency": "very_high"
+          },
+          {
+            "word": "assortment",
+            "pos": "n",
+            "ipa": "/əˈsɔːrt.mənt/",
+            "meaning_vi": "bộ sưu tập nhiều chủng loại",
+            "paraphrase_note": "Hay xuất hiện trong catalog bán hàng và quảng cáo thực phẩm/đồ gia dụng Part 7.",
+            "toeic_frequency": "high"
+          }
+        ],
+        "word_family": [
+          {
+            "word": "vary",
+            "pos": "v",
+            "meaning_vi": "thay đổi, khác nhau (prices vary)"
+          },
+          {
+            "word": "various",
+            "pos": "adj",
+            "meaning_vi": "nhiều, đa dạng (cực hay ra Part 5)"
+          },
+          {
+            "word": "varied",
+            "pos": "adj",
+            "meaning_vi": "phong phú, biến đổi đa dạng"
+          }
+        ],
+        "collocations": [
+          "a wide variety of (rất nhiều loại đa dạng)",
+          "for a variety of reasons (vì nhiều lý do khác nhau)"
+        ],
+        "example_en": "The new cafeteria menu offers a wide variety of nutritious meals, including vegetarian and gluten-free options.",
+        "example_vi": "Thực đơn căng tin mới cung cấp nhiều món ăn bổ dưỡng đa dạng, bao gồm cả các lựa chọn chay và không chứa gluten."
+      },
+      {
+        "index": 16,
+        "word_raw": "relatively",
+        "meaning_pdf": "tương đối",
+        "word": "relatively",
+        "ipa_us": "/ˈrel.ə.t̬ɪv.li/",
+        "ipa_uk": "/ˈrel.ə.tɪv.li/",
+        "pos": "adv",
+        "meaning_vi": "tương đối, khá",
+        "synonyms": [
+          {
+            "word": "fairly",
+            "pos": "adv",
+            "ipa": "/ˈfer.li/",
+            "meaning_vi": "khá, tương đối",
+            "paraphrase_note": "Thường paraphrase cho 'relatively' trong nhận xét sản phẩm và hội thoại Part 3/7.",
+            "toeic_frequency": "high"
+          },
+          {
+            "word": "comparatively",
+            "pos": "adv",
+            "ipa": "/kəmˈper.ə.t̬ɪv.li/",
+            "meaning_vi": "tương đối (khi so sánh)",
+            "paraphrase_note": "Hay xuất hiện trong báo cáo kinh tế, so sánh chi phí ở Part 5/7.",
+            "toeic_frequency": "high"
+          }
+        ],
+        "word_family": [
+          {
+            "word": "relative",
+            "pos": "adj",
+            "meaning_vi": "tương đối, có liên quan"
+          },
+          {
+            "word": "relate",
+            "pos": "v",
+            "meaning_vi": "liên quan đến"
+          }
+        ],
+        "collocations": [
+          "relatively inexpensive (tương đối rẻ)",
+          "relatively straightforward (tương đối đơn giản, dễ hiểu)"
+        ],
+        "example_en": "Installing the new accounting software was relatively simple and required minimal staff training.",
+        "example_vi": "Việc cài đặt phần mềm kế toán mới tương đối đơn giản và chỉ cần đào tạo nhân viên ở mức tối thiểu."
+      },
+      {
+        "index": 17,
+        "word_raw": "sufficient",
+        "meaning_pdf": "đủ",
+        "word": "sufficient",
+        "ipa_us": "/səˈfɪʃ.ənt/",
+        "ipa_uk": "/səˈfɪʃ.ənt/",
+        "pos": "adj",
+        "meaning_vi": "đủ, đầy đủ",
+        "synonyms": [
+          {
+            "word": "adequate",
+            "pos": "adj",
+            "ipa": "/ˈæd.ə.kwət/",
+            "meaning_vi": "đầy đủ, thỏa đáng",
+            "paraphrase_note": "Cặp paraphrase kinh điển số 1 trong TOEIC Part 5/6/7 (sufficient funds <-> adequate funding).",
+            "toeic_frequency": "very_high"
+          },
+          {
+            "word": "ample",
+            "pos": "adj",
+            "ipa": "/ˈæm.pəl/",
+            "meaning_vi": "dồi dào, dư dả, đủ rộng",
+            "paraphrase_note": "Rất hay dùng với 'ample parking/time/space' thay cho 'sufficient'.",
+            "toeic_frequency": "very_high"
+          },
+          {
+            "word": "enough",
+            "pos": "adj",
+            "ipa": "/ɪˈnʌf/",
+            "meaning_vi": "đủ",
+            "paraphrase_note": "Dùng trong câu hỏi Part 3/4/7 để paraphrase cho 'sufficient'.",
+            "toeic_frequency": "very_high"
+          }
+        ],
+        "word_family": [
+          {
+            "word": "sufficiently",
+            "pos": "adv",
+            "meaning_vi": "một cách đầy đủ"
+          },
+          {
+            "word": "insufficient",
+            "pos": "adj",
+            "meaning_vi": "không đủ, thiếu (rất hay ra Part 5/7)"
+          }
+        ],
+        "collocations": [
+          "sufficient notice (thông báo trước đủ thời gian)",
+          "sufficient resources (nguồn lực đầy đủ)"
+        ],
+        "example_en": "Please ensure that you allow sufficient time to clear airport security during peak travel hours.",
+        "example_vi": "Vui lòng đảm bảo rằng bạn dành đủ thời gian để qua cửa an ninh sân bay trong giờ cao điểm đi lại."
+      },
+      {
+        "index": 18,
+        "word_raw": "essential",
+        "meaning_pdf": "cần thiết",
+        "word": "essential",
+        "ipa_us": "/ɪˈsen.ʃəl/",
+        "ipa_uk": "/ɪˈsen.ʃəl/",
+        "pos": "adj",
+        "meaning_vi": "thiết yếu, tối quan trọng, không thể thiếu",
+        "synonyms": [
+          {
+            "word": "vital",
+            "pos": "adj",
+            "ipa": "/ˈvaɪ.t̬əl/",
+            "meaning_vi": "sống còn, cực kỳ quan trọng",
+            "paraphrase_note": "Cặp paraphrase cực mạnh trong Part 5/6/7 (essential skill <-> vital skill).",
+            "toeic_frequency": "very_high"
+          },
+          {
+            "word": "crucial",
+            "pos": "adj",
+            "ipa": "/ˈkruː.ʃəl/",
+            "meaning_vi": "then chốt, quan trọng",
+            "paraphrase_note": "Thường thay thế 'essential' trong báo cáo chiến lược và thông báo quản lý.",
+            "toeic_frequency": "very_high"
+          },
+          {
+            "word": "necessary",
+            "pos": "adj",
+            "ipa": "/ˈnes.ə.ser.i/",
+            "meaning_vi": "cần thiết",
+            "paraphrase_note": "Paraphrase trực tiếp hay gặp trong đáp án câu hỏi Part 3/4/7.",
+            "toeic_frequency": "very_high"
+          }
+        ],
+        "word_family": [
+          {
+            "word": "essentially",
+            "pos": "adv",
+            "meaning_vi": "về cơ bản, thực chất"
+          },
+          {
+            "word": "essentials",
+            "pos": "n",
+            "meaning_vi": "những thứ thiết yếu (office essentials)"
+          }
+        ],
+        "collocations": [
+          "play an essential role in (đóng vai trò thiết yếu trong)",
+          "essential for success (thiết yếu cho sự thành công)"
+        ],
+        "example_en": "Clear communication between departments is essential for completing complex projects on time.",
+        "example_vi": "Sự giao tiếp rõ ràng giữa các phòng ban là yếu tố thiết yếu để hoàn thành các dự án phức tạp đúng hạn."
+      }
+    ]
+  }
+]
